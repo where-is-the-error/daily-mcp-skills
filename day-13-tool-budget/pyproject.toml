@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-budget-mcp"
+version = "0.1.0"
+description = "janwilmake/openapi-mcp-server × harsha-iiiv/openapi-mcp-generator — before turning every endpoint into an MCP tool: measure the surface (tools, tokens, collisions, contract) and plan one that fits the budget."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "openapi", "tool-surface", "context-budget", "json-schema", "api-contract"]
+dependencies = ["mcp>=2.3,<3", "jsonschema>=4.20", "PyYAML>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "tiktoken>=0.7"]
+
+[project.scripts]
+tool-budget = "tool_budget.cli:main"
+tool-budget-mcp = "tool_budget.server:main"
+
+[tool.setuptools.packages.find]
+include = ["tool_budget*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"
