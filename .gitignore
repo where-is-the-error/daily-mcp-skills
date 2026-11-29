@@ -6,3 +6,5 @@ reels/frames/
 reels/*.wav
 reels-day*-audio.wav
 **/tools/.cache/
+*.egg-info/
+audio-raw.wav

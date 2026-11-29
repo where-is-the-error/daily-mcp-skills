@@ -1,0 +1,24 @@
+{
+  "video": "reels-day13.mp4",
+  "duration_s": 21.504,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "video_codec": "h264 High yuv420p",
+  "audio_codec": "aac LC 48000 Hz stereo 192k",
+  "integrated_lufs": -15.1,
+  "true_peak_dbtp": -1.8,
+  "lead_silence_s": 0.0,
+  "tail_silence_s": 0.0,
+  "lead_rms_0_05s": 0.37524,
+  "tail_rms_last_0_05s": 0.00748,
+  "safe_zone_check": {
+    "frames_sampled": 22,
+    "threshold_luma": 200,
+    "max_bright_pixels_top_0_384": 0,
+    "max_bright_pixels_bottom_1250_1920": 0,
+    "max_bright_pixels_right_860_1080_y_900_1920": 0
+  },
+  "hook_text_chars": {"line1": 6, "line2": 5},
+  "loop": "마지막 프레임 = 첫 프레임 (0개 툴 · 0.0% · 같은 문장 · 같은 브랜드 줄)"
+}
