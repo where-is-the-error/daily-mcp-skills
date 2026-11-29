@@ -1,0 +1,39 @@
+{
+  "measured": 1408,
+  "files": [
+    {
+      "file": "api.github.com.json",
+      "operations": 1281,
+      "chars": 1824354,
+      "tokens": 384931,
+      "chars_per_token": 4.739
+    },
+    {
+      "file": "openapi.json",
+      "operations": 19,
+      "chars": 7179,
+      "tokens": 1627,
+      "chars_per_token": 4.412
+    },
+    {
+      "file": "spotify.json",
+      "operations": 88,
+      "chars": 87630,
+      "tokens": 21245,
+      "chars_per_token": 4.125
+    },
+    {
+      "file": "swagger.json",
+      "operations": 20,
+      "chars": 7183,
+      "tokens": 1609,
+      "chars_per_token": 4.464
+    }
+  ],
+  "median_chars_per_token": 4.438,
+  "mean_chars_per_token": 4.435,
+  "fallback_constant": 3.7,
+  "per_tool_tokens_median": 212.5,
+  "per_tool_tokens_p90": 487,
+  "per_tool_tokens_max": 8456
+}

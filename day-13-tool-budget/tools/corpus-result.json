@@ -1,0 +1,268 @@
+{
+  "measured": "2026-11-29 10:35:43",
+  "rule_count": {
+    "total": 45,
+    "warn": 19,
+    "block": 7,
+    "info": 19
+  },
+  "budget": {
+    "tools": 40,
+    "tokens": 20000
+  },
+  "rows": [
+    {
+      "name": "petstore-v3",
+      "title": "Swagger Petstore - OpenAPI 3.0",
+      "flavor": "openapi 3.0.4",
+      "operations": 19,
+      "tags": 3,
+      "tools_all": 19,
+      "chars_all": 7179,
+      "tokens_all": 1627,
+      "tokens_exact": true,
+      "share_all": 0.0081,
+      "grouped": {
+        "tools": 3,
+        "tokens": 967
+      },
+      "hybrid": {
+        "tools": 14,
+        "tokens": 1029
+      },
+      "meta": {
+        "tools": 2,
+        "tokens": 608
+      },
+      "auto": {
+        "strategy": "all",
+        "tools": 19,
+        "tokens": 1627,
+        "typed": 19,
+        "fits": true
+      },
+      "score": 85,
+      "verdict": "warn",
+      "rules_hit": 8,
+      "findings": 29,
+      "top_rules": [
+        [
+          "no-error-schema",
+          10
+        ],
+        [
+          "unbounded-array-param",
+          5
+        ],
+        [
+          "idempotency-missing",
+          5
+        ],
+        [
+          "body-required-missing",
+          3
+        ],
+        [
+          "no-pagination",
+          2
+        ],
+        [
+          "unbounded-response",
+          2
+        ]
+      ],
+      "skipped_rules": [],
+      "seconds": 1.63
+    },
+    {
+      "name": "petstore-v2",
+      "title": "Swagger Petstore",
+      "flavor": "swagger 2.0",
+      "operations": 20,
+      "tags": 3,
+      "tools_all": 20,
+      "chars_all": 7183,
+      "tokens_all": 1609,
+      "tokens_exact": true,
+      "share_all": 0.008,
+      "grouped": {
+        "tools": 3,
+        "tokens": 1019
+      },
+      "hybrid": {
+        "tools": 14,
+        "tokens": 1037
+      },
+      "meta": {
+        "tools": 2,
+        "tokens": 616
+      },
+      "auto": {
+        "strategy": "all",
+        "tools": 20,
+        "tokens": 1609,
+        "typed": 20,
+        "fits": true
+      },
+      "score": 78,
+      "verdict": "warn",
+      "rules_hit": 11,
+      "findings": 35,
+      "top_rules": [
+        [
+          "no-error-schema",
+          9
+        ],
+        [
+          "unbounded-array-param",
+          8
+        ],
+        [
+          "idempotency-missing",
+          6
+        ],
+        [
+          "body-required-missing",
+          3
+        ],
+        [
+          "no-pagination",
+          2
+        ],
+        [
+          "unbounded-response",
+          2
+        ]
+      ],
+      "skipped_rules": [],
+      "seconds": 0.01
+    },
+    {
+      "name": "spotify",
+      "title": "Spotify Web API",
+      "flavor": "openapi 3.0.3",
+      "operations": 88,
+      "tags": 14,
+      "tools_all": 88,
+      "chars_all": 87630,
+      "tokens_all": 21245,
+      "tokens_exact": true,
+      "share_all": 0.1062,
+      "grouped": {
+        "tools": 14,
+        "tokens": 4870
+      },
+      "hybrid": {
+        "tools": 14,
+        "tokens": 2996
+      },
+      "meta": {
+        "tools": 2,
+        "tokens": 2423
+      },
+      "auto": {
+        "strategy": "grouped",
+        "tools": 14,
+        "tokens": 4870,
+        "typed": 3,
+        "fits": true
+      },
+      "score": 64,
+      "verdict": "hold",
+      "rules_hit": 16,
+      "findings": 54,
+      "top_rules": [
+        [
+          "unbounded-array-param",
+          8
+        ],
+        [
+          "no-pagination",
+          8
+        ],
+        [
+          "body-required-missing",
+          8
+        ],
+        [
+          "near-duplicate-tools",
+          7
+        ],
+        [
+          "unbounded-response",
+          6
+        ],
+        [
+          "idempotency-missing",
+          5
+        ]
+      ],
+      "skipped_rules": [],
+      "seconds": 0.37
+    },
+    {
+      "name": "github-rest",
+      "title": "GitHub v3 REST API",
+      "flavor": "openapi 3.0.3",
+      "operations": 1281,
+      "tags": 46,
+      "tools_all": 1281,
+      "chars_all": 1824354,
+      "tokens_all": 384931,
+      "tokens_exact": true,
+      "share_all": 1.9247,
+      "grouped": {
+        "tools": 46,
+        "tokens": 62144
+      },
+      "hybrid": {
+        "tools": 14,
+        "tokens": 17516
+      },
+      "meta": {
+        "tools": 2,
+        "tokens": 15338
+      },
+      "auto": {
+        "strategy": "hybrid",
+        "tools": 14,
+        "tokens": 17516,
+        "typed": 12,
+        "fits": true
+      },
+      "score": 37,
+      "verdict": "hold",
+      "rules_hit": 28,
+      "findings": 154,
+      "top_rules": [
+        [
+          "description-too-long",
+          10
+        ],
+        [
+          "freeform-object-param",
+          10
+        ],
+        [
+          "deprecated-exposed",
+          10
+        ],
+        [
+          "no-error-schema",
+          10
+        ],
+        [
+          "param-count-explosion",
+          9
+        ],
+        [
+          "unbounded-array-param",
+          8
+        ]
+      ],
+      "skipped_rules": [],
+      "seconds": 0.98
+    }
+  ],
+  "skipped": []
+}

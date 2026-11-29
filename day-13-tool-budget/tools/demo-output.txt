@@ -1,0 +1,22 @@
+① examples/bloated.json — 조작 20개
+   점수 54/100 · 판정 hold · 규칙 22종 걸림 · 건수 49
+   결론: 지금 이 스펙을 그대로 툴로 내보내면 안 된다 — 경로 파라미터가 선언되지 않았다. GET /orders/{orderId} 경로의 '{orderId}' 이 parameters 에 없다 — 호출하면 404 다.
+
+② 전부 툴로 만들면 — 툴 20개 · 740토큰 (3,188자)
+   grouped  툴   9 ·  1,379토큰 · 덮은 조작 20 · 타입 남은 조작 2
+   hybrid   툴  10 ·    584토큰 · 덮은 조작 20 · 타입 남은 조작 8
+   meta     툴   2 ·    536토큰 · 덮은 조작 20 · 타입 남은 조작 0
+
+③ auto → all · 툴 20개 · 740토큰 · 예산 안 예
+   · 조작 1개 = 툴 1개. 입력 스키마의 타입·필수·enum 이 그대로 남는다.
+   툴 20 → 20 · 토큰 740 → 740 (1.0배 가벼움) · 잃은 조작 0개
+
+④ tool_manifest — 툴 정의 20개, 첫 툴:
+   {"description": "List orders (v1)", "inputSchema": {"properties": {"limit": {"type": "integer"}}, "type": "object"}, "name": "list_orders_v1"}
+
+⑤ examples/clean.json — 조작 8개 · 점수 100/100 · 판정 pass · 걸린 규칙 0종
+   거짓 양성 0 — 내보내도 되는 스펙에는 아무 말도 하지 않는다.
+
+⑥ 실제 스펙 — GitHub REST (tools/corpus_probe.py 로 받은 파일)
+   전부 툴로: 1,281개 · 384,931토큰 — 200,000토큰 창의 192.5%
+   auto(hybrid): 툴 14개 · 17,516토큰 (22.0배 가벼움) · 덮은 조작 1,281 · 타입 남은 조작 12

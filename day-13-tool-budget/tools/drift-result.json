@@ -1,0 +1,64 @@
+{
+  "measured": "2026-11-29 10:36:02",
+  "rows": [
+    {
+      "api": "petstore-v3",
+      "operation": "GET /pet/findByStatus",
+      "status": "200",
+      "nodes": 428,
+      "findings": [
+        {
+          "rule": "response-missing-required",
+          "severity": "block",
+          "title": "필수 필드가 응답에 없다",
+          "evidence": "/118 — 'photoUrls' is a required property",
+          "fix": "스펙과 응답 중 무엇이 맞는지 정한다 — 보통은 스펙을 고친다.",
+          "subject": "",
+          "fine_when": "응답이 스펙보다 최신이면 스펙이 낡은 것이다."
+        },
+        {
+          "rule": "response-type-mismatch",
+          "severity": "block",
+          "title": "응답 값의 타입이 스펙과 다르다",
+          "evidence": "/118/tags/0 — 값 \"¯L1󡛥<𜹇󡖁F\" 가 object 가 아니다",
+          "fix": "스펙과 응답 중 무엇이 맞는지 정한다 — 보통은 스펙을 고친다.",
+          "subject": "",
+          "fine_when": "응답이 스펙보다 최신이면 스펙이 낡은 것이다."
+        }
+      ]
+    },
+    {
+      "api": "github-rest",
+      "operation": "GET /repos/{owner}/{repo}",
+      "status": "200",
+      "nodes": 139,
+      "findings": []
+    },
+    {
+      "api": "github-rest",
+      "operation": "GET /repos/{owner}/{repo}/issues",
+      "status": "200",
+      "nodes": 194,
+      "findings": [
+        {
+          "rule": "response-null-not-nullable",
+          "severity": "warn",
+          "title": "nullable 이 아닌 자리에 null 이 왔다",
+          "evidence": "/0/state_reason — null 인데 스펙은 [\"completed\", \"reopened\", \"not_planned\", \"duplicate\"] 중 하나다",
+          "fix": "스펙과 응답 중 무엇이 맞는지 정한다 — 보통은 스펙을 고친다.",
+          "subject": "",
+          "fine_when": "응답이 스펙보다 최신이면 스펙이 낡은 것이다."
+        },
+        {
+          "rule": "response-null-not-nullable",
+          "severity": "warn",
+          "title": "nullable 이 아닌 자리에 null 이 왔다",
+          "evidence": "/1/state_reason — null 인데 스펙은 [\"completed\", \"reopened\", \"not_planned\", \"duplicate\"] 중 하나다",
+          "fix": "스펙과 응답 중 무엇이 맞는지 정한다 — 보통은 스펙을 고친다.",
+          "subject": "",
+          "fine_when": "응답이 스펙보다 최신이면 스펙이 낡은 것이다."
+        }
+      ]
+    }
+  ]
+}

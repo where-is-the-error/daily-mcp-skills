@@ -29,6 +29,7 @@
 | 10 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) + [GitHub MCP Server](https://github.com/github/github-mcp-server) | [`test-radar`](day-10-test-radar/) — 바뀐 코드에 **닿는 테스트만**, 확신 없으면 전체 실행 | 17+96 → 10 | 308 passed | 21.5s |
 | 11 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) + [humanizer](https://github.com/blader/humanizer) | [`publish-guard`](day-11-publish-guard/) — 올리기 전 **파일 규격·음량·safe zone·AI 글투**, 고쳐도 사실은 안 지움 | 42+26 → 10 | 389 passed | 21.5s |
 | 12 | [mcp-server-chart](https://github.com/antvis/mcp-server-chart) + [dataviz-skills `roast-my-chart`](https://github.com/holtzy/dataviz-skills/tree/main/roast-my-chart) | [`chart-guard`](day-12-chart-guard/) — 차트를 올리기 전, **축이 만드는 화면 비율 vs 실제 값 비율**·규칙 41종·125자 alt | 27+1 → 10 | 432 passed | 21.5s |
+| 13 | [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) + [openapi-mcp-generator](https://github.com/harsha-iiiv/openapi-mcp-generator) | [`tool-budget`](day-13-tool-budget/) — 스펙을 툴로 옮기기 전, **툴 개수·토큰·이름 충돌·계약**을 재고 예산 안의 노출 계획 | 2+CLI → 11 | 339 passed | 21.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -40,6 +41,35 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 13 미리보기
+
+```bash
+cd day-13-tool-budget
+pip install -e ".[dev]"
+tool-budget surface examples/clean.json            # 툴 8개 · 923토큰 (창의 0.5%)
+tool-budget check examples/bloated.json            # 54/100 · 보류 (exit 2)
+tool-budget plan examples/bloated.json --strategy hybrid --k 8
+tool-budget manifest examples/clean.json --strategy all | head -40
+tool-budget drift examples/clean.json getProject response.json
+python tools/corpus_probe.py                       # 공개 스펙 4종 실측
+python tools/drift_live.py                         # 살아 있는 응답 3건 대조
+```
+
+```text
+GitHub REST — 조작 1,281개
+  전부 툴로:    1,281개 · 384,931토큰 — 200,000토큰 창의 192.5%
+  auto(hybrid):    14개 ·  17,516토큰 — 22.0배 가벼움 · 덮은 조작 1,281 · 타입 남은 조작 12
+  meta:             2개 ·  15,338토큰 — 타입 남은 조작 0 (action enum 이 1,281개 이름을 담는다)
+
+Petstore 19 → 0.8% · Petstore v2 20 → 0.8% · Spotify 88 → 10.6% · GitHub 1,281 → 192.5%
+```
+
+- 11개 툴: `read_spec` · `search_endpoints` · `surface_report` · `find_problems` · `spec_check` · `plan_surface` · `tool_manifest` · `check_response` · `compare_plans` · `rule_catalog` · `overview`
+- 규칙 45종(표면 16 · 이름 7 · 중복 7 · 계약 15), 규칙마다 **문제가 아닌 때**(`fine_when`)를 명시 — PATCH 본문, 작은 목록, 에러 공통 컴포넌트의 오판 가능성까지
+- 실측: 공개 스펙 **4종**(OpenAPI 3.0 · 3.1 · Swagger 2.0) · 툴 정의 **1,408개**로 토큰 보정(4.438자/토큰) · 살아 있는 응답 **3건**(노드 761개) 중 **어긋난 자리 4곳**
+- 예제: 깨끗한 스펙 **100/100 통과 · 걸린 규칙 0**, 나쁜 스펙 **54/100 보류 · 22종**
+- 읽기 전용 · 스펙 파일 불변 · 요청을 보내지 않음 · 툴을 등록하지 않음(manifest 는 문자열)
 
 ## Day 12 미리보기
 
