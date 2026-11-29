@@ -106,8 +106,8 @@ MCP 클라이언트 설정:
 | `test_spec.py` | 49 | OpenAPI 3.0 · 3.1 · Swagger 2.0, `$ref`(파라미터·스키마·모델), `allOf` 합치기, 순환·외부 ref 경고 |
 | `test_server.py` | 43 | **in-memory + stdio** MCP 실행, 툴 11개 이름·호출·오류 경로 |
 | `test_drift.py` | 32 | 필수·타입·enum·null·미선언 필드, `nullable`·`exclusiveMinimum` 변환 |
-| `test_plan.py` | 41 | 네 전략의 비용·커버리지·겹침, `auto` 선택, manifest, 비교 |
-| `test_sizing.py` | 30 | 이름 정규화, 입력 스키마, 설명 규칙, 토큰 실측/추정 |
+| `test_plan.py` | 35 | 네 전략의 비용·커버리지·겹침, `auto` 선택, manifest, 비교 |
+| `test_sizing.py` | 36 | 이름 정규화, 입력 스키마, 설명 규칙, 토큰 실측/추정 |
 | `test_check.py` | 24 | 점수 가중치, 판정, 규칙 하나가 죽어도 계속, 보고 문장 |
 | `test_cli.py` | 22 | 종료 코드 0/1/2/3, 각 하위 명령 출력 |
 
