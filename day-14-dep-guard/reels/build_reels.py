@@ -270,8 +270,8 @@ def scene_hook(u: float) -> Image.Image:
     label = "OSV 에 물어보기 전" if value < 23 else "OSV 에 물어본 뒤 — 23건"
     put(img, label, 70, 862, 26, "semibold", DIM if value < 23 else (150, 170, 190))
     bar(img, 66, 906, 760, 24, (value / 23) * 0.96, RED if value else GREEN)
-    put(img, f"조회 {min(value, 23)}건 · 고친 버전 0.28.0", 66, 950, 28, "black",
-        (255, 176, 164) if value else (170, 220, 200))
+    line = f"조회 {min(value, 23)}건 · 고친 버전 0.28.0" if value else "아직 조회하지 않음"
+    put(img, line, 66, 950, 28, "black", (255, 176, 164) if value else (140, 152, 168))
 
     put(img, "‘0건’은 사실이 아니라 '안 물어봤다'였다", 70, 1030, 26, "semibold", (150, 170, 190), alpha=flip)
     footer(img, "dep-guard — 설치 전에 재는 도구 · Day 14")
@@ -459,7 +459,7 @@ def scene_loop(u: float) -> Image.Image:
     put(img, "건", 66 + w + 12, 772, 34, "semibold", MUTED)
     put(img, "OSV 에 물어보기 전", 70, 862, 26, "semibold", DIM)
     bar(img, 66, 906, 760, 24, 0.0, GREEN)
-    put(img, "조회 0건 · 고친 버전 0.28.0", 66, 950, 28, "black", (170, 220, 200))
+    put(img, "아직 조회하지 않음", 66, 950, 28, "black", (140, 152, 168))
     put(img, "‘0건’은 사실이 아니라 '안 물어봤다'였다", 70, 1030, 26, "semibold", (150, 170, 190), alpha=0.0)
     footer(img, "dep-guard — 설치 전에 재는 도구 · Day 14")
     return img

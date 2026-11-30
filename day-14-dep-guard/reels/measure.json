@@ -7,7 +7,7 @@
  "video_codec": "h264 High yuv420p",
  "audio_codec": "aac LC 48000 Hz 2ch",
  "audio_bitrate": 204553,
- "size_bytes": 2555112,
+ "size_bytes": 2553947,
  "integrated_lufs": -15.1,
  "true_peak_dbtp": -1.8,
  "lead_rms_0_05s": 0.41026,
@@ -21,5 +21,5 @@
   "max_bright_pixels_bottom_1250_1920": 0,
   "max_bright_pixels_right_860_1080_y_900_1920": 0
  },
- "loop_frame_mean_diff": 5.43
+ "loop_frame_mean_diff": 5.42
 }
