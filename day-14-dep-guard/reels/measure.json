@@ -1,0 +1,25 @@
+{
+ "video": "reels-day14.mp4",
+ "duration_s": 21.5,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30.0,
+ "video_codec": "h264 High yuv420p",
+ "audio_codec": "aac LC 48000 Hz 2ch",
+ "audio_bitrate": 204553,
+ "size_bytes": 2555203,
+ "integrated_lufs": -15.1,
+ "true_peak_dbtp": -1.8,
+ "lead_rms_0_05s": 0.41026,
+ "tail_rms_last_0_05s": 0.00468,
+ "lead_peak": 0.64008,
+ "tail_peak": 0.01334,
+ "safe_zone_check": {
+  "frames_sampled": 22,
+  "threshold_luma": 200,
+  "max_bright_pixels_top_0_384": 0,
+  "max_bright_pixels_bottom_1250_1920": 0,
+  "max_bright_pixels_right_860_1080_y_900_1920": 0
+ },
+ "loop_frame_mean_diff": 5.43
+}
