@@ -1,0 +1,1331 @@
+{
+ "ecosystem": "pypi",
+ "name": "ansible",
+ "fetched_at": "2026-11-29T23:49:02Z",
+ "sources": [
+  "pypi.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://pypi.org/project/ansible/",
+ "latest": "15.0.0",
+ "repository": "https://ansible.com/",
+ "downloads_last_month": 0,
+ "notes": [],
+ "versions": [
+  {
+   "version": "2.9.0",
+   "published_at": "2019-10-31T16:59:26.581808Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-2pfh-q76x-gwvm",
+     "summary": "Improper Input Validation and Command Injection in Ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2021-3583",
+      "PYSEC-2021-358"
+     ],
+     "fixed": "2.9.23rc1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2pfh-q76x-gwvm"
+    },
+    {
+     "id": "GHSA-3c67-gc48-983w",
+     "summary": "Path Traversal in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-10691",
+      "PYSEC-2020-2"
+     ],
+     "fixed": "2.9.7",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3c67-gc48-983w"
+    },
+    {
+     "id": "GHSA-3m93-m4q6-mc6v",
+     "summary": "Inclusion of Sensitive Information in Log Files and Improper Output Neutralization for Logs in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2019-14864",
+      "PYSEC-2020-160"
+     ],
+     "fixed": "2.7.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3m93-m4q6-mc6v"
+    },
+    {
+     "id": "GHSA-4r65-35qq-ch8j",
+     "summary": "Ansible discloses sensitive information in traceback error message",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2021-3620",
+      "PYSEC-2022-164"
+     ],
+     "fixed": "2.9.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-4r65-35qq-ch8j"
+    },
+    {
+     "id": "GHSA-5rrg-rr89-x9mv",
+     "summary": "Ansible Exposes Sensitive Information",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2021-20228",
+      "PYSEC-2021-1"
+     ],
+     "fixed": "2.8.19rc1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5rrg-rr89-x9mv"
+    },
+    {
+     "id": "GHSA-77g3-3j5w-64w4",
+     "summary": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-10685",
+      "PYSEC-2020-1"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-77g3-3j5w-64w4"
+    },
+    {
+     "id": "GHSA-785x-qw4v-6872",
+     "summary": "Improper Output Neutralization and Improper Encoding or Escaping of Output for Logs in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-14330",
+      "PYSEC-2020-3"
+     ],
+     "fixed": "2.10.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-785x-qw4v-6872"
+    },
+    {
+     "id": "GHSA-86hp-cj9j-33vv",
+     "summary": "Insertion of Sensitive Information into Log File, Invocation of Process Using Visible Sensitive Information, and \tExposure of Sensitive Information to an Unauthorized Actor in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-1753",
+      "PYSEC-2020-210"
+     ],
+     "fixed": "2.7.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-86hp-cj9j-33vv"
+    },
+    {
+     "id": "GHSA-893h-35v4-mxqx",
+     "summary": "Path Traversal in Ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2020-1737",
+      "PYSEC-2020-9"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-893h-35v4-mxqx"
+    },
+    {
+     "id": "GHSA-8f4m-hccc-8qph",
+     "summary": "Insertion of Sensitive Information into Log File in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2021-20191",
+      "PYSEC-2021-124"
+     ],
+     "fixed": "2.8.19rc1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8f4m-hccc-8qph"
+    },
+    {
+     "id": "GHSA-8ggh-xwr9-3373",
+     "summary": "Ansible Community General Collection is vulnerable to exposure of sensitive information",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2025-14010",
+      "PYSEC-2026-1119"
+     ],
+     "fixed": "12.2.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8ggh-xwr9-3373"
+    },
+    {
+     "id": "GHSA-923p-fr2c-g5m2",
+     "summary": "Exposure of Sensitive Information to an Unauthorized Actor in Ansible",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2020-1739",
+      "PYSEC-2020-11"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-923p-fr2c-g5m2"
+    },
+    {
+     "id": "GHSA-cpx3-93w7-457x",
+     "summary": "Ansible leaks password to logs",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2022-3697",
+      "PYSEC-2026-768"
+     ],
+     "fixed": "7.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-cpx3-93w7-457x"
+    },
+    {
+     "id": "GHSA-f556-49jc-4rvc",
+     "summary": "Ansible does not collect garbage after playbook run",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-25635",
+      "PYSEC-2020-220"
+     ],
+     "fixed": "2.10.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f556-49jc-4rvc"
+    },
+    {
+     "id": "GHSA-f85h-23mf-2fwh",
+     "summary": "Argument Injection in Ansible",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2020-1738",
+      "PYSEC-2020-10"
+     ],
+     "fixed": "",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-f85h-23mf-2fwh"
+    },
+    {
+     "id": "GHSA-fh5v-5f35-2rv2",
+     "summary": "Insertion of Sensitive Information into Log File in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2021-20180",
+      "PYSEC-2026-618"
+     ],
+     "fixed": "2.8.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fh5v-5f35-2rv2"
+    },
+    {
+     "id": "GHSA-frxj-5j27-f8rf",
+     "summary": "Externally Controlled Reference to a Resource in Another Sphere, Improper Input Validation, and External Control of File Name or Path in Ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-14905",
+      "PYSEC-2020-206"
+     ],
+     "fixed": "2.7.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-frxj-5j27-f8rf"
+    },
+    {
+     "id": "GHSA-g4mq-6fp5-qwcf",
+     "summary": "Ansible vulnerable to Exposure of Resource to Wrong Sphere and Insecure Temporary File",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2020-1733",
+      "PYSEC-2020-5"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g4mq-6fp5-qwcf"
+    },
+    {
+     "id": "GHSA-gfr2-qpxh-qj9m",
+     "summary": "Path Traversal in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-1735",
+      "PYSEC-2020-7"
+     ],
+     "fixed": "2.7.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gfr2-qpxh-qj9m"
+    },
+    {
+     "id": "GHSA-gwr8-5j83-483c",
+     "summary": "OS Command Injection and Improper Input Validation in ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-14904",
+      "PYSEC-2020-161"
+     ],
+     "fixed": "2.7.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gwr8-5j83-483c"
+    },
+    {
+     "id": "GHSA-h39q-95q5-9jfp",
+     "summary": "OS Command Injection in ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2020-1734",
+      "PYSEC-2020-6"
+     ],
+     "fixed": "2.8.13",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h39q-95q5-9jfp"
+    },
+    {
+     "id": "GHSA-j2h6-73x8-22c4",
+     "summary": "Exposure of Sensitive Information to an Unauthorized Actor in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-1746",
+      "PYSEC-2020-13"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j2h6-73x8-22c4"
+    },
+    {
+     "id": "GHSA-j667-c2hm-f2wp",
+     "summary": "Insertion of Sensitive Information into Log File and Improper Output Neutralization for Logs in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-14332",
+      "PYSEC-2020-4"
+     ],
+     "fixed": "2.8.14",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j667-c2hm-f2wp"
+    },
+    {
+     "id": "GHSA-jpvw-p8pr-9g2x",
+     "summary": "Ansible symlink attack vulnerability",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2023-5115",
+      "PYSEC-2026-1120"
+     ],
+     "fixed": "8.5.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jpvw-p8pr-9g2x"
+    },
+    {
+     "id": "GHSA-m429-fhmv-c6q2",
+     "summary": "Improper Verification of Cryptographic Signature in ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-14365",
+      "PYSEC-2020-209"
+     ],
+     "fixed": "2.8.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m429-fhmv-c6q2"
+    },
+    {
+     "id": "GHSA-p62g-jhg6-v3rq",
+     "summary": "Code Injection, Race Condition, and Execution with Unnecessary Privileges in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-10684",
+      "PYSEC-2020-207"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p62g-jhg6-v3rq"
+    },
+    {
+     "id": "GHSA-r6h7-5pq2-j77h",
+     "summary": "Insufficiently random values in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-10729",
+      "PYSEC-2021-105"
+     ],
+     "fixed": "2.9.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r6h7-5pq2-j77h"
+    },
+    {
+     "id": "GHSA-vcg8-98q8-g7mj",
+     "summary": "Exposure of Sensitive Information to an Unauthorized Actor and Insecure Temporary File in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-1740",
+      "PYSEC-2020-12"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vcg8-98q8-g7mj"
+    },
+    {
+     "id": "GHSA-vp9j-rghq-8jhh",
+     "summary": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2020-10744",
+      "PYSEC-2020-208"
+     ],
+     "fixed": "2.9.12",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vp9j-rghq-8jhh"
+    },
+    {
+     "id": "GHSA-wv5p-gmmv-wh9v",
+     "summary": "Insertion of Sensitive Information into Log File in ansible",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2021-20178",
+      "PYSEC-2021-106"
+     ],
+     "fixed": "2.9.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wv5p-gmmv-wh9v"
+    },
+    {
+     "id": "GHSA-x7jh-595q-wq82",
+     "summary": "Incorrect Permission Assignment for Critical Resource in Ansible",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-1736",
+      "PYSEC-2020-8"
+     ],
+     "fixed": "",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x7jh-595q-wq82"
+    },
+    {
+     "id": "PYSEC-2020-1",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-10685",
+      "GHSA-77g3-3j5w-64w4"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-1"
+    },
+    {
+     "id": "PYSEC-2020-10",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1738",
+      "GHSA-f85h-23mf-2fwh"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-10"
+    },
+    {
+     "id": "PYSEC-2020-11",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1739",
+      "GHSA-923p-fr2c-g5m2"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-11"
+    },
+    {
+     "id": "PYSEC-2020-12",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1740",
+      "GHSA-vcg8-98q8-g7mj"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-12"
+    },
+    {
+     "id": "PYSEC-2020-13",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1746",
+      "GHSA-j2h6-73x8-22c4"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-13"
+    },
+    {
+     "id": "PYSEC-2020-160",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14864",
+      "GHSA-3m93-m4q6-mc6v"
+     ],
+     "fixed": "2.7.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-160"
+    },
+    {
+     "id": "PYSEC-2020-161",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14904",
+      "GHSA-gwr8-5j83-483c"
+     ],
+     "fixed": "2.7.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-161"
+    },
+    {
+     "id": "PYSEC-2020-2",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-10691",
+      "GHSA-3c67-gc48-983w"
+     ],
+     "fixed": "2.9.7",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-2"
+    },
+    {
+     "id": "PYSEC-2020-206",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14905",
+      "GHSA-frxj-5j27-f8rf"
+     ],
+     "fixed": "2.7.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-206"
+    },
+    {
+     "id": "PYSEC-2020-207",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-10684",
+      "GHSA-p62g-jhg6-v3rq"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-207"
+    },
+    {
+     "id": "PYSEC-2020-208",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-10744",
+      "GHSA-vp9j-rghq-8jhh"
+     ],
+     "fixed": "2.8.0a1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-208"
+    },
+    {
+     "id": "PYSEC-2020-209",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-14365",
+      "GHSA-m429-fhmv-c6q2"
+     ],
+     "fixed": "2.8.16rc1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-209"
+    },
+    {
+     "id": "PYSEC-2020-210",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1753",
+      "GHSA-86hp-cj9j-33vv"
+     ],
+     "fixed": "2.7.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-210"
+    },
+    {
+     "id": "PYSEC-2020-220",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-25635",
+      "GHSA-f556-49jc-4rvc"
+     ],
+     "fixed": "2.10.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-220"
+    },
+    {
+     "id": "PYSEC-2020-3",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-14330",
+      "GHSA-785x-qw4v-6872"
+     ],
+     "fixed": "2.10.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-3"
+    },
+    {
+     "id": "PYSEC-2020-4",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-14332",
+      "GHSA-j667-c2hm-f2wp"
+     ],
+     "fixed": "2.8.14",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-4"
+    },
+    {
+     "id": "PYSEC-2020-5",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1733",
+      "GHSA-g4mq-6fp5-qwcf"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-5"
+    },
+    {
+     "id": "PYSEC-2020-7",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1735",
+      "GHSA-gfr2-qpxh-qj9m"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-7"
+    },
+    {
+     "id": "PYSEC-2020-8",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1736",
+      "GHSA-x7jh-595q-wq82"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-8"
+    },
+    {
+     "id": "PYSEC-2020-9",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-1737",
+      "GHSA-893h-35v4-mxqx"
+     ],
+     "fixed": "2.7.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-9"
+    },
+    {
+     "id": "PYSEC-2021-1",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-20228",
+      "GHSA-5rrg-rr89-x9mv"
+     ],
+     "fixed": "2.9.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-1"
+    },
+    {
+     "id": "PYSEC-2021-105",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-10729",
+      "GHSA-r6h7-5pq2-j77h"
+     ],
+     "fixed": "2.9.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-105"
+    },
+    {
+     "id": "PYSEC-2021-106",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-20178",
+      "GHSA-wv5p-gmmv-wh9v"
+     ],
+     "fixed": "2.9.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-106"
+    },
+    {
+     "id": "PYSEC-2021-124",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-20191",
+      "GHSA-8f4m-hccc-8qph"
+     ],
+     "fixed": "2.8.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-124"
+    },
+    {
+     "id": "PYSEC-2021-126",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-3533"
+     ],
+     "fixed": "3.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-126"
+    },
+    {
+     "id": "PYSEC-2021-358",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-3583",
+      "GHSA-2pfh-q76x-gwvm"
+     ],
+     "fixed": "2.9.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-358"
+    },
+    {
+     "id": "PYSEC-2022-164",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-3620",
+      "GHSA-4r65-35qq-ch8j"
+     ],
+     "fixed": "2.9.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-164"
+    },
+    {
+     "id": "PYSEC-2026-1119",
+     "summary": "Ansible Community General Collection is vulnerable to exposure of sensitive information",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2025-14010",
+      "GHSA-8ggh-xwr9-3373"
+     ],
+     "fixed": "12.2.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1119"
+    },
+    {
+     "id": "PYSEC-2026-1120",
+     "summary": "Ansible symlink attack vulnerability",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-5115",
+      "GHSA-jpvw-p8pr-9g2x"
+     ],
+     "fixed": "8.5.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1120"
+    },
+    {
+     "id": "PYSEC-2026-618",
+     "summary": "Insertion of Sensitive Information into Log File in ansible",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-20180",
+      "GHSA-fh5v-5f35-2rv2"
+     ],
+     "fixed": "2.8.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-618"
+    },
+    {
+     "id": "PYSEC-2026-768",
+     "summary": "Ansible leaks password to logs",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2022-3697",
+      "GHSA-cpx3-93w7-457x"
+     ],
+     "fixed": "7.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-768"
+    }
+   ]
+  },
+  {
+   "version": "11.13.0",
+   "published_at": "2025-12-09T21:00:29.948150Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "12.3.0",
+   "published_at": "2025-12-09T21:04:36.923555Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.2.0",
+   "published_at": "2025-12-30T16:42:32.195267Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.3.0",
+   "published_at": "2026-01-29T20:42:52.819462Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.4.0",
+   "published_at": "2026-02-24T17:37:19.400259Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.5.0",
+   "published_at": "2026-03-25T18:15:53.865165Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0a1",
+   "published_at": "2026-04-07T14:45:23.277733Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0a2",
+   "published_at": "2026-04-14T19:12:19.672426Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.6.0",
+   "published_at": "2026-04-21T15:37:58.235296Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0a3",
+   "published_at": "2026-04-21T17:56:46.352409Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0a4",
+   "published_at": "2026-04-29T18:00:49.698927Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.7.0",
+   "published_at": "2026-05-19T19:52:52.248965Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0b1",
+   "published_at": "2026-05-22T04:23:08.062601Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0rc1",
+   "published_at": "2026-05-26T17:10:45.094494Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.0.0",
+   "published_at": "2026-06-02T15:24:25.923645Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.1.0",
+   "published_at": "2026-06-18T20:37:56.086830Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "13.8.0",
+   "published_at": "2026-06-18T20:37:56.849871Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.2.0",
+   "published_at": "2026-07-14T15:47:28.003639Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.3.0",
+   "published_at": "2026-08-11T10:38:40.906368Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.3.1",
+   "published_at": "2026-08-14T18:27:27.858550Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.4.0",
+   "published_at": "2026-09-08T19:04:12.776031Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0a1",
+   "published_at": "2026-09-22T13:57:53.632737Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0a2",
+   "published_at": "2026-09-29T17:46:41.636498Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "14.5.0",
+   "published_at": "2026-10-06T18:51:32.421715Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0a3",
+   "published_at": "2026-10-14T14:23:24.667294Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0a4",
+   "published_at": "2026-10-27T20:41:45.950944Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0b1",
+   "published_at": "2026-11-03T18:33:03.387007Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "14.6.0",
+   "published_at": "2026-11-04T20:12:10.583526Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0rc1",
+   "published_at": "2026-11-10T17:27:12.327670Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": true,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "15.0.0",
+   "published_at": "2026-11-17T17:42:04.303898Z",
+   "deprecated": "",
+   "license": "GPL-3.0-or-later",
+   "licenses_depsdev": [
+    "GPL-3.0-or-later"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.13",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

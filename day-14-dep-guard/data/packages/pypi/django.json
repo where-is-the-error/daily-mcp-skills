@@ -1,0 +1,1561 @@
+{
+ "ecosystem": "pypi",
+ "name": "Django",
+ "fetched_at": "2026-11-29T23:49:06Z",
+ "sources": [
+  "pypi.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://pypi.org/project/django/",
+ "latest": "6.1.3",
+ "repository": "https://github.com/django/django",
+ "downloads_last_month": 0,
+ "notes": [],
+ "versions": [
+  {
+   "version": "2.2",
+   "published_at": "2019-04-01T12:47:35.288179Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "non-standard"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-2gwj-7jmv-h26r",
+     "summary": "SQL Injection in Django",
+     "severity": "CRITICAL",
+     "aliases": [
+      "BIT-django-2022-28346",
+      "CVE-2022-28346",
+      "PYSEC-2022-190"
+     ],
+     "fixed": "2.2.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2gwj-7jmv-h26r"
+    },
+    {
+     "id": "GHSA-2m34-jcjv-45xf",
+     "summary": "XSS in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2020-13596",
+      "CVE-2020-13596",
+      "PYSEC-2020-32"
+     ],
+     "fixed": "2.2.13",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2m34-jcjv-45xf"
+    },
+    {
+     "id": "GHSA-3gh2-xw74-jmcw",
+     "summary": "SQL injection in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2020-9402",
+      "CVE-2020-9402",
+      "PYSEC-2020-36"
+     ],
+     "fixed": "1.11.29",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3gh2-xw74-jmcw"
+    },
+    {
+     "id": "GHSA-3h9f-r86x-qvjx",
+     "summary": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+     "severity": "LOW",
+     "aliases": [
+      "BIT-django-2026-48588",
+      "CVE-2026-48588",
+      "PYSEC-2026-2090"
+     ],
+     "fixed": "5.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3h9f-r86x-qvjx"
+    },
+    {
+     "id": "GHSA-53qw-q765-4fww",
+     "summary": "Denial-of-service in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2021-45115",
+      "CVE-2021-45115",
+      "PYSEC-2022-1"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-53qw-q765-4fww"
+    },
+    {
+     "id": "GHSA-68w8-qjq3-2gfm",
+     "summary": "Path Traversal in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-33203",
+      "CVE-2021-33203",
+      "PYSEC-2021-98"
+     ],
+     "fixed": "2.2.24",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-68w8-qjq3-2gfm"
+    },
+    {
+     "id": "GHSA-6c3j-c64m-qhgq",
+     "summary": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2019-11358",
+      "DRUPAL-CORE-2019-006",
+      "PYSEC-2026-628",
+      "SNYK-JS-JQUERY-174006"
+     ],
+     "fixed": "2.1.9",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6c3j-c64m-qhgq"
+    },
+    {
+     "id": "GHSA-6c7v-2f49-8h26",
+     "summary": "Django Incorrect HTTP detection with reverse-proxy connecting via HTTPS",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2019-12781",
+      "PYSEC-2019-10"
+     ],
+     "fixed": "1.11.22",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6c7v-2f49-8h26"
+    },
+    {
+     "id": "GHSA-6cw3-g6wv-c2xv",
+     "summary": "Infinite Loop in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2022-23833",
+      "CVE-2022-23833",
+      "PYSEC-2022-20"
+     ],
+     "fixed": "2.2.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6cw3-g6wv-c2xv"
+    },
+    {
+     "id": "GHSA-6r97-cj55-9hrq",
+     "summary": "SQL Injection in Django",
+     "severity": "CRITICAL",
+     "aliases": [
+      "CVE-2019-14234",
+      "PYSEC-2019-13"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6r97-cj55-9hrq"
+    },
+    {
+     "id": "GHSA-6w2r-r2m5-xq5w",
+     "summary": "Django is subject to SQL injection through its column aliases",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2025-57833",
+      "CVE-2025-57833",
+      "PYSEC-2025-105"
+     ],
+     "fixed": "4.2.24",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6w2r-r2m5-xq5w"
+    },
+    {
+     "id": "GHSA-7rp2-fm2h-wchj",
+     "summary": "Django Cross-site Scripting in AdminURLFieldWidget",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2019-12308",
+      "PYSEC-2019-79"
+     ],
+     "fixed": "1.11.21",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7rp2-fm2h-wchj"
+    },
+    {
+     "id": "GHSA-7xr5-9hcq-chf9",
+     "summary": "Django Improper Output Neutralization for Logs vulnerability",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2025-48432",
+      "CVE-2025-48432",
+      "PYSEC-2025-47"
+     ],
+     "fixed": "4.2.22",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7xr5-9hcq-chf9"
+    },
+    {
+     "id": "GHSA-8c5j-9r9f-c6w8",
+     "summary": "Information disclosure in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2021-45116",
+      "CVE-2021-45116",
+      "PYSEC-2022-2"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8c5j-9r9f-c6w8"
+    },
+    {
+     "id": "GHSA-8cjm-8mp7-r2xf",
+     "summary": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+     "severity": "LOW",
+     "aliases": [
+      "BIT-django-2026-8404",
+      "CVE-2026-8404",
+      "PYSEC-2026-201"
+     ],
+     "fixed": "5.2.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8cjm-8mp7-r2xf"
+    },
+    {
+     "id": "GHSA-8qcx-xf44-272x",
+     "summary": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2026-53878",
+      "CVE-2026-53878",
+      "PYSEC-2026-2092"
+     ],
+     "fixed": "5.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8qcx-xf44-272x"
+    },
+    {
+     "id": "GHSA-8x94-hmjh-97hq",
+     "summary": "Django vulnerable to Reflected File Download attack",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2022-36359",
+      "CVE-2022-36359",
+      "PYSEC-2022-245"
+     ],
+     "fixed": "3.2.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8x94-hmjh-97hq"
+    },
+    {
+     "id": "GHSA-923m-gv2p-w5qp",
+     "summary": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+     "severity": "LOW",
+     "aliases": [
+      "BIT-django-2026-48587",
+      "CVE-2026-48587",
+      "PYSEC-2026-198"
+     ],
+     "fixed": "5.2.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-923m-gv2p-w5qp"
+    },
+    {
+     "id": "GHSA-95rw-fx8r-36v6",
+     "summary": "Cross-site Scripting in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2022-22818",
+      "CVE-2022-22818",
+      "PYSEC-2022-19"
+     ],
+     "fixed": "2.2.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-95rw-fx8r-36v6"
+    },
+    {
+     "id": "GHSA-c4qh-4vgv-qc6g",
+     "summary": "Django Denial-of-service in django.utils.text.Truncator",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-14232",
+      "PYSEC-2019-11"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-c4qh-4vgv-qc6g"
+    },
+    {
+     "id": "GHSA-crhf-3pfg-w68w",
+     "summary": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2026-53877",
+      "CVE-2026-53877",
+      "PYSEC-2026-2091"
+     ],
+     "fixed": "5.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-crhf-3pfg-w68w"
+    },
+    {
+     "id": "GHSA-fr28-569j-53c4",
+     "summary": "Django Incorrect Default Permissions",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2020-24584",
+      "CVE-2020-24584",
+      "PYSEC-2020-34"
+     ],
+     "fixed": "2.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fr28-569j-53c4"
+    },
+    {
+     "id": "GHSA-frmv-pr5f-9mcr",
+     "summary": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+     "severity": "CRITICAL",
+     "aliases": [
+      "BIT-django-2025-64459",
+      "CVE-2025-64459",
+      "PYSEC-2025-108"
+     ],
+     "fixed": "4.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-frmv-pr5f-9mcr"
+    },
+    {
+     "id": "GHSA-fvgf-6h6h-3322",
+     "summary": "Django Directory Traversal via archive.extract",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-3281",
+      "CVE-2021-3281",
+      "PYSEC-2021-9"
+     ],
+     "fixed": "2.2.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fvgf-6h6h-3322"
+    },
+    {
+     "id": "GHSA-h5jv-4p7w-64jg",
+     "summary": "Django Denial-of-service in strip_tags()",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-14233",
+      "PYSEC-2019-12"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h5jv-4p7w-64jg"
+    },
+    {
+     "id": "GHSA-h7pc-vwp9-298g",
+     "summary": "Django: signed cookies are vulnerable to salt namespace collisions",
+     "severity": "LOW",
+     "aliases": [
+      "BIT-django-2026-6873",
+      "CVE-2026-6873",
+      "PYSEC-2026-199"
+     ],
+     "fixed": "5.2.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-h7pc-vwp9-298g"
+    },
+    {
+     "id": "GHSA-hmr4-m2h5-33qx",
+     "summary": "SQL injection in Django",
+     "severity": "CRITICAL",
+     "aliases": [
+      "BIT-django-2020-7471",
+      "CVE-2020-7471",
+      "PYSEC-2020-35"
+     ],
+     "fixed": "1.11.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hmr4-m2h5-33qx"
+    },
+    {
+     "id": "GHSA-hvmf-r92r-27hr",
+     "summary": "Django allows unintended model editing",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-19118",
+      "PYSEC-2019-15"
+     ],
+     "fixed": "2.1.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hvmf-r92r-27hr"
+    },
+    {
+     "id": "GHSA-jrh2-hc4r-7jwx",
+     "summary": "Directory-traversal in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-45452",
+      "CVE-2021-45452",
+      "PYSEC-2022-3"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jrh2-hc4r-7jwx"
+    },
+    {
+     "id": "GHSA-m6gj-h9gm-gw44",
+     "summary": "Django Incorrect Default Permissions",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2020-24583",
+      "CVE-2020-24583",
+      "PYSEC-2020-33"
+     ],
+     "fixed": "2.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m6gj-h9gm-gw44"
+    },
+    {
+     "id": "GHSA-p99v-5w3c-jqq9",
+     "summary": "Django Access Control Bypass possibly leading to SSRF, RFI, and LFI attacks ",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2021-33571",
+      "CVE-2021-33571",
+      "PYSEC-2021-99"
+     ],
+     "fixed": "2.2.24",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p99v-5w3c-jqq9"
+    },
+    {
+     "id": "GHSA-q238-5cxm-5c9h",
+     "summary": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2026-15830",
+      "CVE-2026-15830",
+      "PYSEC-2026-3717"
+     ],
+     "fixed": "5.2.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q238-5cxm-5c9h"
+    },
+    {
+     "id": "GHSA-qm57-vhq3-3fwf",
+     "summary": "Header injection possible in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-32052",
+      "CVE-2021-32052",
+      "PYSEC-2021-8"
+     ],
+     "fixed": "2.2.22",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qm57-vhq3-3fwf"
+    },
+    {
+     "id": "GHSA-qw25-v68c-qjf3",
+     "summary": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2025-64458",
+      "CVE-2025-64458",
+      "PYSEC-2025-107"
+     ],
+     "fixed": "4.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qw25-v68c-qjf3"
+    },
+    {
+     "id": "GHSA-rrqc-c2jx-6jgv",
+     "summary": "Django allows enumeration of user e-mail addresses",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2024-45231",
+      "CVE-2024-45231",
+      "PYSEC-2026-1297"
+     ],
+     "fixed": "4.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rrqc-c2jx-6jgv"
+    },
+    {
+     "id": "GHSA-rxjp-mfm9-w4wr",
+     "summary": "Path Traversal in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2021-31542",
+      "CVE-2021-31542",
+      "PYSEC-2021-7"
+     ],
+     "fixed": "2.2.21",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rxjp-mfm9-w4wr"
+    },
+    {
+     "id": "GHSA-v6rh-hp5x-86rv",
+     "summary": "Potential bypass of an upstream access control based on URL paths in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-44420",
+      "CVE-2021-44420",
+      "PYSEC-2021-439"
+     ],
+     "fixed": "2.2.25",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v6rh-hp5x-86rv"
+    },
+    {
+     "id": "GHSA-v9qg-3j8p-r63v",
+     "summary": "Uncontrolled Recursion in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2019-14235",
+      "PYSEC-2019-14"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v9qg-3j8p-r63v"
+    },
+    {
+     "id": "GHSA-vfq6-hq5r-27r6",
+     "summary": "Django Potential account hijack via password reset form",
+     "severity": "CRITICAL",
+     "aliases": [
+      "CVE-2019-19844",
+      "PYSEC-2019-16"
+     ],
+     "fixed": "1.11.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vfq6-hq5r-27r6"
+    },
+    {
+     "id": "GHSA-w24h-v9qh-8gxj",
+     "summary": "SQL Injection in Django",
+     "severity": "CRITICAL",
+     "aliases": [
+      "BIT-django-2022-28347",
+      "CVE-2022-28347",
+      "PYSEC-2022-191"
+     ],
+     "fixed": "2.2.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w24h-v9qh-8gxj"
+    },
+    {
+     "id": "GHSA-wpjr-j57x-wxfw",
+     "summary": "Data leakage via cache key collision in Django",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2020-13254",
+      "CVE-2020-13254",
+      "PYSEC-2020-31"
+     ],
+     "fixed": "2.2.13",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wpjr-j57x-wxfw"
+    },
+    {
+     "id": "GHSA-wvqv-fj8w-qmhm",
+     "summary": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+     "severity": "HIGH",
+     "aliases": [
+      "BIT-django-2026-15307",
+      "CVE-2026-15307",
+      "PYSEC-2026-4035"
+     ],
+     "fixed": "5.2.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wvqv-fj8w-qmhm"
+    },
+    {
+     "id": "GHSA-xgxc-v2qg-chmh",
+     "summary": "Directory Traversal in Django",
+     "severity": "MODERATE",
+     "aliases": [
+      "BIT-django-2021-28658",
+      "CVE-2021-28658",
+      "PYSEC-2021-6"
+     ],
+     "fixed": "2.2.20",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xgxc-v2qg-chmh"
+    },
+    {
+     "id": "PYSEC-2019-10",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-12781",
+      "GHSA-6c7v-2f49-8h26"
+     ],
+     "fixed": "1.11.22",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-10"
+    },
+    {
+     "id": "PYSEC-2019-11",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14232",
+      "GHSA-c4qh-4vgv-qc6g"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-11"
+    },
+    {
+     "id": "PYSEC-2019-12",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14233",
+      "GHSA-h5jv-4p7w-64jg"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-12"
+    },
+    {
+     "id": "PYSEC-2019-13",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14234",
+      "GHSA-6r97-cj55-9hrq"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-13"
+    },
+    {
+     "id": "PYSEC-2019-14",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-14235",
+      "GHSA-v9qg-3j8p-r63v"
+     ],
+     "fixed": "1.11.23",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-14"
+    },
+    {
+     "id": "PYSEC-2019-15",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-19118",
+      "GHSA-hvmf-r92r-27hr"
+     ],
+     "fixed": "2.1.15",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-15"
+    },
+    {
+     "id": "PYSEC-2019-16",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-19844",
+      "GHSA-vfq6-hq5r-27r6"
+     ],
+     "fixed": "1.11.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-16"
+    },
+    {
+     "id": "PYSEC-2019-79",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-12308",
+      "GHSA-7rp2-fm2h-wchj"
+     ],
+     "fixed": "1.11.21",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2019-79"
+    },
+    {
+     "id": "PYSEC-2020-31",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-13254",
+      "CVE-2020-13254",
+      "GHSA-wpjr-j57x-wxfw"
+     ],
+     "fixed": "2.2.13",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-31"
+    },
+    {
+     "id": "PYSEC-2020-32",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-13596",
+      "CVE-2020-13596",
+      "GHSA-2m34-jcjv-45xf"
+     ],
+     "fixed": "2.2.13",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-32"
+    },
+    {
+     "id": "PYSEC-2020-33",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-24583",
+      "CVE-2020-24583",
+      "GHSA-m6gj-h9gm-gw44"
+     ],
+     "fixed": "2.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-33"
+    },
+    {
+     "id": "PYSEC-2020-34",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-24584",
+      "CVE-2020-24584",
+      "GHSA-fr28-569j-53c4"
+     ],
+     "fixed": "2.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-34"
+    },
+    {
+     "id": "PYSEC-2020-35",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-7471",
+      "CVE-2020-7471",
+      "GHSA-hmr4-m2h5-33qx"
+     ],
+     "fixed": "1.11.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-35"
+    },
+    {
+     "id": "PYSEC-2020-36",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2020-9402",
+      "CVE-2020-9402",
+      "GHSA-3gh2-xw74-jmcw"
+     ],
+     "fixed": "1.11.29",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2020-36"
+    },
+    {
+     "id": "PYSEC-2021-439",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-44420",
+      "CVE-2021-44420",
+      "GHSA-v6rh-hp5x-86rv"
+     ],
+     "fixed": "2.2.25",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-439"
+    },
+    {
+     "id": "PYSEC-2021-6",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-28658",
+      "CVE-2021-28658",
+      "GHSA-xgxc-v2qg-chmh"
+     ],
+     "fixed": "2.2.20",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-6"
+    },
+    {
+     "id": "PYSEC-2021-7",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-31542",
+      "CVE-2021-31542",
+      "GHSA-rxjp-mfm9-w4wr"
+     ],
+     "fixed": "2.2.21",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-7"
+    },
+    {
+     "id": "PYSEC-2021-8",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-32052",
+      "CVE-2021-32052",
+      "GHSA-qm57-vhq3-3fwf"
+     ],
+     "fixed": "2.2.22",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-8"
+    },
+    {
+     "id": "PYSEC-2021-9",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-3281",
+      "CVE-2021-3281",
+      "GHSA-fvgf-6h6h-3322"
+     ],
+     "fixed": "2.2.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-9"
+    },
+    {
+     "id": "PYSEC-2021-98",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-33203",
+      "CVE-2021-33203",
+      "GHSA-68w8-qjq3-2gfm"
+     ],
+     "fixed": "2.2.24",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-98"
+    },
+    {
+     "id": "PYSEC-2021-99",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-33571",
+      "CVE-2021-33571",
+      "GHSA-p99v-5w3c-jqq9"
+     ],
+     "fixed": "2.2.24",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-99"
+    },
+    {
+     "id": "PYSEC-2022-1",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-45115",
+      "CVE-2021-45115",
+      "GHSA-53qw-q765-4fww"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-1"
+    },
+    {
+     "id": "PYSEC-2022-19",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2022-22818",
+      "CVE-2022-22818",
+      "GHSA-95rw-fx8r-36v6"
+     ],
+     "fixed": "2.2.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-19"
+    },
+    {
+     "id": "PYSEC-2022-190",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2022-28346",
+      "CVE-2022-28346",
+      "GHSA-2gwj-7jmv-h26r"
+     ],
+     "fixed": "2.2.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-190"
+    },
+    {
+     "id": "PYSEC-2022-191",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2022-28347",
+      "CVE-2022-28347",
+      "GHSA-w24h-v9qh-8gxj"
+     ],
+     "fixed": "2.2.28",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-191"
+    },
+    {
+     "id": "PYSEC-2022-2",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-45116",
+      "CVE-2021-45116",
+      "GHSA-8c5j-9r9f-c6w8"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-2"
+    },
+    {
+     "id": "PYSEC-2022-20",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2022-23833",
+      "CVE-2022-23833",
+      "GHSA-6cw3-g6wv-c2xv"
+     ],
+     "fixed": "2.2.27",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-20"
+    },
+    {
+     "id": "PYSEC-2022-3",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2021-45452",
+      "CVE-2021-45452",
+      "GHSA-jrh2-hc4r-7jwx"
+     ],
+     "fixed": "2.2.26",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2022-3"
+    },
+    {
+     "id": "PYSEC-2026-1297",
+     "summary": "Django allows enumeration of user e-mail addresses",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2024-45231",
+      "CVE-2024-45231",
+      "GHSA-rrqc-c2jx-6jgv"
+     ],
+     "fixed": "4.2.16",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1297"
+    },
+    {
+     "id": "PYSEC-2026-3717",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2026-15830",
+      "CVE-2026-15830",
+      "GHSA-q238-5cxm-5c9h"
+     ],
+     "fixed": "5.2.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3717"
+    },
+    {
+     "id": "PYSEC-2026-4035",
+     "summary": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "BIT-django-2026-15307",
+      "CVE-2026-15307",
+      "GHSA-wvqv-fj8w-qmhm"
+     ],
+     "fixed": "5.2.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4035"
+    },
+    {
+     "id": "PYSEC-2026-628",
+     "summary": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2019-11358",
+      "DRUPAL-CORE-2019-006",
+      "GHSA-6c3j-c64m-qhgq"
+     ],
+     "fixed": "2.1.9",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-628"
+    }
+   ]
+  },
+  {
+   "version": "5.2.10",
+   "published_at": "2026-01-06T18:55:20.009804Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.1",
+   "published_at": "2026-01-06T18:55:46.175833Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.2",
+   "published_at": "2026-02-03T13:50:15.501752Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.11",
+   "published_at": "2026-02-03T13:52:42.470844Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.2.28",
+   "published_at": "2026-02-03T13:55:09.798380Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.3",
+   "published_at": "2026-03-03T13:55:10.552052Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.12",
+   "published_at": "2026-03-03T13:56:01.174271Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.2.29",
+   "published_at": "2026-03-03T13:56:36.495094Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.4",
+   "published_at": "2026-04-07T13:55:37.999802Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.13",
+   "published_at": "2026-04-07T14:02:08.883722Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.2.30",
+   "published_at": "2026-04-07T14:05:38.241693Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.5",
+   "published_at": "2026-05-05T13:54:33.532019Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.14",
+   "published_at": "2026-05-05T13:57:25.795150Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1a1",
+   "published_at": "2026-05-20T19:40:43.638389Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.6",
+   "published_at": "2026-06-03T13:02:41.720263Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.15",
+   "published_at": "2026-06-03T13:03:31.329780Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1b1",
+   "published_at": "2026-06-24T17:34:04.435675Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.7",
+   "published_at": "2026-07-07T13:51:20.007807Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.16",
+   "published_at": "2026-07-07T13:52:11.223969Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1rc1",
+   "published_at": "2026-07-22T20:07:43.766076Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.8",
+   "published_at": "2026-08-04T15:03:35.138697Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "5.2.17",
+   "published_at": "2026-08-04T15:03:59.100926Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1",
+   "published_at": "2026-08-05T19:21:47.285453Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1.1",
+   "published_at": "2026-09-02T17:20:39.153093Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.1.2",
+   "published_at": "2026-10-06T12:53:17.381365Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.9",
+   "published_at": "2026-10-06T12:57:52.649734Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "5.2.18",
+   "published_at": "2026-10-06T13:01:04.413659Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "6.1.3",
+   "published_at": "2026-11-03T15:21:19.640897Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "6.0.10",
+   "published_at": "2026-11-03T15:21:43.691832Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "5.2.19",
+   "published_at": "2026-11-03T15:22:03.670907Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.12",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

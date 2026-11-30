@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dep-guard-mcp"
+version = "0.1.0"
+description = "StacklokLabs/osv-mcp × YawLabs/npmjs-mcp — before adding a dependency: weigh its license, advisories, maintenance, install hooks and name distance, and pick the nearest safe version."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "dependencies", "supply-chain", "license", "osv", "npm", "pypi"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dep-guard = "dep_guard.cli:main"
+dep-guard-mcp = "dep_guard.server:main"
+dep-guard-fetch = "dep_guard.fetch:main"
+
+[tool.setuptools.packages.find]
+include = ["dep_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"

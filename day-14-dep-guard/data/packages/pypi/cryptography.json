@@ -1,0 +1,908 @@
+{
+ "ecosystem": "pypi",
+ "name": "cryptography",
+ "fetched_at": "2026-11-29T23:49:04Z",
+ "sources": [
+  "pypi.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://pypi.org/project/cryptography/",
+ "latest": "50.0.2",
+ "repository": "",
+ "downloads_last_month": 0,
+ "notes": [],
+ "versions": [
+  {
+   "version": "3.3.1",
+   "published_at": "2020-12-10T02:17:45.857719Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "non-standard"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-3ww4-gg4f-jr7f",
+     "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2023-50782",
+      "PYSEC-2026-1283"
+     ],
+     "fixed": "42.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3ww4-gg4f-jr7f"
+    },
+    {
+     "id": "GHSA-537c-gmf6-5ccf",
+     "summary": "Vulnerable OpenSSL included in cryptography wheels",
+     "severity": "HIGH",
+     "aliases": [],
+     "fixed": "48.0.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-537c-gmf6-5ccf"
+    },
+    {
+     "id": "GHSA-5cpq-8wj7-hf2v",
+     "summary": "Vulnerable OpenSSL included in cryptography wheels",
+     "severity": "LOW",
+     "aliases": [],
+     "fixed": "41.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5cpq-8wj7-hf2v"
+    },
+    {
+     "id": "GHSA-9v9h-cgj8-h64p",
+     "summary": "Null pointer dereference in PKCS12 parsing",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2024-0727",
+      "PYSEC-2026-1285"
+     ],
+     "fixed": "42.0.2",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-9v9h-cgj8-h64p"
+    },
+    {
+     "id": "GHSA-jfhm-5ghh-2f97",
+     "summary": "cryptography vulnerable to NULL-dereference when loading PKCS7 certificates",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2023-49083",
+      "PYSEC-2023-254"
+     ],
+     "fixed": "41.0.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jfhm-5ghh-2f97"
+    },
+    {
+     "id": "GHSA-jm77-qphf-c4w8",
+     "summary": "pyca/cryptography's wheels include vulnerable OpenSSL",
+     "severity": "LOW",
+     "aliases": [],
+     "fixed": "41.0.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jm77-qphf-c4w8"
+    },
+    {
+     "id": "GHSA-m959-cc7f-wv43",
+     "summary": "cryptography has incomplete DNS name constraint enforcement on peer names",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2026-34073",
+      "PYSEC-2026-35"
+     ],
+     "fixed": "46.0.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m959-cc7f-wv43"
+    },
+    {
+     "id": "GHSA-r6ph-v2qm-q3c2",
+     "summary": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-26007",
+      "PYSEC-2026-2141"
+     ],
+     "fixed": "46.0.5",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r6ph-v2qm-q3c2"
+    },
+    {
+     "id": "GHSA-rhm9-p9w5-fwm7",
+     "summary": "PyCA Cryptography symmetrically encrypting large values can lead to integer overflow",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2020-36242",
+      "PYSEC-2021-63"
+     ],
+     "fixed": "3.3.2",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-rhm9-p9w5-fwm7"
+    },
+    {
+     "id": "GHSA-v8gr-m533-ghj9",
+     "summary": "Vulnerable OpenSSL included in cryptography wheels",
+     "severity": "LOW",
+     "aliases": [],
+     "fixed": "41.0.4",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v8gr-m533-ghj9"
+    },
+    {
+     "id": "GHSA-w7pp-m8wf-vj6r",
+     "summary": "Cipher.update_into can corrupt memory if passed an immutable python object as the outbuf",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2023-23931",
+      "PYSEC-2023-11"
+     ],
+     "fixed": "39.0.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w7pp-m8wf-vj6r"
+    },
+    {
+     "id": "GHSA-x4qr-2fvf-3mr5",
+     "summary": "Vulnerable OpenSSL included in cryptography wheels",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2023-0286",
+      "PYSEC-2026-800",
+      "RUSTSEC-2023-0006"
+     ],
+     "fixed": "39.0.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-x4qr-2fvf-3mr5"
+    },
+    {
+     "id": "PYSEC-2021-63",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2020-36242",
+      "GHSA-rhm9-p9w5-fwm7"
+     ],
+     "fixed": "3.3.2",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-63"
+    },
+    {
+     "id": "PYSEC-2023-11",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-23931",
+      "GHSA-w7pp-m8wf-vj6r"
+     ],
+     "fixed": "39.0.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2023-11"
+    },
+    {
+     "id": "PYSEC-2023-254",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-49083",
+      "GHSA-jfhm-5ghh-2f97"
+     ],
+     "fixed": "41.0.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2023-254"
+    },
+    {
+     "id": "PYSEC-2026-1283",
+     "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-50782",
+      "GHSA-3ww4-gg4f-jr7f"
+     ],
+     "fixed": "42.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1283"
+    },
+    {
+     "id": "PYSEC-2026-1285",
+     "summary": "Null pointer dereference in PKCS12 parsing",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2024-0727",
+      "GHSA-9v9h-cgj8-h64p"
+     ],
+     "fixed": "42.0.2",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1285"
+    },
+    {
+     "id": "PYSEC-2026-2141",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-26007",
+      "GHSA-r6ph-v2qm-q3c2"
+     ],
+     "fixed": "46.0.5",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-2141"
+    },
+    {
+     "id": "PYSEC-2026-35",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-34073",
+      "GHSA-m959-cc7f-wv43"
+     ],
+     "fixed": "46.0.6",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-35"
+    },
+    {
+     "id": "PYSEC-2026-3553",
+     "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69249",
+      "GHSA-jwv3-5hgf-82ww"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3553"
+    },
+    {
+     "id": "PYSEC-2026-3554",
+     "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69248",
+      "GHSA-m2h6-j472-rp4c"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3554"
+    },
+    {
+     "id": "PYSEC-2026-800",
+     "summary": "Vulnerable OpenSSL included in cryptography wheels",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-0286",
+      "GHSA-x4qr-2fvf-3mr5",
+      "RUSTSEC-2023-0006"
+     ],
+     "fixed": "39.0.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-800"
+    }
+   ]
+  },
+  {
+   "version": "43.0.0",
+   "published_at": "2024-07-20T16:38:04.881119Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "43.0.1",
+   "published_at": "2024-09-03T20:03:18.051351Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "43.0.3",
+   "published_at": "2024-10-18T15:57:36.753864Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "44.0.0",
+   "published_at": "2024-11-27T18:05:55.475161Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "44.0.1",
+   "published_at": "2025-02-11T15:49:32.752589Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "44.0.2",
+   "published_at": "2025-03-02T00:00:06.528476Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "44.0.3",
+   "published_at": "2025-05-02T19:34:50.665865Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.0",
+   "published_at": "2025-05-17T16:16:52.995911Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": true,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.1",
+   "published_at": "2025-05-17T17:09:25.339246Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.2",
+   "published_at": "2025-05-18T02:45:12.495538Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.3",
+   "published_at": "2025-05-25T14:16:12.220830Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.4",
+   "published_at": "2025-06-10T00:02:38.826981Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.5",
+   "published_at": "2025-07-02T13:05:01.514917Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.6",
+   "published_at": "2025-08-05T23:58:23.464210Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "45.0.7",
+   "published_at": "2025-09-01T11:13:59.684906Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.0",
+   "published_at": "2025-09-16T21:05:52.026049Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.1",
+   "published_at": "2025-09-17T00:08:36.807685Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.2",
+   "published_at": "2025-10-01T00:27:22.947108Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.3",
+   "published_at": "2025-10-15T23:16:52.239359Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.4",
+   "published_at": "2026-01-28T00:23:07.515047Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.5",
+   "published_at": "2026-02-10T19:17:08.274361Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.6",
+   "published_at": "2026-03-25T23:33:22.096827Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "46.0.7",
+   "published_at": "2026-04-08T01:56:17.157787Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "47.0.0",
+   "published_at": "2026-04-24T19:53:03.864112Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "48.0.0",
+   "published_at": "2026-05-04T22:57:36.803255Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "48.0.1",
+   "published_at": "2026-06-09T22:30:53.162113Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "Apache-2.0 OR BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-g6cj-pr64-35w5",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-69247",
+      "PYSEC-2026-3552"
+     ],
+     "fixed": "50.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5"
+    },
+    {
+     "id": "GHSA-jwv3-5hgf-82ww",
+     "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-69249",
+      "PYSEC-2026-3553"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jwv3-5hgf-82ww"
+    },
+    {
+     "id": "GHSA-m2h6-j472-rp4c",
+     "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-69248",
+      "PYSEC-2026-3554"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m2h6-j472-rp4c"
+    },
+    {
+     "id": "PYSEC-2026-3552",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69247",
+      "GHSA-g6cj-pr64-35w5"
+     ],
+     "fixed": "50.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3552"
+    },
+    {
+     "id": "PYSEC-2026-3553",
+     "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69249",
+      "GHSA-jwv3-5hgf-82ww"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3553"
+    },
+    {
+     "id": "PYSEC-2026-3554",
+     "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69248",
+      "GHSA-m2h6-j472-rp4c"
+     ],
+     "fixed": "49.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3554"
+    }
+   ]
+  },
+  {
+   "version": "49.0.0",
+   "published_at": "2026-06-12T20:01:21.305600Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "Apache-2.0 OR BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-g6cj-pr64-35w5",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-69247",
+      "PYSEC-2026-3552"
+     ],
+     "fixed": "50.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g6cj-pr64-35w5"
+    },
+    {
+     "id": "PYSEC-2026-3552",
+     "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-69247",
+      "GHSA-g6cj-pr64-35w5"
+     ],
+     "fixed": "50.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-3552"
+    }
+   ]
+  },
+  {
+   "version": "50.0.0",
+   "published_at": "2026-07-31T14:23:33.331759Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "Apache-2.0 OR BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "50.0.1",
+   "published_at": "2026-08-25T19:44:03.155112Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "Apache-2.0 OR BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "50.0.2",
+   "published_at": "2026-09-30T14:43:44.339921Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "Apache-2.0 OR BSD-3-Clause"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": "!=3.9.0,!=3.9.1,>=3.9",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

@@ -1,0 +1,1310 @@
+{
+ "ecosystem": "pypi",
+ "name": "urllib3",
+ "fetched_at": "2026-11-29T23:49:17Z",
+ "sources": [
+  "pypi.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://pypi.org/project/urllib3/",
+ "latest": "2.8.0",
+ "repository": "https://github.com/urllib3/urllib3",
+ "downloads_last_month": 0,
+ "notes": [],
+ "versions": [
+  {
+   "version": "1.26.4",
+   "published_at": "2021-03-15T15:04:35.709960Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-2xpw-w6gg-jr37",
+     "summary": "urllib3 streaming API improperly handles highly compressed data",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2025-66471",
+      "PYSEC-2026-1994"
+     ],
+     "fixed": "2.6.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37"
+    },
+    {
+     "id": "GHSA-34jh-p97f-mpxf",
+     "summary": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2024-37891",
+      "PYSEC-2026-1995"
+     ],
+     "fixed": "1.26.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-34jh-p97f-mpxf"
+    },
+    {
+     "id": "GHSA-38jv-5279-wg99",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-21441",
+      "PYSEC-2026-1996"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99"
+    },
+    {
+     "id": "GHSA-8988-9cw3-xx77",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97687",
+      "PYSEC-2026-4175"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+    },
+    {
+     "id": "GHSA-g4mx-q9vg-27p4",
+     "summary": "urllib3's request body not stripped after redirect from 303 status changes request method to GET",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2023-45803",
+      "PYSEC-2023-212"
+     ],
+     "fixed": "1.26.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-g4mx-q9vg-27p4"
+    },
+    {
+     "id": "GHSA-gm62-xv2j-4w53",
+     "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2025-66418",
+      "PYSEC-2026-1998"
+     ],
+     "fixed": "2.6.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53"
+    },
+    {
+     "id": "GHSA-pq67-6m6q-mj2v",
+     "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2025-50181",
+      "PYSEC-2026-1999"
+     ],
+     "fixed": "2.5.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pq67-6m6q-mj2v"
+    },
+    {
+     "id": "GHSA-q2q7-5pp4-w6pg",
+     "summary": "Catastrophic backtracking in URL authority parser when passed URL containing many @ characters",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2021-33503",
+      "PYSEC-2021-108"
+     ],
+     "fixed": "1.26.5",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-q2q7-5pp4-w6pg"
+    },
+    {
+     "id": "GHSA-qccp-gfcp-xxvc",
+     "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44431",
+      "PYSEC-2026-141"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc"
+    },
+    {
+     "id": "GHSA-v845-jxx5-vc9f",
+     "summary": "`Cookie` HTTP header isn't stripped on cross-origin redirects",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2023-43804",
+      "PYSEC-2023-192"
+     ],
+     "fixed": "1.26.17",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-v845-jxx5-vc9f"
+    },
+    {
+     "id": "GHSA-vxq7-64xx-v4gw",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97689",
+      "PYSEC-2026-4177"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+    },
+    {
+     "id": "PYSEC-2021-108",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2021-33503",
+      "GHSA-q2q7-5pp4-w6pg"
+     ],
+     "fixed": "1.26.5",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2021-108"
+    },
+    {
+     "id": "PYSEC-2023-192",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-43804",
+      "GHSA-v845-jxx5-vc9f"
+     ],
+     "fixed": "01220354d389cd05474713f8c982d05c9b17aafb",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2023-192"
+    },
+    {
+     "id": "PYSEC-2023-212",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2023-45803",
+      "GHSA-g4mx-q9vg-27p4"
+     ],
+     "fixed": "1.26.18",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2023-212"
+    },
+    {
+     "id": "PYSEC-2026-141",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44431",
+      "GHSA-qccp-gfcp-xxvc"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-141"
+    },
+    {
+     "id": "PYSEC-2026-1994",
+     "summary": "urllib3 streaming API improperly handles highly compressed data",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2025-66471",
+      "GHSA-2xpw-w6gg-jr37"
+     ],
+     "fixed": "2.6.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1994"
+    },
+    {
+     "id": "PYSEC-2026-1995",
+     "summary": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2024-37891",
+      "GHSA-34jh-p97f-mpxf"
+     ],
+     "fixed": "1.26.19",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1995"
+    },
+    {
+     "id": "PYSEC-2026-1996",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-21441",
+      "GHSA-38jv-5279-wg99"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1996"
+    },
+    {
+     "id": "PYSEC-2026-1998",
+     "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2025-66418",
+      "GHSA-gm62-xv2j-4w53"
+     ],
+     "fixed": "2.6.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1998"
+    },
+    {
+     "id": "PYSEC-2026-1999",
+     "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2025-50181",
+      "GHSA-pq67-6m6q-mj2v"
+     ],
+     "fixed": "2.5.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1999"
+    },
+    {
+     "id": "PYSEC-2026-4175",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4175"
+    },
+    {
+     "id": "PYSEC-2026-4177",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+    }
+   ]
+  },
+  {
+   "version": "1.26.14",
+   "published_at": "2023-01-11T13:04:57.170894Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.15",
+   "published_at": "2023-03-11T00:01:39.031079Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.0a4",
+   "published_at": "2023-04-25T18:57:08.634678Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": true,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.0",
+   "published_at": "2023-04-26T17:21:22.577020Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": true,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.1",
+   "published_at": "2023-04-30T09:00:04.268953Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": true,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.2",
+   "published_at": "2023-05-03T22:37:13.760873Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.16",
+   "published_at": "2023-05-23T12:18:41.548302Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.3",
+   "published_at": "2023-06-07T10:59:09.651459Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.4",
+   "published_at": "2023-07-19T15:51:22.189776Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.5",
+   "published_at": "2023-09-20T07:30:33.595386Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.17",
+   "published_at": "2023-10-02T17:22:28.101314Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.6",
+   "published_at": "2023-10-02T17:22:34.932865Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.0.7",
+   "published_at": "2023-10-17T17:46:48.538593Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.18",
+   "published_at": "2023-10-17T17:47:01.725249Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.1.0",
+   "published_at": "2023-11-13T12:29:42.719227Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.2.0",
+   "published_at": "2024-01-30T15:18:04.978871Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.2.1",
+   "published_at": "2024-02-18T03:55:54.704486Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.2.2",
+   "published_at": "2024-06-17T13:40:07.795777Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.19",
+   "published_at": "2024-06-17T14:53:31.589461Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.26.20",
+   "published_at": "2024-08-29T15:43:08.921610Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.2.3",
+   "published_at": "2024-09-12T10:52:16.589559Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.3.0",
+   "published_at": "2024-12-22T07:47:28.074156Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.4.0",
+   "published_at": "2025-04-10T15:23:37.377011Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.5.0",
+   "published_at": "2025-06-18T14:07:40.390656Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.6.0",
+   "published_at": "2025-12-05T15:08:45.983238Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "2.6.1",
+   "published_at": "2025-12-08T15:25:25.510965Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-38jv-5279-wg99",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-21441",
+      "PYSEC-2026-1996"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99"
+    },
+    {
+     "id": "GHSA-8988-9cw3-xx77",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97687",
+      "PYSEC-2026-4175"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+    },
+    {
+     "id": "GHSA-mf9v-mfxr-j63j",
+     "summary": "urllib3: Decompression-bomb safeguards bypassed in parts of the streaming API",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44432",
+      "PYSEC-2026-142"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mf9v-mfxr-j63j"
+    },
+    {
+     "id": "GHSA-qccp-gfcp-xxvc",
+     "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44431",
+      "PYSEC-2026-141"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc"
+    },
+    {
+     "id": "GHSA-vxq7-64xx-v4gw",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97689",
+      "PYSEC-2026-4177"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+    },
+    {
+     "id": "PYSEC-2026-141",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44431",
+      "GHSA-qccp-gfcp-xxvc"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-141"
+    },
+    {
+     "id": "PYSEC-2026-142",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44432",
+      "GHSA-mf9v-mfxr-j63j"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-142"
+    },
+    {
+     "id": "PYSEC-2026-1996",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-21441",
+      "GHSA-38jv-5279-wg99"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1996"
+    },
+    {
+     "id": "PYSEC-2026-4175",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4175"
+    },
+    {
+     "id": "PYSEC-2026-4177",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+    }
+   ]
+  },
+  {
+   "version": "2.6.2",
+   "published_at": "2025-12-11T15:56:38.584804Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-38jv-5279-wg99",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-21441",
+      "PYSEC-2026-1996"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99"
+    },
+    {
+     "id": "GHSA-8988-9cw3-xx77",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97687",
+      "PYSEC-2026-4175"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+    },
+    {
+     "id": "GHSA-gh4c-6fx4-qh6g",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-97688",
+      "PYSEC-2026-4176"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g"
+    },
+    {
+     "id": "GHSA-mf9v-mfxr-j63j",
+     "summary": "urllib3: Decompression-bomb safeguards bypassed in parts of the streaming API",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44432",
+      "PYSEC-2026-142"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mf9v-mfxr-j63j"
+    },
+    {
+     "id": "GHSA-qccp-gfcp-xxvc",
+     "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44431",
+      "PYSEC-2026-141"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc"
+    },
+    {
+     "id": "GHSA-vxq7-64xx-v4gw",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97689",
+      "PYSEC-2026-4177"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+    },
+    {
+     "id": "PYSEC-2026-141",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44431",
+      "GHSA-qccp-gfcp-xxvc"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-141"
+    },
+    {
+     "id": "PYSEC-2026-142",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44432",
+      "GHSA-mf9v-mfxr-j63j"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-142"
+    },
+    {
+     "id": "PYSEC-2026-1996",
+     "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-21441",
+      "GHSA-38jv-5279-wg99"
+     ],
+     "fixed": "2.6.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-1996"
+    },
+    {
+     "id": "PYSEC-2026-4175",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4175"
+    },
+    {
+     "id": "PYSEC-2026-4176",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97688",
+      "GHSA-gh4c-6fx4-qh6g"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4176"
+    },
+    {
+     "id": "PYSEC-2026-4177",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+    }
+   ]
+  },
+  {
+   "version": "2.6.3",
+   "published_at": "2026-01-07T16:24:42.685091Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-8988-9cw3-xx77",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97687",
+      "PYSEC-2026-4175"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+    },
+    {
+     "id": "GHSA-gh4c-6fx4-qh6g",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-97688",
+      "PYSEC-2026-4176"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g"
+    },
+    {
+     "id": "GHSA-mf9v-mfxr-j63j",
+     "summary": "urllib3: Decompression-bomb safeguards bypassed in parts of the streaming API",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44432",
+      "PYSEC-2026-142"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mf9v-mfxr-j63j"
+    },
+    {
+     "id": "GHSA-qccp-gfcp-xxvc",
+     "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44431",
+      "PYSEC-2026-141"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc"
+    },
+    {
+     "id": "GHSA-vxq7-64xx-v4gw",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97689",
+      "PYSEC-2026-4177"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+    },
+    {
+     "id": "PYSEC-2026-141",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44431",
+      "GHSA-qccp-gfcp-xxvc"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-141"
+    },
+    {
+     "id": "PYSEC-2026-142",
+     "summary": "",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-44432",
+      "GHSA-mf9v-mfxr-j63j"
+     ],
+     "fixed": "2.7.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-142"
+    },
+    {
+     "id": "PYSEC-2026-4175",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4175"
+    },
+    {
+     "id": "PYSEC-2026-4176",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97688",
+      "GHSA-gh4c-6fx4-qh6g"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4176"
+    },
+    {
+     "id": "PYSEC-2026-4177",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+    }
+   ]
+  },
+  {
+   "version": "2.7.0",
+   "published_at": "2026-05-07T16:13:17.151740Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-8988-9cw3-xx77",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97687",
+      "PYSEC-2026-4175"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+    },
+    {
+     "id": "GHSA-gh4c-6fx4-qh6g",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-97688",
+      "PYSEC-2026-4176"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g"
+    },
+    {
+     "id": "GHSA-vxq7-64xx-v4gw",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-97689",
+      "PYSEC-2026-4177"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+    },
+    {
+     "id": "PYSEC-2026-4175",
+     "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97687",
+      "GHSA-8988-9cw3-xx77"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4175"
+    },
+    {
+     "id": "PYSEC-2026-4176",
+     "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97688",
+      "GHSA-gh4c-6fx4-qh6g"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4176"
+    },
+    {
+     "id": "PYSEC-2026-4177",
+     "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+     "severity": "UNKNOWN",
+     "aliases": [
+      "CVE-2026-97689",
+      "GHSA-vxq7-64xx-v4gw"
+     ],
+     "fixed": "2.8.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+    }
+   ]
+  },
+  {
+   "version": "2.8.0",
+   "published_at": "2026-09-15T19:29:34.577402Z",
+   "deprecated": "",
+   "license": "",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 0,
+   "dependencies": 0,
+   "unpacked_size": 0,
+   "requires_python": ">=3.10",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "ecosystem": "npm",
+ "name": "node-sass",
+ "fetched_at": "2026-11-29T23:48:54Z",
+ "sources": [
+  "registry.npmjs.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://www.npmjs.com/package/node-sass",
+ "latest": "9.0.0",
+ "repository": "git+https://github.com/sass/node-sass.git",
+ "downloads_last_month": 3484415,
+ "notes": [],
+ "versions": [
+  {
+   "version": "4.5.2",
+   "published_at": "2017-03-29T06:30:58.593Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 18,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.5.3",
+   "published_at": "2017-05-16T14:58:38.284Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 18,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.6.0",
+   "published_at": "2017-11-03T23:00:40.337Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 18,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.6.1",
+   "published_at": "2017-11-11T23:06:07.461Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 18,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.7.1",
+   "published_at": "2017-11-17T23:34:03.869Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.7.2",
+   "published_at": "2017-11-20T21:50:28.943Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 0,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.8.1",
+   "published_at": "2018-03-11T09:53:43.531Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1829050,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.8.2",
+   "published_at": "2018-03-13T13:08:01.189Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1829195,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.8.3",
+   "published_at": "2018-03-18T23:40:23.699Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1836658,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.9.0",
+   "published_at": "2018-04-25T16:21:18.844Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1849202,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.9.1",
+   "published_at": "2018-07-05T10:15:19.331Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1840981,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.9.2",
+   "published_at": "2018-07-08T06:38:57.281Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 7,
+   "dependencies": 19,
+   "unpacked_size": 1849333,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.9.3",
+   "published_at": "2018-08-09T13:03:15.598Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 19,
+   "unpacked_size": 1849333,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.9.4",
+   "published_at": "2018-10-15T07:53:45.672Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 19,
+   "unpacked_size": 1855321,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.10.0",
+   "published_at": "2018-11-04T07:13:47.082Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 19,
+   "unpacked_size": 1849371,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.11.0",
+   "published_at": "2018-11-15T11:39:45.989Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 19,
+   "unpacked_size": 1848155,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.12.0",
+   "published_at": "2019-04-27T02:37:54.201Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 17,
+   "unpacked_size": 1848407,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.13.0",
+   "published_at": "2019-10-24T06:51:57.195Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 4,
+   "dependencies": 17,
+   "unpacked_size": 1848548,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.13.1",
+   "published_at": "2020-01-16T12:47:40.307Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 2,
+   "dependencies": 17,
+   "unpacked_size": 1850084,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.14.0",
+   "published_at": "2020-04-23T10:17:26.875Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 2,
+   "dependencies": 17,
+   "unpacked_size": 1850228,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "4.14.1",
+   "published_at": "2020-05-04T23:42:29.967Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "prepublish": "not-in-install && node scripts/prepublish.js || in-install",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 2,
+   "dependencies": 17,
+   "unpacked_size": 1850227,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-r8f7-9pfq-mjmv",
+     "summary": "Improper Certificate Validation in node-sass",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2020-24025"
+     ],
+     "fixed": "7.0.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-r8f7-9pfq-mjmv"
+    }
+   ]
+  },
+  {
+   "version": "5.0.0",
+   "published_at": "2020-10-31T13:53:38.530Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 16,
+   "unpacked_size": 1844800,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.0",
+   "published_at": "2021-05-08T15:34:55.950Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 16,
+   "unpacked_size": 1844413,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "6.0.1",
+   "published_at": "2021-06-24T08:34:49.107Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 15,
+   "unpacked_size": 1844708,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "7.0.0",
+   "published_at": "2021-12-06T12:11:39.975Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 15,
+   "unpacked_size": 4651949,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "7.0.1",
+   "published_at": "2021-12-27T06:29:50.520Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 15,
+   "unpacked_size": 4651949,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "7.0.2",
+   "published_at": "2022-09-08T02:33:46.540Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 14,
+   "unpacked_size": 4650187,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "7.0.3",
+   "published_at": "2022-09-08T08:37:32.202Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 15,
+   "unpacked_size": 4640242,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "8.0.0",
+   "published_at": "2022-11-09T10:19:45.412Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 14,
+   "unpacked_size": 10233790,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "9.0.0",
+   "published_at": "2023-05-20T06:03:42.097Z",
+   "deprecated": "Node Sass is no longer supported. Please use `sass` or `sass-embedded` instead.",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "maintainers": 3,
+   "dependencies": 14,
+   "unpacked_size": 1833350,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

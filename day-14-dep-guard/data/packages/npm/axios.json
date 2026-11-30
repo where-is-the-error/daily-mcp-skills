@@ -1,0 +1,846 @@
+{
+ "ecosystem": "npm",
+ "name": "axios",
+ "fetched_at": "2026-11-29T23:48:38Z",
+ "sources": [
+  "registry.npmjs.org",
+  "api.osv.dev",
+  "api.deps.dev"
+ ],
+ "registry_url": "https://www.npmjs.com/package/axios",
+ "latest": "1.21.1",
+ "repository": "git+https://github.com/axios/axios.git",
+ "downloads_last_month": 606916817,
+ "notes": [],
+ "versions": [
+  {
+   "version": "0.21.4",
+   "published_at": "2021-09-06T15:35:43.073Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 4,
+   "dependencies": 1,
+   "unpacked_size": 375349,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": [
+    {
+     "id": "GHSA-3g43-6gmg-66jw",
+     "summary": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44495"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3g43-6gmg-66jw"
+    },
+    {
+     "id": "GHSA-3p68-rc4w-qgx5",
+     "summary": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2025-62718"
+     ],
+     "fixed": "0.31.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-3p68-rc4w-qgx5"
+    },
+    {
+     "id": "GHSA-43fc-jf86-j433",
+     "summary": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-25639"
+     ],
+     "fixed": "0.30.3",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-43fc-jf86-j433"
+    },
+    {
+     "id": "GHSA-5c9x-8gcm-mpgx",
+     "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42034"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-5c9x-8gcm-mpgx"
+    },
+    {
+     "id": "GHSA-62hf-57xw-28j9",
+     "summary": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42039"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-62hf-57xw-28j9"
+    },
+    {
+     "id": "GHSA-6chq-wfr3-2hj9",
+     "summary": "Axios: Header Injection via Prototype Pollution",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-42035"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-6chq-wfr3-2hj9"
+    },
+    {
+     "id": "GHSA-7q8q-rj6j-mhjq",
+     "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-67319"
+     ],
+     "fixed": "0.33.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-7q8q-rj6j-mhjq"
+    },
+    {
+     "id": "GHSA-898c-q2cr-xwhg",
+     "summary": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-44490"
+     ],
+     "fixed": "0.32.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-898c-q2cr-xwhg"
+    },
+    {
+     "id": "GHSA-fvcv-3m26-pcqx",
+     "summary": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-40175"
+     ],
+     "fixed": "0.31.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-fvcv-3m26-pcqx"
+    },
+    {
+     "id": "GHSA-hfxv-24rg-xrqf",
+     "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44496"
+     ],
+     "fixed": "0.32.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-hfxv-24rg-xrqf"
+    },
+    {
+     "id": "GHSA-j5f8-grm9-p9fc",
+     "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44486"
+     ],
+     "fixed": "0.32.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-j5f8-grm9-p9fc"
+    },
+    {
+     "id": "GHSA-jr5f-v2jv-69x6",
+     "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2025-27152"
+     ],
+     "fixed": "0.30.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-jr5f-v2jv-69x6"
+    },
+    {
+     "id": "GHSA-m7pr-hjqh-92cm",
+     "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42038"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-m7pr-hjqh-92cm"
+    },
+    {
+     "id": "GHSA-mmx7-hfxf-jppx",
+     "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-67316"
+     ],
+     "fixed": "0.33.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-mmx7-hfxf-jppx"
+    },
+    {
+     "id": "GHSA-p92q-9vqr-4j8v",
+     "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44487"
+     ],
+     "fixed": "0.32.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-p92q-9vqr-4j8v"
+    },
+    {
+     "id": "GHSA-pf86-5x62-jrwf",
+     "summary": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-42033"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pf86-5x62-jrwf"
+    },
+    {
+     "id": "GHSA-pjwm-pj3p-43mv",
+     "summary": "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-44492"
+     ],
+     "fixed": "0.32.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pjwm-pj3p-43mv"
+    },
+    {
+     "id": "GHSA-pmwg-cvhr-8vh7",
+     "summary": "Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+     "severity": "HIGH",
+     "aliases": [
+      "CVE-2026-42043"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-pmwg-cvhr-8vh7"
+    },
+    {
+     "id": "GHSA-vf2m-468p-8v99",
+     "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42036"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-vf2m-468p-8v99"
+    },
+    {
+     "id": "GHSA-w9j2-pvgh-6h63",
+     "summary": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42041"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-w9j2-pvgh-6h63"
+    },
+    {
+     "id": "GHSA-wf5p-g6vw-rhxx",
+     "summary": "Axios Cross-Site Request Forgery Vulnerability",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2023-45857"
+     ],
+     "fixed": "0.28.0",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-wf5p-g6vw-rhxx"
+    },
+    {
+     "id": "GHSA-xhjh-pmcv-23jw",
+     "summary": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+     "severity": "LOW",
+     "aliases": [
+      "CVE-2026-42040"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xhjh-pmcv-23jw"
+    },
+    {
+     "id": "GHSA-xx6v-rp6x-q39c",
+     "summary": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+     "severity": "MODERATE",
+     "aliases": [
+      "CVE-2026-42042"
+     ],
+     "fixed": "0.31.1",
+     "withdrawn": false,
+     "malware": false,
+     "url": "https://osv.dev/vulnerability/GHSA-xx6v-rp6x-q39c"
+    }
+   ]
+  },
+  {
+   "version": "1.12.1",
+   "published_at": "2025-09-12T14:19:34.109Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2238457,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.12.2",
+   "published_at": "2025-09-14T12:59:27.346Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2241796,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.30.2",
+   "published_at": "2025-09-27T10:29:01.127Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 872037,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.0",
+   "published_at": "2025-10-27T16:08:14.422Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2291032,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.1",
+   "published_at": "2025-10-28T18:55:32.544Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2291796,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.2",
+   "published_at": "2025-11-04T20:01:20.058Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2292298,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.3",
+   "published_at": "2026-01-25T14:21:38.842Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2333939,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.4",
+   "published_at": "2026-01-27T18:18:38.613Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2333264,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.5",
+   "published_at": "2026-02-08T11:05:13.696Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2338733,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.30.3",
+   "published_at": "2026-02-18T17:19:20.081Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 874741,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.13.6",
+   "published_at": "2026-02-27T15:35:51.983Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky install && npm run prepare:hooks"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2423319,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.14.0",
+   "published_at": "2026-03-27T19:01:40.915Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 4,
+   "dependencies": 3,
+   "unpacked_size": 2408136,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.15.0",
+   "published_at": "2026-04-08T16:09:38.623Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 2445962,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.31.0",
+   "published_at": "2026-04-12T09:59:51.437Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 886532,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.15.1",
+   "published_at": "2026-04-19T17:07:36.011Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 2503738,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.31.1",
+   "published_at": "2026-04-19T17:11:34.320Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 912411,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.15.2",
+   "published_at": "2026-04-21T17:53:03.731Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 2535735,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.16.0",
+   "published_at": "2026-05-02T15:04:00.274Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 2763426,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.32.0",
+   "published_at": "2026-05-04T18:08:25.798Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 963808,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.16.1",
+   "published_at": "2026-05-13T16:22:46.037Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 2813064,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.17.0",
+   "published_at": "2026-06-03T06:58:28.145Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 1652671,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "0.33.0",
+   "published_at": "2026-06-14T18:07:21.271Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 990575,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.18.0",
+   "published_at": "2026-06-14T18:07:37.143Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 1745809,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.18.1",
+   "published_at": "2026-06-22T18:28:17.985Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 1772607,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.19.0",
+   "published_at": "2026-07-29T17:07:54.912Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 1867705,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": false,
+   "advisories": []
+  },
+  {
+   "version": "1.20.0",
+   "published_at": "2026-08-26T08:20:14.517Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 1983343,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "0.34.0",
+   "published_at": "2026-09-16T07:18:01.205Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 1059523,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "1.21.0",
+   "published_at": "2026-10-27T07:18:54.313Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 2215223,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "0.35.0",
+   "published_at": "2026-11-03T07:17:49.288Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {},
+   "maintainers": 1,
+   "dependencies": 3,
+   "unpacked_size": 1149355,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  },
+  {
+   "version": "1.21.1",
+   "published_at": "2026-11-09T16:17:55.565Z",
+   "deprecated": "",
+   "license": "MIT",
+   "licenses_depsdev": [
+    "MIT"
+   ],
+   "yanked": false,
+   "install_scripts": {
+    "prepare": "husky"
+   },
+   "maintainers": 1,
+   "dependencies": 4,
+   "unpacked_size": 2235438,
+   "requires_python": "",
+   "prerelease": false,
+   "advisory_checked": true,
+   "advisories": []
+  }
+ ]
+}

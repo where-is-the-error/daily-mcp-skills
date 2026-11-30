@@ -1,0 +1,8 @@
+# 2021년에 멈춘 목록 — 한 번도 다시 잠그지 않았다
+urllib3==1.26.4
+requests==2.25.1
+PyYAML==5.3.1
+pill==1.0.0
+Django==2.2.0
+ansible==2.9.0
+cryptography==3.3.1
