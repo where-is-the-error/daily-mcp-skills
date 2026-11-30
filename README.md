@@ -30,6 +30,7 @@
 | 11 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) + [humanizer](https://github.com/blader/humanizer) | [`publish-guard`](day-11-publish-guard/) — 올리기 전 **파일 규격·음량·safe zone·AI 글투**, 고쳐도 사실은 안 지움 | 42+26 → 10 | 389 passed | 21.5s |
 | 12 | [mcp-server-chart](https://github.com/antvis/mcp-server-chart) + [dataviz-skills `roast-my-chart`](https://github.com/holtzy/dataviz-skills/tree/main/roast-my-chart) | [`chart-guard`](day-12-chart-guard/) — 차트를 올리기 전, **축이 만드는 화면 비율 vs 실제 값 비율**·규칙 41종·125자 alt | 27+1 → 10 | 432 passed | 21.5s |
 | 13 | [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) + [openapi-mcp-generator](https://github.com/harsha-iiiv/openapi-mcp-generator) | [`tool-budget`](day-13-tool-budget/) — 스펙을 툴로 옮기기 전, **툴 개수·토큰·이름 충돌·계약**을 재고 예산 안의 노출 계획 | 2+CLI → 11 | 339 passed | 21.5s |
+| 14 | [OSV MCP](https://github.com/StacklokLabs/osv-mcp) + [npm registry MCP](https://github.com/YawLabs/npmjs-mcp) | [`dep-guard`](day-14-dep-guard/) — 설치 전에 **라이선스·취약점·설치 훅·이름 거리**, 모르면 '모른다'고 말한다 · 다음 안전 버전 | 3+64 → 11 | 430 passed | 21.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -41,6 +42,39 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 14 미리보기
+
+```bash
+cd day-14-dep-guard
+pip install -e ".[dev]"
+python -m dep_guard.fetch npm axios lodash --limit 40 --versions 0.21.4
+dep-guard audit examples/portfolio-app/package.json      # 92/100 · 막음 (exit 2)
+dep-guard check npm axios --spec 0.21.4
+dep-guard upgrade npm axios 0.21.4                       # 0.28.0 (첫 수정) · 0.34.0 (같은 major)
+dep-guard typosquat lodahs                               # lodash — 편집 거리 1
+dep-guard license pypi ansible --allow GPL-3.0-or-later
+python tools/probe_live.py                               # 살아 있는 API 실측
+```
+
+```text
+매니페스트: examples/portfolio-app/package.json · npm · dev 2 · runtime 10
+
+규칙 통과율 92/100 · 판정 막음 · 막음 3 · 주의 19 · 참고 21
+
+설치 전에 고칠 것
+  · axios 0.21.4 — HIGH GHSA-3g43-6gmg-66jw. axios Vulnerable to Credential Theft …
+  · request 2.88.2 — 알려진 취약점 1건, 고친 버전이 없습니다 (MODERATE)
+
+OSV × deps.dev — 9개 버전 조언 id 완전 일치 · 라이선스 12개 일치
+인기 이름 255개 자기 점검 거짓 양성 0 · 심어 둔 오타 6/6
+```
+
+- 11개 툴: `read_manifest` · `audit` · `check_dependency` · `find_problems` · `license_policy` · `upgrade_path` · `typosquat_check` · `compare_versions` · `package_facts` · `rule_catalog` · `overview`
+- 규칙 **46종**(라이선스 11 · 보안·버전 16 · 유지보수 8 · 공급망 8 · 매니페스트 3) — 규칙마다 **문제 아닌 때**(`fine_when`)
+- **모르는 것을 통과로 바꾸지 않는다**: 스냅샷 없음 → 막음, OSV 미조회 → 주의
+- 실측: 공개 패키지 **10종 1,900개 버전**(평균 90.9ms) · 예제 4종 판정 **92 / 97 / 99 / 82** · 오프라인 검사 **16~42ms**
+- 읽기 전용 · 설치하지 않음 · 검사 중 네트워크 없음 · 코드 내용·lockfile·법률은 재지 않음
 
 ## Day 13 미리보기
 
