@@ -7,7 +7,7 @@
 
 from __future__ import annotations
 
-NPM_POPULAR: tuple[str, ...] = (
+NPM_POPULAR: tuple[str, ...] = tuple(dict.fromkeys((
     "lodash", "react", "react-dom", "express", "axios", "chalk", "commander", "debug",
     "request", "moment", "uuid", "async", "bluebird", "fs-extra", "glob", "minimist",
     "yargs", "dotenv", "jsonwebtoken", "bcrypt", "bcryptjs", "mongoose", "sequelize", "pg",
@@ -24,10 +24,10 @@ NPM_POPULAR: tuple[str, ...] = (
     "pinia", "vuex", "i18next", "dayjs", "date-fns", "luxon", "numeral", "slugify", "nanoid",
     "rimraf", "mkdirp", "globby", "fast-glob", "chokidar", "concurrently", "cross-env",
     "ts-node", "ts-jest", "left-pad", "event-stream", "colors", "faker", "node-uuid",
-    "crypto-js", "jsonwebtoken", "bcrypt", "helmet", "supertest", "nodemailer", "csv-parse",
-)
+    "crypto-js", "supertest", "csv-parse", "tslib", "esbuild", "node-gyp", "prebuild-install",
+)))
 
-PYPI_POPULAR: tuple[str, ...] = (
+PYPI_POPULAR: tuple[str, ...] = tuple(dict.fromkeys((
     "requests", "urllib3", "certifi", "idna", "charset-normalizer", "setuptools", "wheel",
     "pip", "numpy", "pandas", "scipy", "matplotlib", "seaborn", "scikit-learn", "tensorflow",
     "torch", "flask", "django", "fastapi", "starlette", "uvicorn", "gunicorn", "pydantic",
@@ -45,6 +45,6 @@ PYPI_POPULAR: tuple[str, ...] = (
     "faker", "factory-boy", "hypothesis", "mock", "responses", "requests-mock", "vcrpy",
     "moto", "pytest-asyncio", "anyio", "trio", "uvloop", "aiosqlite", "asyncpg", "alembic",
     "mako", "pydantic-settings", "python-multipart", "email-validator", "httptools", "watchfiles",
-)
+)))
 
 POPULAR = {"npm": NPM_POPULAR, "pypi": PYPI_POPULAR}

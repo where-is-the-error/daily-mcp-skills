@@ -73,7 +73,7 @@ OSV × deps.dev — 9개 버전 조언 id 완전 일치 · 라이선스 12개 �
 - 11개 툴: `read_manifest` · `audit` · `check_dependency` · `find_problems` · `license_policy` · `upgrade_path` · `typosquat_check` · `compare_versions` · `package_facts` · `rule_catalog` · `overview`
 - 규칙 **46종**(라이선스 11 · 보안·버전 16 · 유지보수 8 · 공급망 8 · 매니페스트 3) — 규칙마다 **문제 아닌 때**(`fine_when`)
 - **모르는 것을 통과로 바꾸지 않는다**: 스냅샷 없음 → 막음, OSV 미조회 → 주의
-- 실측: 공개 패키지 **10종 1,900개 버전**(평균 90.9ms) · 예제 4종 판정 **92 / 97 / 99 / 82** · 오프라인 검사 **16~42ms**
+- 실측: 공개 패키지 **10종 1,900개 버전**(평균 90.9ms) · 예제 4종 판정 **92 / 97 / 99 / 82** · 오프라인 검사 **20~48ms**
 - 읽기 전용 · 설치하지 않음 · 검사 중 네트워크 없음 · 코드 내용·lockfile·법률은 재지 않음
 
 ## Day 13 미리보기

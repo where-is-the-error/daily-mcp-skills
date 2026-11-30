@@ -421,7 +421,7 @@ def scene_rules(u: float) -> Image.Image:
     put(img, "스냅샷 없음 → 막음 · OSV 미조회 → 주의", 84, 1008, 22, "semibold", MUTED, alpha=c)
 
     put(img, "모든 규칙에 ‘문제 아닌 때’가 적혀 있다", 70, 1070, 23, "semibold", DIM, alpha=d)
-    footer(img, "예제 4종 실측 · 네트워크 없이 16~42ms")
+    footer(img, "예제 4종 실측 · 네트워크 없이 20~48ms")
     return img
 
 

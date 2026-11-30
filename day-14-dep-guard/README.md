@@ -184,10 +184,10 @@ python3 -m pytest -q      # 430 passed
 
 | 예제 | 의존성 | 통과율 | 판정 | 막음·주의·참고 | 시간 |
 |---|---|---|---|---|---|
-| `portfolio-app` (2021년 스타일 12개) | 12 | 92/100 | 막음 | 3 · 19 · 21 | 42ms |
-| `neutral-app` (최신 7개) | 7 | 97/100 | 막음 | 1 · 4 · 9 | 23ms |
-| `py-service/requirements.txt` | 5 | 99/100 | 보류 | 0 · 1 · 1 | 16ms |
-| `py-service/legacy-requirements.txt` | 7 | 82/100 | 막음 | 7 · 15 · 7 | 24ms |
+| `portfolio-app` (2021년 스타일 12개) | 12 | 92/100 | 막음 | 3 · 19 · 21 | 48ms |
+| `neutral-app` (최신 7개) | 7 | 97/100 | 막음 | 1 · 4 · 9 | 30ms |
+| `py-service/requirements.txt` | 5 | 99/100 | 보류 | 0 · 1 · 1 | 20ms |
+| `py-service/legacy-requirements.txt` | 7 | 82/100 | 막음 | 7 · 15 · 7 | 32ms |
 
 **4. 이름 유사성** — 인기 이름 255개 **자기 점검 거짓 양성 0**, 실제 스냅샷 이름 27개 **오탐 0**,
 심어 둔 오타 6개 **6/6 탐지**(`lodahs`→lodash, `expres`→express, `requsts`·`reqeusts`→requests,
