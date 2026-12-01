@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-guard-mcp"
+version = "0.1.0"
+description = "0xmortuex/subtitle-mcp × yanghhu/miragea-voiceover-skills — before publishing a clip: measure whether the subtitles can be read (units per second, lines, breaks, scene crossings), then fix timing and wrapping without losing a single word."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "subtitles", "srt", "webvtt", "captions", "shorts", "reels", "reading-speed"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+subtitle-guard = "subtitle_guard.cli:main"
+subtitle-guard-mcp = "subtitle_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["subtitle_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"
