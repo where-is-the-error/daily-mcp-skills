@@ -31,6 +31,7 @@
 | 12 | [mcp-server-chart](https://github.com/antvis/mcp-server-chart) + [dataviz-skills `roast-my-chart`](https://github.com/holtzy/dataviz-skills/tree/main/roast-my-chart) | [`chart-guard`](day-12-chart-guard/) — 차트를 올리기 전, **축이 만드는 화면 비율 vs 실제 값 비율**·규칙 41종·125자 alt | 27+1 → 10 | 432 passed | 21.5s |
 | 13 | [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) + [openapi-mcp-generator](https://github.com/harsha-iiiv/openapi-mcp-generator) | [`tool-budget`](day-13-tool-budget/) — 스펙을 툴로 옮기기 전, **툴 개수·토큰·이름 충돌·계약**을 재고 예산 안의 노출 계획 | 2+CLI → 11 | 339 passed | 21.5s |
 | 14 | [OSV MCP](https://github.com/StacklokLabs/osv-mcp) + [npm registry MCP](https://github.com/YawLabs/npmjs-mcp) | [`dep-guard`](day-14-dep-guard/) — 설치 전에 **라이선스·취약점·설치 훅·이름 거리**, 모르면 '모른다'고 말한다 · 다음 안전 버전 | 3+64 → 11 | 430 passed | 21.5s |
+| 15 | [subtitle-mcp](https://github.com/0xmortuex/subtitle-mcp) + [Miragea 세로 자막 스킬](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/koubo-ai-voiceover) | [`subtitle-guard`](day-15-subtitle-guard/) — 올리기 전에 자막이 **읽히는지**: 읽기 속도·줄·겹침·장면 경계, 기준 3가지(영화·세로·쇼츠), 시간과 줄만 고친다 | 10+1 → 11 | 309 passed | 21.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
