@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-guard-mcp"
+version = "0.1.0"
+description = "I-CAN-hack/pdf-mcp × PSPDFKit/nutrient-pdf-mcp-server — before sending a PDF: measure what it is still carrying (text under black boxes, white text, metadata, attachments, hidden layers, number-shaped strings), then actually remove it in a new file and re-measure."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "pdf", "redaction", "pii", "metadata", "privacy", "pymupdf"]
+dependencies = ["mcp>=2.3,<3", "pymupdf>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pillow>=10", "numpy>=1.26"]
+
+[project.scripts]
+pdf-guard = "pdf_guard.cli:main"
+pdf-guard-mcp = "pdf_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["pdf_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"
