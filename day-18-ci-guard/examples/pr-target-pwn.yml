@@ -1,0 +1,23 @@
+name: PR labeler
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Read title
+        run: |
+          echo "PR title: ${{ github.event.pull_request.title }}"
+          echo "BRANCH=${{ github.head_ref }}" >> $GITHUB_ENV
+      - name: Comment
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const title = "${{ github.event.pull_request.title }}";
+            github.rest.issues.createComment({issue_number: 1, body: title});

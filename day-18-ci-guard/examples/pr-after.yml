@@ -1,0 +1,26 @@
+name: PR check
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@0123456789abcdef0123456789abcdef01234567
+        with:
+          persist-credentials: false
+      - name: Show title
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          echo "PR: $TITLE"
+      - name: Install
+        run: npm ci
+      - name: Test
+        run: npm test
