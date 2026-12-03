@@ -34,6 +34,7 @@
 | 15 | [subtitle-mcp](https://github.com/0xmortuex/subtitle-mcp) + [Miragea 세로 자막 스킬](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/koubo-ai-voiceover) | [`subtitle-guard`](day-15-subtitle-guard/) — 올리기 전에 자막이 **읽히는지**: 읽기 속도·줄·겹침·장면 경계, 기준 3가지(영화·세로·쇼츠), 시간과 줄만 고친다 | 10+1 → 11 | 309 passed | 21.5s |
 | 16 | [I-CAN-hack/pdf-mcp](https://github.com/I-CAN-hack/pdf-mcp) + [nutrient-pdf-mcp-server](https://github.com/PSPDFKit/nutrient-pdf-mcp-server) | [`pdf-guard`](day-16-pdf-guard/) — 보내기 전에 PDF가 **무엇을 같이 보내는지**: 가린 척한 글자·흰 글자·첨부·꺼 둔 레이어, 지운 뒤 다시 재기 | 2 → 12 | 258 passed | 20.5s |
 | 17 | [stass/exif-mcp](https://github.com/stass/exif-mcp) + [vgribok/exiftool-mcp-server](https://github.com/vgribok/exiftool-mcp-server) | [`photo-guard`](day-17-photo-guard/) — 사진을 보내기 전에 **무엇이 같이 가는지**: EXIF·XMP·IPTC·썸네일·EOI 뒤 덩어리, 픽셀은 그대로 | 2 → 12 | 312 passed | 20.5s |
+| 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 43+지침 → 13 | 462 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -46,46 +47,43 @@
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
 
-## Day 17 미리보기
+## Day 18 미리보기
 
 ```bash
-cd day-17-photo-guard
+cd day-18-ci-guard
 pip install -e ".[dev]"
-photo-guard check examples/home-gps.jpg      # 0/100 · 보류 (exit 2)
-photo-guard where examples/home-gps.jpg      # 좌표·고도·방향·GPS 시각
-photo-guard thumb examples/home-gps.jpg      # EXIF 썸네일이 본 사진과 다른 장면
-photo-guard strip examples/home-gps.jpg --out 보낼것.jpg
-photo-guard compare examples/home-gps.jpg 보낼것.jpg
-python tools/corpus_probe.py --dir <exif-samples>/jpg --limit 100   # 공개 표본 실측
-python tools/crosscheck.py <exif-samples>/jpg                        # Pillow 대조
+ci-guard check examples/pr-target-pwn.yml   # 0/100 · 보류 (exit 2)
+ci-guard check examples/pr-before.yml       # 49/100 · 보류
+ci-guard check examples/pr-after.yml        # 100/100 · 통과
+ci-guard jobs examples/pr-before.yml        # 잡마다 권한·환경·시크릿
+ci-guard uses examples/pr-before.yml        # 액션 고정 현황 (@v4 → 옮겨질 수 있음)
+ci-guard inject examples/pr-target-pwn.yml  # 셸에 닿는 표현식의 출처·인용부호
+ci-guard fix examples/fixable.yml --out fixable.min.yml   # 권한만, 새 파일에
+ci-guard scan examples --sarif > ci.sarif   # GitHub code scanning 용
+python tools/corpus_probe.py --dir corpus   # 공개 111개 실측
+python tools/crosscheck.py --dir corpus     # 정규식 ↔ 파서
 ```
 
 ```text
-home-gps.jpg — JPEG · 26,782B · 900×1200 · 메타데이터 필드 44개
-위치 37.50000,126.80000 (EXIF) · 촬영 2024:11:21 14:02:33 · Canon EOS R6
+pr-target-pwn.yml — PR labeler · 트리거 pull_request_target · 잡 1 · 단계 3 · 액션 2 (SHA 고정 0) · 시크릿 1곳
 
-점수 0/100 · 판정 보류 · 규칙 48종 확인
-막음 6 · 주의 13 · 참고 13
+점수 0/100 · 판정 보류 · 규칙 62종 확인
+막음 5 · 주의 4 · 참고 1
 
-  · EXIF 1개 · 2,115B   · XMP 1개 · 932B
-  · IPTC 1개 · 128B     · COM 1개 · 49B
-남김: JFIF (색에 필요)
-
-저장: 보낼것.jpg
-지운 칸 4개 · 메타데이터 3,224B
-전 → 후
-점수 0 → 100 · 판정 보류 → 통과
-막음 6 → 0 · 주의 13 → 0
-메타데이터 필드 44 → 0
-위경도 있음 → 없음
-회전 보정으로 다시 인코딩 — 보이는 사진 기준 픽셀 평균 차이 0.00/255
+■ pr-target — pull_request_target 으로 돕니다
+■ pr-target-secrets — PR 한 번에 시크릿이 보입니다 (시크릿 1곳: GITHUB_TOKEN)
+■ pr-target-head — PR 머리를 그대로 받아 옵니다 (ref: ${{ github.event.pull_request.head.sha }})
+■ inject-title — 제목이 셸로 들어갑니다 (줄 14)
+■ inject-env-file — GITHUB_ENV 로 남의 글자 (줄 15, ${{ github.head_ref }})
+▲ unpinned-tag — 태그로 고정 (@v4) · ▲ checkout-persist · ▲ permissions-missing
 ```
 
-- 12개 툴: `open_photo` · `check_photo` · `find_problems` · `where_and_when` · `device_report` · `thumbnail_report` · `list_fields` · `strip_plan` · `apply_strip` · `compare_photos` · `rule_catalog` · `overview`
-- 규칙 **48종**(위치 10 · 사람 6 · 기기 6 · 시간 4 · 사본 4 · 편집 8 · 형식·색 10) — 규칙마다 **문제 아닌 때**(`fine_when`)
-- 실측: 공개 사진 **130장** 필드 **4,245 → 0** · 남은 필드 0인 사진 **130/130** · 픽셀 동일 **130/130**(회전 보정 19) · 위경도 23 · 썸네일 82(다른 장면 4) · 일련번호 7
-- **Pillow 독립 구현 대조 601값 중 601 일치**(불일치 0) · 못 읽은 2장은 대조 제외로 표기
-- 안전: 원본 불변(새 파일에만) · ICC·Adobe 색 칸은 남김 · 회전은 픽셀을 돌려 저장 · 모르면 **보류**(HEIC·MakerNote·깨진 XMP)
+- 13개 툴: `open_workflow` · `check_workflow` · `find_problems` · `job_report` · `uses_report` · `injection_report` · `secret_report` · `rule_catalog` · `explain_rule` · `fix_plan` · `apply_fix` · `compare_workflows` · `overview`
+- 규칙 **62종**(트리거 7 · 권한 8 · 공급 12 · 주입 11 · 셸 5 · 시크릿 6 · 산출물 4 · 러너 3 · 형식 6) — 규칙마다 **문제 아닌 때**(`fine_when`)
+- 실측: 공개 워크플로 **111개**(잡 426 · 단계 2,649) · 액션 **1,351 중 SHA 고정 1,150 (85.1%)** · run 안 표현식 249곳 중 **남의 값이 셸로 155곳** · 판정 통과 32 / 주의 74 / 보류 5
+- **정규식 ↔ 파서 교차검증**: `uses:` 1,419↔1,421 · 잡 424↔426(차이는 YAML 앵커와 잡 줄 주석) · 걸린 규칙 1,096건 줄 번호 어긋남 **0**
+- 안전: 원본 불변(새 파일에만) · 고친 뒤 잡 구성·점수 재확인 · 액션 SHA 는 확인 없이 지어내지 않음 · SARIF 2.1.0
+- 한계: 실행하지 않음 · 액션 내부 안 읽음 · 네트워크 없음 · 저장소 설정 모름 — **모르는 것을 통과로 바꾸지 않는다**
 
 ## Day 14 미리보기
 
