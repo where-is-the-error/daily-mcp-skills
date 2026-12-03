@@ -32,6 +32,8 @@
 | 13 | [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) + [openapi-mcp-generator](https://github.com/harsha-iiiv/openapi-mcp-generator) | [`tool-budget`](day-13-tool-budget/) — 스펙을 툴로 옮기기 전, **툴 개수·토큰·이름 충돌·계약**을 재고 예산 안의 노출 계획 | 2+CLI → 11 | 339 passed | 21.5s |
 | 14 | [OSV MCP](https://github.com/StacklokLabs/osv-mcp) + [npm registry MCP](https://github.com/YawLabs/npmjs-mcp) | [`dep-guard`](day-14-dep-guard/) — 설치 전에 **라이선스·취약점·설치 훅·이름 거리**, 모르면 '모른다'고 말한다 · 다음 안전 버전 | 3+64 → 11 | 430 passed | 21.5s |
 | 15 | [subtitle-mcp](https://github.com/0xmortuex/subtitle-mcp) + [Miragea 세로 자막 스킬](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/koubo-ai-voiceover) | [`subtitle-guard`](day-15-subtitle-guard/) — 올리기 전에 자막이 **읽히는지**: 읽기 속도·줄·겹침·장면 경계, 기준 3가지(영화·세로·쇼츠), 시간과 줄만 고친다 | 10+1 → 11 | 309 passed | 21.5s |
+| 16 | [I-CAN-hack/pdf-mcp](https://github.com/I-CAN-hack/pdf-mcp) + [nutrient-pdf-mcp-server](https://github.com/PSPDFKit/nutrient-pdf-mcp-server) | [`pdf-guard`](day-16-pdf-guard/) — 보내기 전에 PDF가 **무엇을 같이 보내는지**: 가린 척한 글자·흰 글자·첨부·꺼 둔 레이어, 지운 뒤 다시 재기 | 2 → 12 | 258 passed | 20.5s |
+| 17 | [stass/exif-mcp](https://github.com/stass/exif-mcp) + [vgribok/exiftool-mcp-server](https://github.com/vgribok/exiftool-mcp-server) | [`photo-guard`](day-17-photo-guard/) — 사진을 보내기 전에 **무엇이 같이 가는지**: EXIF·XMP·IPTC·썸네일·EOI 뒤 덩어리, 픽셀은 그대로 | 2 → 12 | 312 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -43,6 +45,47 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 17 미리보기
+
+```bash
+cd day-17-photo-guard
+pip install -e ".[dev]"
+photo-guard check examples/home-gps.jpg      # 0/100 · 보류 (exit 2)
+photo-guard where examples/home-gps.jpg      # 좌표·고도·방향·GPS 시각
+photo-guard thumb examples/home-gps.jpg      # EXIF 썸네일이 본 사진과 다른 장면
+photo-guard strip examples/home-gps.jpg --out 보낼것.jpg
+photo-guard compare examples/home-gps.jpg 보낼것.jpg
+python tools/corpus_probe.py --dir <exif-samples>/jpg --limit 100   # 공개 표본 실측
+python tools/crosscheck.py <exif-samples>/jpg                        # Pillow 대조
+```
+
+```text
+home-gps.jpg — JPEG · 26,782B · 900×1200 · 메타데이터 필드 44개
+위치 37.50000,126.80000 (EXIF) · 촬영 2024:11:21 14:02:33 · Canon EOS R6
+
+점수 0/100 · 판정 보류 · 규칙 48종 확인
+막음 6 · 주의 13 · 참고 13
+
+  · EXIF 1개 · 2,115B   · XMP 1개 · 932B
+  · IPTC 1개 · 128B     · COM 1개 · 49B
+남김: JFIF (색에 필요)
+
+저장: 보낼것.jpg
+지운 칸 4개 · 메타데이터 3,224B
+전 → 후
+점수 0 → 100 · 판정 보류 → 통과
+막음 6 → 0 · 주의 13 → 0
+메타데이터 필드 44 → 0
+위경도 있음 → 없음
+회전 보정으로 다시 인코딩 — 보이는 사진 기준 픽셀 평균 차이 0.00/255
+```
+
+- 12개 툴: `open_photo` · `check_photo` · `find_problems` · `where_and_when` · `device_report` · `thumbnail_report` · `list_fields` · `strip_plan` · `apply_strip` · `compare_photos` · `rule_catalog` · `overview`
+- 규칙 **48종**(위치 10 · 사람 6 · 기기 6 · 시간 4 · 사본 4 · 편집 8 · 형식·색 10) — 규칙마다 **문제 아닌 때**(`fine_when`)
+- 실측: 공개 사진 **130장** 필드 **4,245 → 0** · 남은 필드 0인 사진 **130/130** · 픽셀 동일 **130/130**(회전 보정 19) · 위경도 23 · 썸네일 82(다른 장면 4) · 일련번호 7
+- **Pillow 독립 구현 대조 601값 중 601 일치**(불일치 0) · 못 읽은 2장은 대조 제외로 표기
+- 안전: 원본 불변(새 파일에만) · ICC·Adobe 색 칸은 남김 · 회전은 픽셀을 돌려 저장 · 모르면 **보류**(HEIC·MakerNote·깨진 XMP)
 
 ## Day 14 미리보기
 
