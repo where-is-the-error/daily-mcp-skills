@@ -34,7 +34,7 @@
 | 15 | [subtitle-mcp](https://github.com/0xmortuex/subtitle-mcp) + [Miragea 세로 자막 스킬](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/koubo-ai-voiceover) | [`subtitle-guard`](day-15-subtitle-guard/) — 올리기 전에 자막이 **읽히는지**: 읽기 속도·줄·겹침·장면 경계, 기준 3가지(영화·세로·쇼츠), 시간과 줄만 고친다 | 10+1 → 11 | 309 passed | 21.5s |
 | 16 | [I-CAN-hack/pdf-mcp](https://github.com/I-CAN-hack/pdf-mcp) + [nutrient-pdf-mcp-server](https://github.com/PSPDFKit/nutrient-pdf-mcp-server) | [`pdf-guard`](day-16-pdf-guard/) — 보내기 전에 PDF가 **무엇을 같이 보내는지**: 가린 척한 글자·흰 글자·첨부·꺼 둔 레이어, 지운 뒤 다시 재기 | 2 → 12 | 258 passed | 20.5s |
 | 17 | [stass/exif-mcp](https://github.com/stass/exif-mcp) + [vgribok/exiftool-mcp-server](https://github.com/vgribok/exiftool-mcp-server) | [`photo-guard`](day-17-photo-guard/) — 사진을 보내기 전에 **무엇이 같이 가는지**: EXIF·XMP·IPTC·썸네일·EOI 뒤 덩어리, 픽셀은 그대로 | 2 → 12 | 312 passed | 20.5s |
-| 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 43+지침 → 13 | 462 passed | 20.5s |
+| 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 43+지침 → 13 | 464 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 

@@ -8,3 +8,5 @@ reels-day*-audio.wav
 **/tools/.cache/
 *.egg-info/
 audio-raw.wav
+**/reels/verify/
+day-*/reels/audio-*.wav

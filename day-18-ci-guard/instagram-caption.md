@@ -31,7 +31,7 @@ CI가 초록불이면 다 된 줄 압니다. 그런데 그 초록불은 "내 저
 
 못 하는 것도 적습니다. 워크플로를 실행하지 않고, 액션 안쪽 코드를 읽지 않고, 네트워크를 쓰지 않고, 저장소 설정(기본 권한·포크 정책)을 모릅니다. 모르는 것을 통과로 바꾸지 않습니다.
 
-공개 자료 둘(github/awesome-copilot의 GitHub Actions 지침 — MIT, zizmorcore/zizmor의 감사 규칙 — MIT)에서 설계만 가져왔고, MCP 서버 쪽 설계는 semgrep/mcp(MIT)를 참고했습니다. 규칙 62종에 테스트 462개가 통과합니다.
+공개 자료 둘(github/awesome-copilot의 GitHub Actions 지침 — MIT, zizmorcore/zizmor의 감사 규칙 — MIT)에서 설계만 가져왔고, MCP 서버 쪽 설계는 semgrep/mcp(MIT)를 참고했습니다. 규칙 62종에 테스트 464개가 통과합니다.
 
 #1일1스킬 #MCP #GitHubActions #CI #보안 #오픈소스 #파이썬 #개발자 #사이드프로젝트 #자동화 #DevOps #워크플로
 

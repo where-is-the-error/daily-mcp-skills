@@ -107,11 +107,11 @@ $ ci-guard check examples/pr-after.yml       # 100점 · 통과 (env 로 넘김 
 
 ## 검증
 
-### 테스트 **462 passed**
+### 테스트 **464 passed**
 
 ```text
 $ python -m pytest
-462 passed in 6.8s
+464 passed in 6.8s
 ```
 
 - 규칙 62종 **전부**에 "이 워크플로에서 걸린다"는 예를 붙여 두고 매번 확인한다 (`tests/test_catalog_coverage.py`).
@@ -251,7 +251,7 @@ day-18-ci-guard/
     fix.py        # 권한만, 새 파일에, 스스로 확인
     server.py     # MCP 13툴 (stdio·in-memory)
     cli.py        # 명령줄
-  tests/          # 462
+  tests/          # 464
   tools/          # fetch_corpus · corpus_probe · crosscheck
   examples/       # good · fixable · pr-target-pwn · pr-before · pr-after
   reels/          # build_reels · build_audio · verify

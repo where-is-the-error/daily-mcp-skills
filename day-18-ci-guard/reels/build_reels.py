@@ -10,7 +10,7 @@
 5.4 ~ 9.4   실측   공개 111개 · 액션 1,351 중 SHA 고정 1,150(85.1%) · 남의 값 155곳
 9.4 ~ 13.4  고치기 점수 0 → 100 · 권한 있음 · SHA 고정 · 제목은 env 로
 13.4 ~ 16.4 한계   실행 안 함 · 액션 안쪽 안 읽음 · 태그→SHA 확인은 사람이
-16.4 ~ 18.2 도구   규칙 62종 · 툴 13개 · 테스트 462
+16.4 ~ 18.2 도구   규칙 62종 · 툴 13개 · 테스트 464
 18.2 ~ 20.5 루프   첫 화면과 같은 문장·같은 카운터로 돌아간다
 
 Safe Zone: 상단 20%(y 0~384), 하단 35%(y 1250~1920), 우측 버튼(x 860~1080, y 900~1920)
@@ -320,7 +320,7 @@ def scene_tools(u: float) -> Image.Image:
     brand(img)
     paste_text(img, "ci-guard", 72, 450, 26, "semibold", (128, 178, 210))
     paste_text(img, "규칙 62종", 68, 490, 80, "black", FG, alpha=fade(u, 0.0))
-    paste_text(img, "툴 13개 · 테스트 462", 68, 604, 44, "black", GREEN, alpha=fade(u, 0.3))
+    paste_text(img, "툴 13개 · 테스트 464", 68, 604, 44, "black", GREEN, alpha=fade(u, 0.3))
     paste_text(img, "열고 · 재고 · 고치고 · 다시 잰다", 72, 696, 29, "semibold", MUTED,
                alpha=fade(u, 0.6))
     rounded(img, (60, 800, 852, 924), CARD, radius=22, width=2, alpha=int(235 * fade(u, 0.8)))
