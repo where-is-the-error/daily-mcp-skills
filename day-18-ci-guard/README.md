@@ -52,7 +52,7 @@ $ ci-guard check examples/pr-after.yml       # 100점 · 통과 (env 로 넘김 
 | # | 원본 | 무엇을 가져왔나 | 라이선스 | 규모 | 최근 푸시 |
 |---|---|---|---|---|---|
 | 1 | [github/awesome-copilot — `github-actions-ci-cd-best-practices.instructions.md`](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) | **에이전트 지침** 문서. "가변 태그를 쓰지 않는다 · GITHUB_TOKEN 은 최소 권한 · 시크릿은 로그로 내보내지 않는다 · OIDC 로 열쇠 없는 인증 · 캐시·동시성·산출물" — 규칙의 **권고 기준**을 여기서 가져옴 | MIT | ★ 41,816 | 2026-12-03 |
-| 2 | [zizmorcore/zizmor — `docs/audits.md`](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | **감사 규칙 분류** 43종 중 `template-injection`·`dangerous-triggers`·`unpinned-uses`·`excessive-permissions`·`artipacked`·`cache-poisoning`·`github-env`·`secrets-inherit`·`overprovisioned-secrets` 등의 **관점과 이름**을 참고 | MIT | ★ 7,239 | 2026-12-02 |
+| 2 | [zizmorcore/zizmor — `docs/audits.md`](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | **감사 규칙 분류** 42종 중 `template-injection`·`dangerous-triggers`·`unpinned-uses`·`excessive-permissions`·`artipacked`·`cache-poisoning`·`github-env`·`secrets-inherit`·`overprovisioned-secrets` 등의 **관점과 이름**을 참고 | MIT | ★ 7,239 | 2026-12-02 |
 | 참고 | [semgrep/mcp](https://github.com/semgrep/mcp) | **MCP 서버 쪽 설계**: 규칙 기반 스캔 · 심각도 · "찾기만 하고 조용히 고치지 않는다" · 게이트 판정 | MIT | ★ 688 | 2025-10-28 |
 
 > 이 시리즈는 보통 **공개 MCP 서버/스킬 2개**를 섞습니다. Day 18 의 원본 2는 MCP 서버가 아니라
