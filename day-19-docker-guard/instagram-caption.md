@@ -1,6 +1,6 @@
 # 인스타 캡션 — Day 19 · docker-guard
 
-- 영상: `reels-day19.mp4` (1080×1920 · 20.5초 · H.264 High + AAC 48kHz 스테레오 · -15.3 LUFS · -3.4 dBTP · 직접 합성한 사운드)
+- 영상: `reels-day19.mp4` (1080×1920 · 20.5초 · H.264 High + AAC 48kHz 스테레오 · -15.0 LUFS · -3.3 dBTP · 직접 합성한 사운드)
 - 커버: `reels-day19-poster.png`
 - 저장소: https://github.com/where-is-the-error/daily-mcp-skills
 
@@ -44,6 +44,6 @@ ARG도 자리가 다릅니다. ARG 값은 history의 created_by에, ENV 값은 c
 - [ ] 학교명·학교 관련 해시태그 없음 — 확인
 - [ ] 첫 1.5초에 "지운 비밀, / 이미지에 남습니다" + 남은 흔적 0→100 막대가 보이는지 확인
 - [ ] 마지막 프레임(100% · 레이어 카드)이 첫 화면과 같은 문장인지 확인 (루프)
-- [ ] 음량 -15.3 LUFS · 트루피크 -3.4 dBTP · 앞뒤 무음 없음
+- [ ] 음량 -15.0 LUFS · 트루피크 -3.3 dBTP · 앞뒤 무음 없음
 - [ ] Safe Zone 10프레임 밝은 픽셀 0 (상단 20% · 하단 35% · 우측 버튼)
 - [ ] 저장소 링크: https://github.com/where-is-the-error/daily-mcp-skills

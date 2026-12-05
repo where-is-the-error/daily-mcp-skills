@@ -251,7 +251,7 @@ docker_guard/
 tests/            386 passed (in-memory · stdio MCP 포함)
 examples/         before · after · context(가짜 비밀) · Dockerfile.context
 reels/            build_reels.py · build_audio.py · verify.py · fonts
-reels-day19.mp4   1080×1920 · 20.5초 · H.264 High + AAC 48kHz · -15.3 LUFS · -3.4 dBTP · 앞뒤 무음 0
+reels-day19.mp4   1080×1920 · 20.5초 · H.264 High + AAC 48kHz · -15.0 LUFS · -3.3 dBTP · 앞뒤 무음 0
 ```
 
 MIT License.

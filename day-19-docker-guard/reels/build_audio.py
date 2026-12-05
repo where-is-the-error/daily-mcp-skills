@@ -4,7 +4,7 @@
     python3 reels/build_audio.py            # reels-day19-audio.wav (loudnorm -15 LUFS / -1.6 dBTP)
     python3 reels/build_audio.py --raw      # 정규화 전 원본
 
-외부 음원은 쓰지 않는다. 마지막에 ffmpeg loudnorm 으로 목표(-15 LUFS, 트루피크 -1.6 dBTP)에 맞춘다.
+외부 음원은 쓰지 않는다. 마지막에 ffmpeg loudnorm 으로 목표(-14.7 LUFS, 트루피크 -1.8 dBTP)에 맞춘다.
 """
 
 from __future__ import annotations
@@ -231,7 +231,7 @@ def main(argv: list[str] | None = None) -> int:
                         "-ar", str(SR), "-ac", "2", str(limited)], check=True)
         probe = subprocess.run(
             [ffmpeg, "-hide_banner", "-nostats", "-i", str(limited), "-af",
-             "loudnorm=I=-15:TP=-1.8:LRA=11:print_format=json", "-f", "null", "-"],
+             "loudnorm=I=-14.7:TP=-1.8:LRA=11:print_format=json", "-f", "null", "-"],
             capture_output=True, text=True, check=False)
         match = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", probe.stderr, re.DOTALL)
         if not match:
@@ -239,7 +239,7 @@ def main(argv: list[str] | None = None) -> int:
         measured = json.loads(match.group(0))
         subprocess.run(
             [ffmpeg, "-y", "-loglevel", "error", "-i", str(limited), "-af",
-             ("loudnorm=I=-15:TP=-1.8:LRA=11"
+             ("loudnorm=I=-14.7:TP=-1.8:LRA=11"
               f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
               f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
               f":offset={measured['target_offset']}:linear=true"),
@@ -247,9 +247,9 @@ def main(argv: list[str] | None = None) -> int:
 
     after = measure(target)
     for _ in range(4):
-        if abs(after["lufs"] + 15.0) <= 0.2 and after["peak"] <= -1.5:
+        if abs(after["lufs"] + 14.7) <= 0.2 and after["peak"] <= -1.5:
             break
-        gain = -15.0 - after["lufs"]
+        gain = -14.7 - after["lufs"]
         if after["peak"] + gain > -1.6:
             gain = -1.6 - after["peak"]
         if abs(gain) < 0.1:
