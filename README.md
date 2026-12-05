@@ -35,6 +35,7 @@
 | 16 | [I-CAN-hack/pdf-mcp](https://github.com/I-CAN-hack/pdf-mcp) + [nutrient-pdf-mcp-server](https://github.com/PSPDFKit/nutrient-pdf-mcp-server) | [`pdf-guard`](day-16-pdf-guard/) — 보내기 전에 PDF가 **무엇을 같이 보내는지**: 가린 척한 글자·흰 글자·첨부·꺼 둔 레이어, 지운 뒤 다시 재기 | 2 → 12 | 258 passed | 20.5s |
 | 17 | [stass/exif-mcp](https://github.com/stass/exif-mcp) + [vgribok/exiftool-mcp-server](https://github.com/vgribok/exiftool-mcp-server) | [`photo-guard`](day-17-photo-guard/) — 사진을 보내기 전에 **무엇이 같이 가는지**: EXIF·XMP·IPTC·썸네일·EOI 뒤 덩어리, 픽셀은 그대로 | 2 → 12 | 312 passed | 20.5s |
 | 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 42+지침 → 13 | 464 passed | 20.5s |
+| 19 | [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) + [docker/hub-mcp](https://github.com/docker/hub-mcp) | [`docker-guard`](day-19-docker-guard/) — 빌드 전에 **이 이미지가 무엇을 담는지**: 지운 파일이 레이어에 남는 것·ARG/ENV 자리·.dockerignore 의미, 컨텍스트 53% 줄이기 | 19+11 → 16 | 386 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -46,6 +47,42 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 19 미리보기
+
+```bash
+cd day-19-docker-guard
+pip install -e ".[dev]"
+docker-guard check examples/Dockerfile.before --context examples/context   # 0/100 · 보류 (exit 2)
+docker-guard check examples/Dockerfile.context --context examples/context  # 98/100 · 통과
+docker-guard image postgres.tar                    # 레이어·설정·지웠지만 남은 파일
+docker-guard context . --with-suggestions          # 후보 .dockerignore 효과
+docker-guard fix examples/Dockerfile.before --out before.fixed   # 플래그만, 새 파일에
+docker-guard ignore examples/context --out .dockerignore.suggested
+python tools/demo.py            # before → after 0 → 98
+python tools/crosscheck.py      # hadolint 과 파일 단위 대조
+python tools/image_probe.py     # 공개 이미지 5개 + '지운 비밀' 합성 이미지
+```
+
+```text
+Dockerfile.before — Dockerfile · 스테이지 1 · 지시어 13 · RUN 7 · COPY/ADD 1
+· 베이스 node:latest · 마지막 USER (없음=root) · 컨텍스트 파일 7개 / 1KB
+
+점수 0/100 · 판정 보류 · 규칙 58종 확인
+막음 7 · 주의 11 · 참고 7
+
+■ context-secret-file — 컨텍스트로 나가는 비밀 파일 (.env · 120바이트)
+■ copy-dot-secret — `COPY . .` 가 비밀 파일 2개를 이미지로 옮깁니다
+■ env-secret-literal · ■ arg-secret-default · ■ perm-world-writable · ▲ user-root …
+```
+
+- 16개 툴: `open_dockerfile` · `open_context` · `open_image` · `check` · `find_problems` · `context_report` · `secret_report` · `layer_report` · `image_config` · `fix_plan` · `apply_fix` · `write_dockerignore` · `compare_reports` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **58종**(기반 4 · 사용자 4 · 비밀 9 · 컨텍스트 11 · 설치 13 · 레이어 3 · 실행 6 · 이미지 8) — 자동 수정은 **플래그 4종 + .dockerignore** 뿐
+- 실측: 공개 Dockerfile **150개**(18개 저장소 · 지시어 2,519) → 주의 115 · 보류 24 · 통과 11 · 점수 중앙값 80 · **2.1ms/파일**
+- hadolint 대조(7규칙): 88.0~99.3% 일치 — 어긋난 곳은 대부분 **heredoc RUN 안쪽**(hadolint 은 DL1000)
+- 컨텍스트 36곳: **24.8MB → 11.6MB(53.4% 줄음)** · 비밀 이름 파일 4 → 0 · `.dockerignore` 있는 곳 8/36
+- 이미지 5개: 레이어 다이제스트 **28/28 일치** · 지운 파일 1 · 5개 모두 root · **지운 .env 는 블롭에 그대로**
+- 안전: 원본 불변(새 파일에만) · 값은 출력하지 않음(길이만) · 모르는 것은 통과로 바꾸지 않음
 
 ## Day 18 미리보기
 
