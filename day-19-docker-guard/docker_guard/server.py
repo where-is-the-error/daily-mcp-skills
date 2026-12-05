@@ -124,7 +124,7 @@ def _audit(ref: str):
 
 @mcp.tool()
 def check(ref: str, severity: str = "info") -> str:
-    """규칙 55종으로 점수·판정(통과/주의/보류)을 냅니다. severity=block|warn|info."""
+    """규칙 58종으로 점수·판정(통과/주의/보류)을 냅니다. severity=block|warn|info."""
     try:
         return reportmod.render_audit(_audit(ref), severity=severity)
     except KeyError as exc:
@@ -245,7 +245,7 @@ def compare_reports(before_ref: str, after_ref: str) -> str:
 
 @mcp.tool()
 def rule_catalog(area: str = "") -> str:
-    """규칙 55종의 뜻·고치는 방법 (area: 기반·사용자·비밀·컨텍스트·설치·레이어·실행·이미지)."""
+    """규칙 58종의 뜻·고치는 방법 (area: 기반·사용자·비밀·컨텍스트·설치·레이어·실행·이미지)."""
     return reportmod.render_catalog(area=area)
 
 
