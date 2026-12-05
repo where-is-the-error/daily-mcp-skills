@@ -1,0 +1,23 @@
+# 예제 — 같은 앱을 규칙에 맞게 고친 Dockerfile (day-19 데모용).
+# 배포할 때는 `docker buildx imagetools inspect node:22.11-bookworm-slim` 로
+# 다이제스트를 확인해 `@sha256:…` 를 붙입니다 — 도구는 다이제스트를 지어내지 않습니다.
+FROM node:22.11-bookworm-slim
+
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+RUN --mount=type=secret,id=npmrc,target=/root/.npmrc \
+    npm ci --omit=dev
+
+COPY src ./src
+
+RUN useradd --system --uid 10001 app && chown -R app:app /app
+USER 10001
+
+ENV NODE_ENV=production
+
+EXPOSE 3000
+HEALTHCHECK --interval=30s --timeout=3s \
+    CMD node -e "process.exit(0)" || exit 1
+
+CMD ["node", "src/app.js"]

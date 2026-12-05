@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docker-guard-mcp"
+version = "0.1.0"
+description = "ckreiling/mcp-server-docker 의 plan+apply·위험 옵션 거부 × docker/hub-mcp 의 태그/다이제스트 구분 — 빌드하기 전에 Dockerfile·컨텍스트·이미지가 무엇을 담는지 잰다"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "docker", "dockerfile", "container", "security", "secrets"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+docker-guard = "docker_guard.cli:main"
+docker-guard-mcp = "docker_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["docker_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

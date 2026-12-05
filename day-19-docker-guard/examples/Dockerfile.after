@@ -1,0 +1,35 @@
+# 예제 — 위의 Dockerfile.before 를 규칙에 맞게 고친 것 (day-19 데모용).
+# 베이스는 태그로 고정했습니다. 배포할 때는 `docker buildx imagetools inspect` 로
+# 다이제스트를 확인해 `@sha256:…` 를 붙이세요 — 도구는 다이제스트를 지어내지 않습니다.
+FROM node:22.11-bookworm-slim AS build
+
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+RUN --mount=type=secret,id=npmrc,target=/root/.npmrc \
+    npm ci --omit=dev
+
+COPY src ./src
+RUN npm run build
+
+FROM node:22.11-bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY --from=build /app/node_modules ./node_modules
+COPY --from=build /app/dist ./dist
+COPY package.json ./
+
+RUN useradd --system --uid 10001 app && chown -R app:app /app
+USER 10001
+
+ENV NODE_ENV=production
+
+EXPOSE 3000
+
+HEALTHCHECK --interval=30s --timeout=3s CMD curl -fsS http://localhost:3000/health || exit 1
+
+CMD ["node", "dist/server.js"]
