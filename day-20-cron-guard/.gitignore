@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+reels/audio-raw.wav
+reels/audio-limited.wav

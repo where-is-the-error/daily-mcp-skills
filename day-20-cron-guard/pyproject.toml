@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cron-guard-mcp"
+version = "0.1.0"
+description = "PhialsBasement/scheduler-mcp 의 '예약은 읽고 되돌린다' × jolks/mcp-cron 의 '다음 실행을 미리 보여 준다' — cron·GitHub Actions schedule 이 실제로 언제 도는지 세는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "cron", "crontab", "scheduler", "github-actions", "timezone"]
+dependencies = ["mcp>=2.3,<3", "PyYAML>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cron-guard = "cron_guard.cli:main"
+cron-guard-mcp = "cron_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["cron_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

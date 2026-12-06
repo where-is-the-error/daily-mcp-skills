@@ -1,0 +1,28 @@
+# 매일 새벽 백업 — 병권이네 서버 (예제)
+MAILTO=ops@example.com
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# duration: 40m
+0 3 * * * /home/me/bin/backup.sh
+
+# 매월 1일, 월요일에만 돌리고 싶었다
+0 4 1 * 1 /home/me/bin/monthly-report.sh
+
+# 매월 31일 정산 (2·4·6·9·11월은 어떻게 되나)
+30 2 31 * * /home/me/bin/settle.sh
+
+# 6칸 — 초까지 적었다
+0 0 9 * * * /home/me/bin/morning.sh
+
+# 토큰을 명령줄에 그대로
+0 5 * * * curl -H "Authorization: Bearer ghp_notarealtoken000000" https://api.example.com/sync
+
+# 명령 뒤에 주석을 달았다
+15 6 * * * /home/me/bin/cleanup.sh # 매일 청소
+
+# 출력을 어디로 보낼지 정하지 않았다
+0 */2 * * * /home/me/bin/weather.sh
+
+# 섞인 요일 범위 + 오래 걸리는 작업
+# duration: 25m
+*/20 * * * 1-5 /home/me/bin/sync-calendar.sh

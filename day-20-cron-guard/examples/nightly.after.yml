@@ -1,0 +1,19 @@
+# 캘린더 동기화 — 밤마다 (고친 뒤)
+name: nightly-sync
+
+on:
+  schedule:
+    # 한국 시간 06:17 (UTC 21:17) — 정각을 피해 흩었다
+    - cron: '17 21 * * *'
+
+concurrency:
+  group: nightly-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/sync.sh

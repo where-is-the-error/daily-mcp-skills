@@ -1,0 +1,27 @@
+# 매일 새벽 백업 — 병권이네 서버 (고친 뒤)
+CRON_TZ=Asia/Seoul
+MAILTO=ops@example.com
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# duration: 40m
+0 3 * * * /home/me/bin/backup.sh >> /var/log/backup.log 2>&1
+
+# '매월 1일'과 '매주 월요일'은 뜻이 달라 두 줄로 나눴다
+0 4 1 * * /home/me/bin/monthly-report.sh >> /var/log/monthly.log 2>&1
+# duration: 5m
+10 4 * * 1 /home/me/bin/weekly-report.sh >> /var/log/weekly.log 2>&1
+
+# 31일은 다섯 달에 없다 — 정산은 다음 달 1일로 옮겼다
+30 3 1 * * /home/me/bin/settle.sh >> /var/log/settle.log 2>&1
+
+# 초 칸을 뺐다
+0 9 * * * /home/me/bin/morning.sh >> /var/log/morning.log 2>&1
+
+# 토큰은 600 권한 파일에서 읽는다 (명령줄에 남기지 않는다)
+0 5 * * * . /home/me/.config/sync.env && curl -sS -H "Authorization: Bearer $SYNC_TOKEN" https://api.example.com/sync >> /var/log/sync.log 2>&1
+
+# 주석은 줄을 따로
+15 6 * * * /home/me/bin/cleanup.sh >> /var/log/cleanup.log 2>&1
+
+# duration: 25m — 주기보다 길어 잠금을 건다
+*/30 * * * 1-5 flock -n /tmp/sync-calendar.lock /home/me/bin/sync-calendar.sh >> /var/log/calendar.log 2>&1

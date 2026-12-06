@@ -1,0 +1,14 @@
+# 캘린더 동기화 — 밤마다 (고치기 전)
+name: nightly-sync
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+    - cron: '*/2 * * * *'
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/sync.sh
