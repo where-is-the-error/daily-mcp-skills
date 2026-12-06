@@ -72,9 +72,7 @@ TRIGGERS = {
     "never-runs": lambda: _expr("0 0 30 2 *"),
     "rare-runs": lambda: _expr("0 0 29 2 *"),
     "every-minute": lambda: _expr("* * * * *"),
-    "cron-tz-missing": lambda: audit("0 3 * * * /bin/a\n", tz="") .findings
-    and __import__("cron_guard.audit", fromlist=["audit_crontab"]).audit_crontab(
-        tab("0 3 * * * /bin/a\n"), tz=None).findings,
+    "cron-tz-missing": lambda: audit("0 3 * * * /bin/a\n").findings,
     "dst-gap": lambda: _expr("30 2 * * *", "America/New_York"),
     "dst-fold": lambda: _expr("30 1 * * *", "America/New_York"),
     "midnight": lambda: _expr("0 0 * * *"),

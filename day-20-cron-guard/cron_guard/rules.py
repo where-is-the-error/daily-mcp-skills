@@ -444,9 +444,9 @@ def check_crontab(cronfile: CronFile, tz: str | None = None) -> list[Finding]:
     if no_redirect:
         out.append(_finding("no-redirect", where, f"출력 리다이렉트가 없는 작업 {no_redirect}개",
                             0, ""))
-    if "CRON_TZ" not in cronfile.env and tz is None:
+    if "CRON_TZ" not in cronfile.env:
         out.append(_finding("cron-tz-missing", where,
-                            f"`CRON_TZ` 가 없습니다 — 서버 시간대({zone})를 그대로 씁니다", 0, ""))
+                            f"`CRON_TZ` 가 없습니다 — 서버 시간대(가정: {zone})를 씁니다", 0, ""))
     if not any(name == "PATH" for name in cronfile.env) and cronfile.entries:
         out.append(_finding("no-path-set", where,
                             "PATH 를 안 정했습니다 — 기본값은 `/usr/bin:/bin` 정도입니다", 0, ""))
