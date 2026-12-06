@@ -219,6 +219,7 @@ MCP 서버로:
 ## 실측 스크립트 (저장소에 데이터는 넣지 않습니다)
 
 ```bash
+pip install croniter               # crosscheck 의 대조용 (배포물 의존성 아님)
 python3 tools/fetch_corpus.py      # 공개 저장소에서 워크플로·crontab 만 받아 옴
 python3 tools/corpus_probe.py      # 164개 표현·28개 파일을 재고 통계
 python3 tools/crosscheck.py        # croniter 와 9,230쌍 대조 (croniter 는 대조용)

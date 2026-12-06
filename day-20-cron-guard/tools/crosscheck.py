@@ -11,15 +11,20 @@
 from __future__ import annotations
 
 import argparse
+import sys
 import random
 from datetime import datetime
 from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 from zoneinfo import ZoneInfo
 
 from croniter import croniter
 
 from cron_guard import cron as cronmod
-from tools.corpus_probe import workflow_crons  # 같은 폴더의 수집기
+from corpus_probe import workflow_crons  # 같은 폴더의 수집기
 
 START = datetime(2026, 1, 1, 0, 0)
 
