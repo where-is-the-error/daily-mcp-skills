@@ -36,6 +36,7 @@
 | 17 | [stass/exif-mcp](https://github.com/stass/exif-mcp) + [vgribok/exiftool-mcp-server](https://github.com/vgribok/exiftool-mcp-server) | [`photo-guard`](day-17-photo-guard/) — 사진을 보내기 전에 **무엇이 같이 가는지**: EXIF·XMP·IPTC·썸네일·EOI 뒤 덩어리, 픽셀은 그대로 | 2 → 12 | 312 passed | 20.5s |
 | 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 42+지침 → 13 | 464 passed | 20.5s |
 | 19 | [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) + [docker/hub-mcp](https://github.com/docker/hub-mcp) | [`docker-guard`](day-19-docker-guard/) — 빌드 전에 **이 이미지가 무엇을 담는지**: 지운 파일이 레이어에 남는 것·ARG/ENV 자리·.dockerignore 의미, 컨텍스트 53% 줄이기 | 19+11 → 16 | 386 passed | 20.5s |
+| 20 | [PhialsBasement/scheduler-mcp](https://github.com/PhialsBasement/scheduler-mcp) + [jolks/mcp-cron](https://github.com/jolks/mcp-cron) | [`cron-guard`](day-20-cron-guard/) — 캘린더에 넣기 전에 **이 cron이 실제로 언제 도는지**: 일+요일은 OR(61일)·31일은 다섯 달에 없음·6칸은 Quartz·GitHub은 UTC 5분, 다음 실행·한 해 달력·겹침 | 13+12 → 14 | 344 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -47,6 +48,37 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 20 미리보기
+
+```bash
+cd day-20-cron-guard
+pip install -e ".[dev]"
+cron-guard check examples/crontab.before            # 22/100 · 보류 (exit 2)
+cron-guard check examples/crontab.after             # 98/100 · 통과
+cron-guard explain "0 0 1 * 1"                      # 매월 1일 또는 매주 월요일 → 1년 61일
+cron-guard calendar examples/crontab.before --year 2027 --job "0 4 1"
+cron-guard collisions examples/crontab.before --days 30
+cron-guard compare examples/crontab.before examples/crontab.after
+cron-guard workflow examples/nightly.before.yml     # */2 는 GitHub에서 예약되지 않음
+python tools/crosscheck.py                          # croniter 와 9,230쌍 대조
+```
+
+```text
+crontab.before — 사용자 crontab · 작업 8 · 표현 8 · TZ Asia/Seoul · 다음 2026-12-06T12:00+09:00
+
+점수 22/100 · 판정 보류 · 규칙 58종 확인
+막음 2 · 주의 6 · 참고 3
+
+■ secret-in-command — 명령줄에 비밀 (줄 18)
+▲ dom-dow-or — 일만 보면 1년 12회, 요일만 보면 52회인데 지금은 1년 61회 돕니다
+▲ dom-31 — 31일이 없는 2·4·6·9·11월은 통째로 건너뜁니다
+▲ crowd-minute — 가장 붐비는 때 12-07 04:00에 3개
+```
+
+- 14개 툴: `open_crontab` · `open_workflow` · `open_expression` · `check` · `find_problems` · `next_runs` · `calendar_report` · `collision_report` · `compare_refs` · `export_ics` · `explain_expression` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **58종**(문법 17 · 의미 7 · 시각 6 · 실행 11 · 파일 8 · GitHub 9) — 파일은 고치지 않고, 다음 실행·달력·겹침·`.ics`로 보여 줍니다
+- 실측: 공개 워크플로 149 · cron 164개 중 **45.7%가 정각** / croniter와 **9,230쌍 95.25% 일치** / before → after **22 → 98**
 
 ## Day 19 미리보기
 
