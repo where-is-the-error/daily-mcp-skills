@@ -56,7 +56,7 @@ def main() -> int:
     print(f"앞으로 30일 같은 분에 시작하는 순간 {run_before.cluster_count} → {run_after.cluster_count} · "
           f"최대 동시 실행 {run_before.max_concurrency} → {run_after.max_concurrency}")
     compared = compare(before, after, start=START, days=30)
-    print(f"앞으로 30일 실행 {compared.before_runs} → {compared.after_runs}")
+    print(f"앞으로 30일 실행 시각(분) {compared.before_runs} → {compared.after_runs}")
     print(f"규칙 {len(rulesmod.CATALOG)}종 · 영역 {len(rulesmod.areas())}개")
     return 0
 
