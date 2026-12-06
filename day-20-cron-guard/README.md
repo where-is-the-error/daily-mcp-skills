@@ -8,7 +8,7 @@ crontab·GitHub Actions 워크플로·표현 하나를 열어 **문법 · 의미
 ```text
 $ cron-guard check examples/crontab.before
 
-crontab.before — 사용자 crontab · 작업 8 · 표현 8 · TZ Asia/Seoul · 다음 2026-12-06T12:00+09:00
+crontab.before — 사용자 crontab · 작업 8 · 표현 8 · TZ Asia/Seoul · 다음 2026-12-06T12:00:00+09:00
 
 점수 22/100 · 판정 보류 · 규칙 58종 확인
 막음 2 · 주의 6 · 참고 3
