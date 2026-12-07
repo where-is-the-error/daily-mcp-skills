@@ -1,0 +1,9 @@
+work/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+reels/audio-raw.wav
+reels/audio-limited.wav
+reels/verify/
+reels/frame-*.png

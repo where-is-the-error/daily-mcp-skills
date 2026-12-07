@@ -1,0 +1,13 @@
+{
+  "source": "infisical",
+  "environment": "production",
+  "folder": "/shop",
+  "keys": [
+    "DATABASE_URL",
+    "STRIPE_SECRET_KEY",
+    "JWT_SECRET",
+    "SMTP_PASSWORD",
+    "SENTRY_DSN",
+    "POSTGRES_PASSWORD"
+  ]
+}

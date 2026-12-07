@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shop-config
+data:
+  DB_HOST: db
+  SENTRY_ENV: production
+  STRIPE_SECRET_KEY: sk_live_51H8xQ2abcd
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: shop-secrets
+stringData:
+  db_password: hunter2
+  jwt_secret: dev-secret

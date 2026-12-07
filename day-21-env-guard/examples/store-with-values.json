@@ -1,0 +1,6 @@
+{
+  "source": "vault",
+  "environment": "production",
+  "path": "secret/data/shop",
+  "keys": [{"key": "DATABASE_URL", "value": "postgres://app:app@db:5432/shop"}]
+}

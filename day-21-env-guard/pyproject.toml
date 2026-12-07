@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-guard-mcp"
+version = "0.1.0"
+description = "Infisical MCP 의 '환경·폴더로 주소가 정해진 비밀' × Vault MCP 의 '경로로 읽는 저장소' — 배포 전에 .env·compose·k8s·코드의 환경변수 계약을 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "dotenv", "environment-variables", "secrets", "kubernetes", "docker-compose", "infisical", "vault"]
+dependencies = ["mcp>=2.3,<3", "PyYAML>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+env-guard = "env_guard.cli:main"
+env-guard-mcp = "env_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["env_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

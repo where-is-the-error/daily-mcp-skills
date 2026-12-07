@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: .
+      args:
+        NPM_TOKEN: npm_9xQ2abcdEFGH
+    env_file: .env.prod
+    environment:
+      STRIPE_SECRET_KEY: sk_live_51H8xQ2abcd
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL is required}
+    ports:
+      - "${API_PORT:-8000}:8000"

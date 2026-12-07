@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shop-api
+spec:
+  template:
+    spec:
+      containers:
+        - name: api
+          image: shop/api:latest
+          envFrom:
+            - configMapRef:
+                name: shop-config
+            - secretRef:
+                name: shop-secrets
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: shop-secrets
+                  key: database_url
+            - name: SMTP_PASSWORD
+              value: mailpass
+            - name: SENTRY_DSN
+              valueFrom:
+                configMapKeyRef:
+                  name: shop-config
+                  key: SENTRY_DSN
