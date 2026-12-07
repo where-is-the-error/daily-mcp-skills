@@ -125,10 +125,10 @@ compare_projects · rule_catalog · explain_rule · overview
 - **쓰기**: `export_example`(코드가 읽는 키로 `.env.example` 초안 — **있는 파일은 덮지 않음**)
 - **알아보기**: `rule_catalog` · `explain_rule` · `overview`
 
-## 실측 ①: 공개 견본 22개
+## 실측 ①: 공개 견본 22개 파일
 
-`tools/fetch_corpus.py` 로 이름이 알려진 공개 저장소 35곳에 후보 경로를 시도해, **22곳**에서
-`.env.example` 계열 파일을 받았습니다 (파일은 `work/` 에만 두고 저장소에는 넣지 않습니다).
+`tools/fetch_corpus.py` 로 이름이 알려진 공개 저장소 35곳에 후보 경로를 시도해, **21곳에서 22개 파일**
+(`.env.example` 계열)을 받았습니다 (파일은 `work/` 에만 두고 저장소에는 넣지 않습니다).
 
 | 항목 | 값 |
 |---|---|
