@@ -37,6 +37,7 @@
 | 18 | [awesome-copilot GitHub Actions 지침](https://github.com/github/awesome-copilot/blob/main/instructions/github-actions-ci-cd-best-practices.instructions.md) + [zizmor 감사 규칙](https://github.com/zizmorcore/zizmor/blob/main/docs/audits.md) | [`ci-guard`](day-18-ci-guard/) — 워크플로를 올리기 전에 **이 워크플로가 무엇을 할 수 있는지**: 권한·시크릿·공급망·주입, 셸에 닿는 남의 값은 인용부호까지 | 42+지침 → 13 | 464 passed | 20.5s |
 | 19 | [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) + [docker/hub-mcp](https://github.com/docker/hub-mcp) | [`docker-guard`](day-19-docker-guard/) — 빌드 전에 **이 이미지가 무엇을 담는지**: 지운 파일이 레이어에 남는 것·ARG/ENV 자리·.dockerignore 의미, 컨텍스트 53% 줄이기 | 19+11 → 16 | 386 passed | 20.5s |
 | 20 | [PhialsBasement/scheduler-mcp](https://github.com/PhialsBasement/scheduler-mcp) + [jolks/mcp-cron](https://github.com/jolks/mcp-cron) | [`cron-guard`](day-20-cron-guard/) — 캘린더에 넣기 전에 **이 cron이 실제로 언제 도는지**: 일+요일은 OR(61일)·31일은 다섯 달에 없음·6칸은 Quartz·GitHub은 UTC 5분, 다음 실행·한 해 달력·겹침 | 13+12 → 14 | 344 passed | 20.5s |
+| 21 | [Infisical MCP](https://github.com/Infisical/infisical-mcp-server) + [Vault MCP](https://github.com/hashicorp/vault-mcp-server) | [`env-guard`](day-21-env-guard/) — 배포 전에 **이 앱이 무엇을 채워야 뜨는지**: `.env`·compose·k8s·코드의 키 × 층, 빈 값은 '없음'이 아니라 '빈 문자열', 코드가 읽는 69키 중 22키가 어디에도 없음, 값은 읽지 않고 이름만 | 2 → 13 | 380 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -48,6 +49,37 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 21 미리보기
+
+```bash
+cd day-21-env-guard
+pip install -e ".[dev]"
+env-guard check examples/before --store examples/store.json --env production   # 0/100 · 보류 (exit 2)
+env-guard check examples/after  --store examples/store.json --env production   # 100/100 · 통과
+env-guard key examples/before DATABASE_URL          # 어느 층 어느 줄에 있는지 (값은 가림)
+env-guard matrix examples/after                     # 키 × 층 9열
+env-guard compare examples/before examples/after --store examples/store.json
+env-guard rules --area 비밀                          # 규칙 53종
+env-guard export examples/before --out /tmp/.env.example   # 코드가 읽는 키로 초안 (새 파일에만)
+python tools/measure.py        # 공개 견본 22개 · 18곳 감사 · python-dotenv 대조
+```
+
+```text
+env-guard — examples/before
+층 9 · 선언된 키 15 · 코드가 읽는 자리 8 · 오브젝트 참조 4
+
+점수 0/100 · 판정 보류 · 규칙 53종 확인
+막음 22 · 주의 9 · 참고 1
+
+■ env-not-gitignored — `.env` 가 `.gitignore` 로 덮이지 않습니다
+■ k8s-secretref-key-missing — `DATABASE_URL` 가 가리키는 Secret 에 `database_url` 키가 없습니다
+■ public-prefix-secret — `NEXT_PUBLIC_STRIPE_SECRET_KEY` 는 클라이언트 번들에 들어갑니다
+```
+
+- 13개 툴: `open_project` · `check` · `find_findings` · `key_matrix` · `key_detail` · `required_keys` · `unused_keys` · `store_compare` · `export_example` · `compare_projects` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **53종**(문법 13 · 계약 11 · 비밀 12 · 배포 12 · 저장소 5) — 파일은 고치지 않고, 키 × 층 행렬·고칠 순서·초안으로 보여 줍니다
+- 실측: 공개 견본 **22개·키 1,606개 중 584개(36.4%)가 빈칸** / 18곳 감사에서 **69키 중 22키가 문서에 없음** / python-dotenv 와 **1,606/1,606 일치** / before → after **0 → 100**
 
 ## Day 20 미리보기
 
