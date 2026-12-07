@@ -218,6 +218,8 @@ def scene_hook(u: float) -> Image.Image:
     a = fade(u, 0.55)
     paste_text(img, "같은 키를 다섯 층이 각자 말한다", 72, 906, 22, "semibold", MUTED, alpha=a)
     layer_strip(img, 946, alpha=a)
+    paste_text(img, f"배포 점수 {BEFORE_SCORE} → {AFTER_SCORE}", 72, 1032, 24, "bold", GREEN,
+               alpha=fade(u, 0.7))
     footer()(img)
     return img
 
