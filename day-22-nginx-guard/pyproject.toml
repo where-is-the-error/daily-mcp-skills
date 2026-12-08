@@ -15,6 +15,7 @@ dependencies = ["mcp>=2.3,<3"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+measure = ["crossplane>=0.5"]
 
 [project.scripts]
 nginx-guard = "nginx_guard.cli:main"

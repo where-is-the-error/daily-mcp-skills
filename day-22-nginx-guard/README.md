@@ -129,7 +129,7 @@ rule_catalog · explain_rule · overview
 
 ```bash
 cd day-22-nginx-guard
-pip install -e ".[dev]"
+pip install -e ".[dev]"          # 실측까지: pip install -e ".[dev,measure]"
 
 nginx-guard check examples/before --limit 0
 nginx-guard resolve examples/after --host shop.example.com --uri /api/users --port 443 --scheme https
