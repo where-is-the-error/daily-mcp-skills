@@ -38,6 +38,7 @@
 | 19 | [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) + [docker/hub-mcp](https://github.com/docker/hub-mcp) | [`docker-guard`](day-19-docker-guard/) — 빌드 전에 **이 이미지가 무엇을 담는지**: 지운 파일이 레이어에 남는 것·ARG/ENV 자리·.dockerignore 의미, 컨텍스트 53% 줄이기 | 19+11 → 16 | 386 passed | 20.5s |
 | 20 | [PhialsBasement/scheduler-mcp](https://github.com/PhialsBasement/scheduler-mcp) + [jolks/mcp-cron](https://github.com/jolks/mcp-cron) | [`cron-guard`](day-20-cron-guard/) — 캘린더에 넣기 전에 **이 cron이 실제로 언제 도는지**: 일+요일은 OR(61일)·31일은 다섯 달에 없음·6칸은 Quartz·GitHub은 UTC 5분, 다음 실행·한 해 달력·겹침 | 13+12 → 14 | 344 passed | 20.5s |
 | 21 | [Infisical MCP](https://github.com/Infisical/infisical-mcp-server) + [Vault MCP](https://github.com/hashicorp/vault-mcp-server) | [`env-guard`](day-21-env-guard/) — 배포 전에 **이 앱이 무엇을 채워야 뜨는지**: `.env`·compose·k8s·코드의 키 × 층, 빈 값은 '없음'이 아니라 '빈 문자열', 코드가 읽는 69키 중 22키가 어디에도 없음, 값은 읽지 않고 이름만 | 2 → 13 | 380 passed | 20.5s |
+| 22 | [nginx/nginx-mcp-js](https://github.com/nginx/nginx-mcp-js) + [YawLabs/caddy-mcp](https://github.com/YawLabs/caddy-mcp) | [`nginx-guard`](day-22-nginx-guard/) — 배포 전에 **이 요청이 어디로 가는지**: location은 먼저 쓴 게 아니라 종류·길이가 고른다 · `add_header` 상속이 부모를 지움 · alias `/files../` 탈출 · 정규식 `proxy_pass` URI는 기동 실패, 실제 nginx 1.26.3 39/39 대조 | 2 → 14 | 312 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -49,6 +50,32 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 22 미리보기
+
+```bash
+cd day-22-nginx-guard
+pip install -e ".[dev]"
+nginx-guard check examples/before                  # 0/100 · 보류 (exit 2)
+nginx-guard check examples/after                   # 100/100 · 통과
+nginx-guard resolve examples/before --host shop.example.com --uri /api/v1/orders
+nginx-guard headers examples/before --host shop.example.com --uri /api/x   # 상속으로 지워진 헤더
+nginx-guard compare examples/before examples/after # 0 → 100 · 35개 해결
+nginx-guard rules --area 라우팅                      # 규칙 66종
+python tools/nginx_lab.py     # 실제 nginx 1.26.3 에 39요청 대조 (NGINX_BIN 필요)
+python tools/measure.py       # 공개 설정 40개 · crossplane 대조
+```
+
+```text
+요청 GET /api/v1/orders  Host: shop.example.com  → http://…:80
+  server 선택: shop.example.com — 정확한 이름
+  location 선택: ~^/api/v[0-9]+/   (후보 /api/ → ~^/api/v[0-9]+/)
+결과  설정 오류 — 정규식 location 안의 proxy_pass 에는 URI 부분을 쓸 수 없습니다
+```
+
+- 14개 툴: `open_config` · `check` · `find_findings` · `resolve_request` · `list_servers` · `list_locations` · `header_flow` · `upstream_map` · `tls_summary` · `compare_configs` · `fix_plan` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **66종**(문법 10 · 라우팅 15 · 헤더 13 · TLS 10 · 한도 10 · upstream 6 · 관측 2) — 파일은 고치지 않고, 위치·넘기는 URI·헤더 흐름·고칠 순서로 보여 줍니다
+- 실측: 실제 nginx **1.26.3 에 39/39 요청 일치** / 공개 설정 **40개·지시어 1,286** 중 39개 파싱·crossplane 38/39 / `alias` 탈출이 실제로 **200 SECRET** / before → after **0 → 100**
 
 ## Day 21 미리보기
 
