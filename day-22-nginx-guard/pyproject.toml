@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nginx-guard-mcp"
+version = "0.1.0"
+description = "NGINX 공식 MCP 의 '요청 문맥·경로로 라우팅한다' × Caddy MCP 의 '설정을 경로 표로 읽고 바꾸기 전에 견준다' — 배포 전에 nginx 설정에서 요청이 어디로 가는지 계산하는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "nginx", "reverse-proxy", "location", "tls", "caddy"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+nginx-guard = "nginx_guard.cli:main"
+nginx-guard-mcp = "nginx_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["nginx_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
