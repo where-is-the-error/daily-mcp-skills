@@ -39,6 +39,7 @@
 | 20 | [PhialsBasement/scheduler-mcp](https://github.com/PhialsBasement/scheduler-mcp) + [jolks/mcp-cron](https://github.com/jolks/mcp-cron) | [`cron-guard`](day-20-cron-guard/) — 캘린더에 넣기 전에 **이 cron이 실제로 언제 도는지**: 일+요일은 OR(61일)·31일은 다섯 달에 없음·6칸은 Quartz·GitHub은 UTC 5분, 다음 실행·한 해 달력·겹침 | 13+12 → 14 | 344 passed | 20.5s |
 | 21 | [Infisical MCP](https://github.com/Infisical/infisical-mcp-server) + [Vault MCP](https://github.com/hashicorp/vault-mcp-server) | [`env-guard`](day-21-env-guard/) — 배포 전에 **이 앱이 무엇을 채워야 뜨는지**: `.env`·compose·k8s·코드의 키 × 층, 빈 값은 '없음'이 아니라 '빈 문자열', 코드가 읽는 69키 중 22키가 어디에도 없음, 값은 읽지 않고 이름만 | 2 → 13 | 380 passed | 20.5s |
 | 22 | [nginx/nginx-mcp-js](https://github.com/nginx/nginx-mcp-js) + [YawLabs/caddy-mcp](https://github.com/YawLabs/caddy-mcp) | [`nginx-guard`](day-22-nginx-guard/) — 배포 전에 **이 요청이 어디로 가는지**: location은 먼저 쓴 게 아니라 종류·길이가 고른다 · `add_header` 상속이 부모를 지움 · alias `/files../` 탈출 · 정규식 `proxy_pass` URI는 기동 실패, 실제 nginx 1.26.3 39/39 대조 | 2 → 14 | 312 passed | 20.5s |
+| 23 | [mugoosse/sitemap-mcp-server](https://github.com/mugoosse/sitemap-mcp-server) + [Theycallmeholla/schema-org-mcp](https://github.com/Theycallmeholla/schema-org-mcp) | [`index-guard`](day-23-index-guard/) — 올리기 전에 **검색이 이 글을 아는지**: 사이트맵(발견)·robots(허락)·schema.org(이해)와 셋이 같은 주소를 말하는가 · 공개 robots 10개 140회 판정 protego 140/140 · 사이트맵 2,605 URL 독립 집계 5/5 | 4+14 → 15 | 363 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -50,6 +51,33 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 23 미리보기
+
+```bash
+cd day-23-index-guard
+pip install -e ".[dev]"
+index-guard check examples/before                  # 0/100 · 보류 (exit 2)
+index-guard check examples/after                   # 100/100 · 통과
+index-guard resolve examples/before https://blog.example.com/guestbook
+index-guard robots examples/before --url /guestbook
+index-guard compare examples/before examples/after # 0 → 100 · 32개 해결
+index-guard rules --area 연결
+python tools/measure.py     # 공개 사이트 실측 (네트워크 필요)
+python tools/build_vocab.py # schema.org 최신 어휘 재생성
+```
+
+```text
+https://blog.example.com/guestbook
+판정 색인 불가 — robots 가 막습니다
+  ○ 발견 — 사이트맵 sitemap-posts.xml · lastmod 없음
+  × 색인 — 차단 — `/guestbook` (* · 2번째 줄) · 가장 긴 일치 패턴 10자
+  × 이해 — 이 URL 의 HTML 사본이 없습니다
+```
+
+- 15개 툴: `open_site` · `check` · `find_findings` · `resolve_url` · `list_sitemaps` · `sitemap_stats` · `robots_test` · `list_entities` · `validate_entity` · `cross_check` · `fix_plan` · `compare_sites` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **73종**(발견 24 · 색인 18 · 이해 26 · 연결 5) — 파일은 고치지 않고, 발견→색인→이해 어디서 멈추는지와 고칠 순서를 보여 줍니다
+- 실측: 공개 robots **10개 · 140회 판정에 Scrapy `protego` 와 140/140 일치**(CPython `urllib` 과는 107/140 — `Disallow: /?` 를 `/` 로, `Allow :` 를 무시하는 quirk) / 사이트맵 **6개 · 2,605 URL 독립 집계 5/5** / 공개 글 4편 엔티티 18개를 **어휘 932타입·1,538속성**으로 대조 / before → after **0 → 100**
 
 ## Day 22 미리보기
 
