@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /guestbook
+Disallow: /search
+Disallow: /m/guestbook
+Disallow: /static/
+
+User-agent: bingbot
+Crawl-delay: 20

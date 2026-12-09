@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "index-guard-mcp"
+version = "0.1.0"
+description = "사이트맵 MCP 의 '구조를 표로 읽는다' × schema.org MCP 의 '어휘로 모르는 이름을 말한다' — 올리기 전에 검색이 이 글을 아는지(발견·색인·이해·연결) 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "seo", "sitemap", "robots.txt", "schema.org", "json-ld"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+measure = ["protego>=0.3"]
+
+[project.scripts]
+index-guard = "index_guard.cli:main"
+index-guard-mcp = "index_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["index_guard*"]
+
+[tool.setuptools.package-data]
+index_guard = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /search
+Disallow: /manage
+
+Sitemap: https://blog.example.com/sitemap.xml
