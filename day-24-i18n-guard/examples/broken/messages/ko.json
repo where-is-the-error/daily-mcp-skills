@@ -1,0 +1,20 @@
+{
+  "app.name": "Mochi",
+  "home.title": "내 메모",
+  "home.greeting": "안녕하세요 {name}님, 메모가 있습니다",
+  "home.plural": "{count, plural, other{#개 메모}}",
+  "home.subtitle": "한곳에 모아 보세요",
+  "editor.saved": "{time}에 저장했습니다",
+  "editor.delete": "노트 삭제",
+  "menu.delete": "메모 삭제",
+  "editor.confirm": "\"{title}\"을 삭제할까요? 되돌릴 수 없습니다.",
+  "settings.storage": "저장 공간: {total} 중 {used}",
+  "settings.about": "<b>Mochi Labs</b>에서 만들었습니다. 안내서를 읽어 보세요.",
+  "share.copied": "링크를 복사했습니다",
+  "share.target": "{target, select, copy{링크 복사} email{이메일로 보내기} other{공유}}",
+  "onboarding.step": "{total}단계 중 {current}단계",
+  "sync.status": "동기화됨 {time}",
+  "search.empty": "\"{query}\"와 일치하는 메모가 없습니다",
+  "premium.cta": "지금 바로 Mochi Pro로 업그레이드하세요",
+  "premium.badge": "PRO"
+}

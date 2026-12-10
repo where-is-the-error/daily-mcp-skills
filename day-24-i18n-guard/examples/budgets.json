@@ -1,0 +1,7 @@
+{
+  "default": 80,
+  "keys": {
+    "premium.cta": { "ko": 26, "de": 40, "default": 40 },
+    "home.title": { "ko": 12, "de": 18, "default": 18 }
+  }
+}

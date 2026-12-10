@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mochi 1.0\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Show all notes"
+msgstr "Alle Notizen anzeigen"
+
+msgid "Deleted %s"
+msgstr "Gelöscht"
+
+#, fuzzy
+msgctxt "menu"
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d Datei"

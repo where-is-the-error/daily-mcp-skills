@@ -1,0 +1,15 @@
+{
+  "terms": [
+    {
+      "term": "note",
+      "translations": { "ko": ["노트"], "de": ["Notiz"] },
+      "forbidden": { "ko": ["메모"], "de": ["Anmerkung"] },
+      "severity": "block"
+    },
+    {
+      "term": "Mochi",
+      "do_not_translate": true,
+      "severity": "block"
+    }
+  ]
+}

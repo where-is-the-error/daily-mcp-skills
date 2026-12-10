@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "i18n-guard-mcp"
+version = "0.1.0"
+description = "Lara Translate MCP 의 '용어집은 계약이다' × String Catalog MCP 의 '상태와 구조를 보존한다' — 번역률이 아니라 배포 가능성을 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "i18n", "l10n", "gettext", "xcstrings", "localization", "qa"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+measure = ["polib>=1.2", "babel>=2.12"]
+
+[project.scripts]
+i18n-guard = "i18n_guard.cli:main"
+i18n-guard-mcp = "i18n_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["i18n_guard*"]
+
+[tool.setuptools.package-data]
+i18n_guard = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

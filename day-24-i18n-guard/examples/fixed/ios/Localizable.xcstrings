@@ -1,0 +1,72 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "Welcome to Mochi": {
+      "comment": "Onboarding title",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Welcome to Mochi" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Willkommen bei Mochi" } },
+        "ko": { "stringUnit": { "state": "translated", "value": "Mochi에 오신 것을 환영합니다" } }
+      }
+    },
+    "You have %lld notes": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "You have 1 note" } },
+              "other": { "stringUnit": { "state": "translated", "value": "You have %lld notes" } }
+            }
+          }
+        },
+        "de": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Du hast 1 Notiz" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Du hast %lld Notizen" } }
+            }
+          }
+        },
+        "ko": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "노트가 %lld개 있습니다" } }
+            }
+          }
+        }
+      }
+    },
+    "Delete \"%@\"?": {
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Delete \"%@\"?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "„%@“ löschen?" } },
+        "ko": { "stringUnit": { "state": "translated", "value": "\"%@\"을 삭제할까요?" } }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Settings" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Einstellungen" } },
+        "ko": { "stringUnit": { "state": "translated", "value": "설정" } }
+      }
+    },
+    "Sync failed": {
+      "comment": "Shown when sync fails",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Sync failed" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Synchronisierung fehlgeschlagen" } },
+        "ko": { "stringUnit": { "state": "translated", "value": "동기화에 실패했습니다" } }
+      }
+    },
+    "Mochi Pro": {
+      "shouldTranslate": false,
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Mochi Pro" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Mochi Pro" } },
+        "ko": { "stringUnit": { "state": "translated", "value": "Mochi Pro" } }
+      }
+    }
+  }
+}

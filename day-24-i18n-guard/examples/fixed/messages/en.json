@@ -1,0 +1,20 @@
+{
+  "app.name": "Mochi",
+  "home.title": "Your notes",
+  "home.greeting": "Hi {name}, you have {count} notes",
+  "home.plural": "{count, plural, one{# note} other{# notes}}",
+  "home.subtitle": "Everything in one place",
+  "editor.saved": "Saved {time}",
+  "editor.delete": "Delete note",
+  "menu.delete": "Delete note",
+  "editor.confirm": "Delete \"{title}\"? This cannot be undone.",
+  "settings.storage": "Storage: {used} of {total}",
+  "settings.about": "Made by <b>Mochi Labs</b>. Read the <a href=\"{url}\">guide</a>.",
+  "share.copied": "Link copied",
+  "share.target": "{target, select, copy{Copy link} email{Send by email} other{Share}}",
+  "onboarding.step": "Step {current} of {total}",
+  "sync.status": "Synced {time}",
+  "search.empty": "No notes match \"{query}\"",
+  "premium.cta": "Upgrade to Mochi Pro",
+  "premium.badge": "PRO"
+}

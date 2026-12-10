@@ -1,0 +1,18 @@
+{
+  "app.name": "Mochi",
+  "home.title": "Deine Notizen",
+  "home.greeting": "Hallo {name}, du hast Notizen",
+  "home.plural": "{count, plural, one{# Notiz}}",
+  "editor.saved": "Gespeichert {datum}",
+  "editor.delete": "Notiz löschen",
+  "menu.delete": "Anmerkung löschen",
+  "editor.confirm": "„{title}“ löschen? Das kann nicht rückgängig gemacht werden.",
+  "settings.storage": "Speicher: {used} von {total} ",
+  "settings.about": "Von <b>Mochi Labs</b> gemacht. Lies die Anleitung.",
+  "share.copied": "Link kopiert",
+  "share.target": "{target, select, copy{Link kopieren} mail{Per E-Mail} other{Teilen}}",
+  "onboarding.step": "Schritt {current} von {total}",
+  "search.empty": "Keine Notizen für „{abfrage}“",
+  "premium.cta": "Upgrade auf Mochi Pro",
+  "premium.badge": "PRO"
+}
