@@ -1,0 +1,10 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web
+  namespace: mochi
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels:
+      app: mochi-web

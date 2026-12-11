@@ -1,0 +1,68 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  namespace: mochi
+  labels:
+    app: mochi
+    tier: web
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 0
+  selector:
+    matchLabels:
+      app: mochi-web
+  template:
+    metadata:
+      labels:
+        app: mochi-web
+        tier: web
+    spec:
+      containers:
+        - name: web
+          image: ghcr.io/where-is-the-error/mochi-web:latest
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: DATABASE_PASSWORD
+              value: mochi-prod-2024
+            - name: LOG_LEVEL
+              valueFrom:
+                configMapKeyRef:
+                  name: mochi-config
+                  key: log_level
+            - name: DB_USER
+              valueFrom:
+                secretKeyRef:
+                  name: mochi-db
+                  key: db_user
+          envFrom:
+            - configMapRef:
+                name: mochi-env
+          resources:
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          volumeMounts:
+            - name: files
+              mountPath: /etc/mochi
+      volumes:
+        - name: files
+          configMap:
+            name: mochi-files
+            items:
+              - key: nginx.conf
+                path: default.conf

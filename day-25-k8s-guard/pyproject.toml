@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "k8s-guard-mcp"
+version = "0.1.0"
+description = "Kubernetes MCP 의 '적용 전에 계획을 읽는다' × Git MCP 의 '읽기 전용으로 좁게' — 매니페스트를 적용 전에 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "kubernetes", "k8s", "yaml", "manifests", "devops"]
+dependencies = ["mcp>=2.3,<3", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+measure = ["kubernetes-validate>=1.28"]
+
+[project.scripts]
+k8s-guard = "k8s_guard.cli:main"
+k8s-guard-mcp = "k8s_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["k8s_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
