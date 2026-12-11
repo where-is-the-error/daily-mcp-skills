@@ -41,6 +41,7 @@
 | 22 | [nginx/nginx-mcp-js](https://github.com/nginx/nginx-mcp-js) + [YawLabs/caddy-mcp](https://github.com/YawLabs/caddy-mcp) | [`nginx-guard`](day-22-nginx-guard/) — 배포 전에 **이 요청이 어디로 가는지**: location은 먼저 쓴 게 아니라 종류·길이가 고른다 · `add_header` 상속이 부모를 지움 · alias `/files../` 탈출 · 정규식 `proxy_pass` URI는 기동 실패, 실제 nginx 1.26.3 39/39 대조 | 2 → 14 | 312 passed | 20.5s |
 | 23 | [mugoosse/sitemap-mcp-server](https://github.com/mugoosse/sitemap-mcp-server) + [Theycallmeholla/schema-org-mcp](https://github.com/Theycallmeholla/schema-org-mcp) | [`index-guard`](day-23-index-guard/) — 올리기 전에 **검색이 이 글을 아는지**: 사이트맵(발견)·robots(허락)·schema.org(이해)와 셋이 같은 주소를 말하는가 · 공개 robots 10개 140회 판정 protego 140/140 · 사이트맵 2,605 URL 독립 집계 5/5 | 4+14 → 15 | 363 passed | 20.5s |
 | 24 | [translated/lara-mcp](https://github.com/translated/lara-mcp) + [iamnotagentleman/localizable-xcstrings-mcp](https://github.com/iamnotagentleman/localizable-xcstrings-mcp) | [`i18n-guard`](day-24-i18n-guard/) — 배포 전에 **번역률이 아니라 출하 가능성**: String Catalog `new`/gettext `fuzzy` 는 소스를 출하 · 자리표시자·ICU·복수형·용어집 · 빠진 키만 원문으로 채우고 **번역 손실 0** · 공개 카탈로그 11개, polib 24,573 항목 대조 0 | 22+7 → 17 | 245 passed | 20.5s |
+| 25 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) + [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | [`k8s-guard`](day-25-k8s-guard/) — apply 전에 **문법이 아니라 결과**: selector가 안 맞으면 Endpoints 0 · `maxUnavailable`이 전부 내리는지 · PDB가 드레인을 막는지 · CRD보다 CR이 앞인지 · 공개 181문서(6.63MB) 실측, kubernetes-validate 대조 0, 변이 13/13 | 2 → 17 | 270 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -52,6 +53,23 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 25 미리보기
+
+```bash
+cd day-25-k8s-guard
+pip install -e ".[dev]"
+k8s-guard check examples/before                # 25/100 · 보류 (exit 2)
+k8s-guard check examples/after                 # 100/100 · 통과
+k8s-guard network examples/before              # selector(app=web-app) → 워크로드 0개
+k8s-guard compare examples/before examples/after
+python tools/measure.py                        # 공개 181문서 + validate 대조 + 변이 13종
+```
+
+- 17개 툴: `open_bundle` · `release_gate` · `list_resources` · `find_problems` · `inspect_resource` · `workload_report` · `placement_report` · `network_report` · `config_report` · `storage_report` · `availability_report` · `security_report` · `apply_order` · `compare_bundles` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **89종**(막음 38 · 주의 34 · 참고 17) — 문법이 아니라 결과를 본다: selector ≠ 파드 레이블이면 Endpoints 0, `maxUnavailable` 2 / `replicas` 2 면 전부 내려감, PDB `minAvailable` = replicas 면 드레인 불가, `extensions/v1beta1` 은 1.16 에서 제거
+- 실측: **12개 프로젝트 · 181문서 · 6.63MB** 파싱 181/181 · 4.3초 / **kubernetes-validate 181문서 대조 어긋난 판정 0** (RBAC `:` 오탐 4건을 고침) / **변이 13/13 탐지** / 예제 **25 → 100** (막음 10 → 0, 걸린 것 40 → 0)
+- 읽기 전용: 클러스터·kubeconfig·네트워크를 쓰지 않고, 아무것도 적용·수정하지 않는다. Helm 렌더·애드미션·실제 스케줄은 한계로 적었다
 
 ## Day 24 미리보기
 
