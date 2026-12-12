@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regex-guard-mcp"
+version = "0.1.0"
+description = "정규식 MCP 의 '패턴을 실제 입력으로 시험한다' × ReDoS 검사기의 '정적 후보는 측정으로 확정한다' — 정규식을 붙이기 전에 통과 범위와 시간을 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "regex", "redos", "backtracking", "validation", "security"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+measure = ["regexploit>=1.0"]
+
+[project.scripts]
+regex-guard = "regex_guard.cli:main"
+regex-guard-mcp = "regex_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["regex_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

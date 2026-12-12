@@ -1,0 +1,35 @@
+# 고친 뒤 — 같은 일을 하면서 통과 범위와 시간이 정해진 패턴
+# 형식: @where <용도>  /  name = /pattern/flags
+
+@where match
+email = /\A[^@ \t\r\n]+@[^@ \t\r\n]+\.[^@ \t\r\n]+\Z/
+
+@where match
+username = /\A[A-Za-z0-9_-]{3,16}\Z/
+
+@where fullmatch
+slug = /\A[a-z0-9]+(?:-[a-z0-9]+)*\Z/
+
+@where search
+version = /\A[0-9]+\.[0-9]+\Z/
+
+@where search
+tags = /\A[a-z]+(?:[ ][a-z]+)*\Z/
+
+@where search
+csv_field = /\A[^,\r\n]*,[^,\r\n]*\Z/
+
+@where fullmatch
+phone = /\A01[0-9]-[0-9]{3,4}-[0-9]{4}\Z/
+
+@where search
+path = /a+c/
+
+@where search
+name_dup = /([A-Za-z]+)[ ]+\1/
+
+@where fullmatch
+port = /\A[0-9]{1,5}\Z/
+
+@where search
+price = /\A[0-9]+\.[0-9]{2}\Z/

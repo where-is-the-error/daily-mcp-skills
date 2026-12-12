@@ -1,0 +1,35 @@
+# 병권 앱에서 실제로 쓰던 정규식 (고치기 전)
+# 형식: @where <용도>  /  name = /pattern/flags
+
+@where match
+email = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/
+
+@where match
+username = /[A-Za-z0-9_]{3,16}/
+
+@where fullmatch
+slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+
+@where search
+version = /\d+.\d+/
+
+@where search
+tags = /([a-z]+)+$/
+
+@where search
+csv_field = /[^,]*,\s*[^,]*/
+
+@where fullmatch
+phone = /^01\d-\d{3,4}-\d{4}$/
+
+@where search
+path = /(a|aa)+c/
+
+@where search
+name_dup = /(\w+)\s+\1/
+
+@where fullmatch
+port = /\d{1,5}/
+
+@where search
+price = /\d+\.\d{2}/
