@@ -43,6 +43,7 @@
 | 24 | [translated/lara-mcp](https://github.com/translated/lara-mcp) + [iamnotagentleman/localizable-xcstrings-mcp](https://github.com/iamnotagentleman/localizable-xcstrings-mcp) | [`i18n-guard`](day-24-i18n-guard/) — 배포 전에 **번역률이 아니라 출하 가능성**: String Catalog `new`/gettext `fuzzy` 는 소스를 출하 · 자리표시자·ICU·복수형·용어집 · 빠진 키만 원문으로 채우고 **번역 손실 0** · 공개 카탈로그 11개, polib 24,573 항목 대조 0 | 22+7 → 17 | 245 passed | 20.5s |
 | 25 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) + [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | [`k8s-guard`](day-25-k8s-guard/) — apply 전에 **문법이 아니라 결과**: selector가 안 맞으면 Endpoints 0 · `maxUnavailable`이 전부 내리는지 · PDB가 드레인을 막는지 · CRD보다 CR이 앞인지 · 공개 181문서(6.63MB) 실측, kubernetes-validate 대조 0, 변이 13/13 | 2 → 17 | 270 passed | 20.5s |
 | 26 | [PatzEdi/MCPGex](https://github.com/PatzEdi/MCPGex) + [makenowjust-labs/recheck](https://github.com/makenowjust-labs/recheck) | [`regex-guard`](day-26-regex-guard/) — 붙이기 전에 **통과 범위와 시간**: `$`가 끝 개행을 통과 · `re.match`가 접두사만 봄 · `\d`가 아라비아 숫자 · `(a+)+$`가 1,408ms → `(a+)++$` 0.008ms · 공개 413패턴 + 라벨 23패턴 실측(정적 4/7, 측정 7/7) · regexploit 대조 | 1+1 → 18 | 369 passed | 20.5s |
+| 27 | [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) + [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) | [`query-guard`](day-27-query-guard/) — 붙이기 전에 **이 쿼리가 무엇을 읽는지**: LIKE 'A%'는 SCAN·GLOB 'A*'는 SEARCH(대소문자) · `date(col)`·`col+0`은 인덱스 사망 · `LEFT JOIN`+WHERE는 INNER · 30만 행 전/후 2.7×(LIKE 1.2× vs GLOB 3.7×, ORDER BY 2,124×) · 공개 Chinook 41쿼리 예측 일치 43/52(놓친 경로 0) · 인덱스 쓰기 4.16× | 2 → 17 | 316 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -54,6 +55,23 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 27 미리보기
+
+```bash
+cd day-27-query-guard
+pip install -e ".[dev]"
+query-guard check examples/before              # 86/100 · 보류 (exit 2)
+query-guard check examples/after               # 100/100 · 통과
+query-guard table examples/before orders       # 컬럼·인덱스·rowid 별칭
+query-guard index examples/before --query latest-orders --measure
+python tools/measure.py                        # Chinook 41쿼리 + 30만 행 + 쓰기 비용
+```
+
+- 17개 툴: `open_workspace` · `open_database` · `list_tables` · `table_report` · `list_queries` · `release_gate` · `check_query` · `explain_query` · `plan_report` · `find_problems` · `workload_report` · `suggest_indexes` · `measure_index` · `compare_queries` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **76종**(막음 16 · 주의 31 · 참고 29) — 문법이 아니라 계획을 본다: LIKE는 대소문자를 무시해 BINARY 인덱스를 못 쓰고 GLOB은 쓴다. 복합 인덱스 `(city,score)`에서 `score`만 조건이면 스캔(통계가 있으면 skip-scan `ANY`). `LEFT JOIN` 오른쪽에 WHERE를 걸면 INNER가 된다
+- 실측: **Chinook 11테이블·41쿼리** 예측 대 실측 **43/52(82.7%)** — 어긋난 9건은 전부 조인 순서, **놓친 경로 0** / **합성 30만 행** 인덱스 전/후 **214.7ms → 78.6ms(2.7×)**, 결과 행 전부 같음 / **INSERT 10만 행** 인덱스 4개 **4.16×**, 크기 **2.88×**
+- 읽기 전용: DB는 `mode=ro` + `PRAGMA query_only`, 인덱스는 `backup()` 메모리 사본에서만 만들고 잰다. 조인 순서·비용·동시성은 한계로 적었다
 
 ## Day 25 미리보기
 
