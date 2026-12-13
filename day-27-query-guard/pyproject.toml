@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "query-guard-mcp"
+version = "0.1.0"
+description = "SQLite MCP 의 '스키마·계획을 도구로 나눠 노출한다' × DBA 진단 MCP 의 '읽기 전용으로 근거를 대며 본다' — 쿼리를 붙이기 전에 실행계획과 인덱스를 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "sqlite", "sql", "index", "query-plan", "performance"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+query-guard = "query_guard.cli:main"
+query-guard-mcp = "query_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["query_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
