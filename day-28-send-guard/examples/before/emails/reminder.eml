@@ -1,0 +1,19 @@
+From: "모치치과" <booking@mochidental.kr>
+To: "김민수" <minsu.kim@gmial.com>
+Subject: [모치치과] ★예약 확정★ 12/20(토) 오전 10:30 !!!
+Date: Sat, 12 Dec 2026 19:40:00 +0900
+MIME-Version: 1.0
+Return-Path: <bounce@send.mochidental.kr>
+Reply-To: cs@mochidental.kr
+List-Id: <mochi.news.mochidental.kr>
+List-Unsubscribe: <mailto:unsub@mochidental.kr>
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=send.mochidental.kr; s=default;
+ h=to:subject:date; bh=YWJjZGVm; b=ZGVmZ2hp
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>예약이 확정되었습니다.</p>
+<img src="http://mochidental.co.kr/static/logo.png" width="600" height="120" alt="모치치과">
+<p><a href="http://mochidental.co.kr/reserve">mochidental.kr</a></p>
+<img src="http://mochidental.co.kr/static/footer.png" width="600" height="200" alt="오시는 길">
+</body></html>

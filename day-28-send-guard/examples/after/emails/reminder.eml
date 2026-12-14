@@ -1,0 +1,42 @@
+From: "모치치과" <booking@mochidental.kr>
+To: "김민수" <minsu.kim@gmial.com>
+Subject: [모치치과] 12월 20일(토) 10:30 예약이 확정되었습니다
+Date: Sat, 12 Dec 2026 19:40:00 +0900
+Message-ID: <20261212.193400.1@mochidental.kr>
+MIME-Version: 1.0
+Return-Path: <bounce@mochidental.kr>
+List-Id: <mochi.news.mochidental.kr>
+List-Unsubscribe: <https://mochidental.kr/unsubscribe?id=7f21>, <mailto:unsub@mochidental.kr>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mochidental.kr; s=google;
+ h=from:to:subject:date:message-id:list-unsubscribe; bh=YWJjZGVm; b=ZGVmZ2hp
+Content-Type: multipart/alternative; boundary="mochi-21"
+
+--mochi-21
+Content-Type: text/plain; charset=utf-8
+
+안녕하세요, 모치치과입니다.
+
+12월 20일(토) 오전 10:30 예약이 확정되었습니다.
+방문 10분 전에 도착하시면 접수와 문진을 함께 할 수 있습니다.
+
+오시는 길과 예약 변경: https://mochidental.kr/reserve
+문의: 02-000-0000 (평일 09:00~18:00)
+
+감사합니다.
+모치치과 드림
+
+--mochi-21
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>안녕하세요, 모치치과입니다.</p>
+<p><strong>12월 20일(토) 오전 10:30</strong> 예약이 확정되었습니다.<br>
+방문 10분 전에 도착하시면 접수와 문진을 함께 할 수 있습니다.</p>
+<p>오시는 길과 예약 변경: <a href="https://mochidental.kr/reserve">mochidental.kr/reserve</a><br>
+문의: 02-000-0000 (평일 09:00~18:00)</p>
+<p><a href="https://mochidental.kr/unsubscribe?id=7f21">수신거부</a></p>
+<p>감사합니다.<br>모치치과 드림</p>
+</body></html>
+
+--mochi-21--

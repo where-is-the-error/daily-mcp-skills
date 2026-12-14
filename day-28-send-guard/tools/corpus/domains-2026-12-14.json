@@ -1,0 +1,4380 @@
+{
+ "fetched_at": "2026-12-14T02:28:48+00:00",
+ "source": "https://cloudflare-dns.com/dns-query",
+ "queries": 656,
+ "domains": [
+  "google.com",
+  "gmail.com",
+  "naver.com",
+  "daum.net",
+  "kakao.com",
+  "hanmail.net",
+  "nate.com",
+  "github.com",
+  "gitlab.com",
+  "microsoft.com",
+  "apple.com",
+  "amazon.com",
+  "paypal.com",
+  "netflix.com",
+  "salesforce.com",
+  "shopify.com",
+  "stripe.com",
+  "slack.com",
+  "zoom.us",
+  "notion.so",
+  "figma.com",
+  "openai.com",
+  "anthropic.com",
+  "cloudflare.com",
+  "nytimes.com",
+  "bbc.co.uk",
+  "x.com",
+  "instagram.com",
+  "facebook.com",
+  "linkedin.com",
+  "reddit.com",
+  "wikipedia.org",
+  "mozilla.org",
+  "python.org",
+  "nodejs.org",
+  "rust-lang.org",
+  "go.dev",
+  "docker.com",
+  "kubernetes.io",
+  "hashicorp.com",
+  "mongodb.com",
+  "redis.io",
+  "postgresql.org",
+  "mysql.com",
+  "oracle.com",
+  "ibm.com",
+  "intel.com",
+  "nvidia.com",
+  "samsung.com",
+  "coupang.com",
+  "toss.im",
+  "line.me",
+  "yahoo.com",
+  "outlook.com",
+  "protonmail.com",
+  "sendgrid.net",
+  "mailchimp.com",
+  "substack.com",
+  "medium.com",
+  "vercel.com",
+  "supabase.com",
+  "linear.app"
+ ],
+ "records": {
+  "google.com": {
+   "TXT": [
+    "arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K",
+    "Z29vZ2xl",
+    "onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0",
+    "atlassian-domain-verification=qHNgCEzbaPYwr8eufOCc6Uv/U/LU9BegUrQIKi7o3ixJb59FtxML7HPtQLk/WoI/",
+    "v=spf1 include:_spf.google.com ~all",
+    "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95",
+    "work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6",
+    "apple-domain-verification=30afIBcvSuDV2PLX",
+    "onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc",
+    "MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB",
+    "google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0",
+    "cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b",
+    "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+    "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e"
+   ],
+   "MX": [
+    "10 smtp.google.com"
+   ]
+  },
+  "_spf.google.com": {
+   "TXT": [
+    "v=spf1 ip4:74.125.0.0/16 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all"
+   ]
+  },
+  "_dmarc.google.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:mailauth-reports@google.com"
+   ]
+  },
+  "smtp.google.com": {
+   "CNAME": null,
+   "A": [
+    "74.125.195.27",
+    "74.125.195.26",
+    "172.253.117.26",
+    "192.179.26.26",
+    "173.194.43.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:400e:c0d::1a",
+    "2607:f8b0:400e:c0d::1b",
+    "2607:f8b0:400e:c05::1a",
+    "2607:f8b0:400e:c05::1b"
+   ]
+  },
+  "gmail.com": {
+   "TXT": [
+    "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+    "yahoo-verification-key=dKYwfVbaxatmcXiXy6LDAxMRirqpOq5tj98iJv9qWVk=",
+    "yahoo-verification-key=+eZwIPSgRxkAUzDtqT8Qhk+j4A1JF6V/wtGoyGTkELY=",
+    "v=spf1 redirect=_spf.google.com",
+    "_n365txknyxaxmmyyn7czzugzuiap479"
+   ],
+   "MX": [
+    "5 gmail-smtp-in.l.google.com",
+    "10 alt1.gmail-smtp-in.l.google.com",
+    "20 alt2.gmail-smtp-in.l.google.com",
+    "30 alt3.gmail-smtp-in.l.google.com",
+    "40 alt4.gmail-smtp-in.l.google.com"
+   ]
+  },
+  "_dmarc.gmail.com": {
+   "TXT": [
+    "v=DMARC1; p=none; sp=quarantine; rua=mailto:mailauth-reports@google.com"
+   ]
+  },
+  "gmail.com._report._dmarc.google.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "gmail-smtp-in.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "74.125.142.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:400e:c09::1b"
+   ]
+  },
+  "alt1.gmail-smtp-in.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "142.250.101.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:c06::1b"
+   ]
+  },
+  "alt2.gmail-smtp-in.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "192.179.30.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:200f::1a"
+   ]
+  },
+  "alt3.gmail-smtp-in.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "172.217.216.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:2803::1a"
+   ]
+  },
+  "alt4.gmail-smtp-in.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "172.253.145.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:3003::1b"
+   ]
+  },
+  "naver.com": {
+   "TXT": [
+    "_3cnydf6cxi66oarl6yhoij3qzp72cwe",
+    "google-site-verification=fK9dDFcEOeNM2Wr3xzNAN-XLcerfAGpOABdSYiqw4_s",
+    "v=spf1 ip4:111.91.135.0/27 ip4:125.209.208.0/20 ip4:125.209.224.0/19 ip4:210.89.163.112 ip4:210.89.173.104/29 ip4:114.111.35.0/24 ip4:61.247.196.0/24 ip4:61.247.197.0/24 ~all",
+    "autodesk-domain-verification=PNb3nwmN_N_vGtZjI0kq",
+    "yahoo-verification-key=c5FwvFg2sxJ9LbDw0prZbUryrfkGgC80tKLUTsLgHD8=",
+    "google-site-verification=B_dAfnJNNK2GwYDLRl2bdAGtfiyqMjEddjUeDI1Z6sk",
+    "facebook-domain-verification=0qyhf0qnkiuqfx4owhfuvwvsvjz8fk"
+   ],
+   "MX": [
+    "10 mx1.mail.naver.com",
+    "20 mx5.mail.naver.com",
+    "20 mx4.mail.naver.com",
+    "20 mx6.mail.naver.com"
+   ]
+  },
+  "_dmarc.naver.com": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_reports@worksmobile.com"
+   ]
+  },
+  "naver.com._report._dmarc.worksmobile.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "mx1.mail.naver.com": {
+   "CNAME": null,
+   "A": [
+    "223.130.202.36"
+   ],
+   "AAAA": []
+  },
+  "mx5.mail.naver.com": {
+   "CNAME": null,
+   "A": [
+    "202.131.26.30"
+   ],
+   "AAAA": []
+  },
+  "mx4.mail.naver.com": {
+   "CNAME": null,
+   "A": [
+    "202.131.24.28"
+   ],
+   "AAAA": []
+  },
+  "mx6.mail.naver.com": {
+   "CNAME": null,
+   "A": [
+    "202.131.24.29"
+   ],
+   "AAAA": []
+  },
+  "daum.net": {
+   "TXT": [
+    "_globalsign-domain-verification=_jFh8-aYnLERQ3IISxl_xR9H0IsHoD1GLJRWHMcLYd",
+    "google-site-verification=0w8tAk4ZN8tACAfxeAkgBQy3MfsZiFD3gt5zCeouVNQ",
+    "v=spf1 include:_spf.daum.net include:_external_smtp.daum.net ~all",
+    "google-site-verification=9Awx6dDz5H_TKwFD-X6ErU9ZbqiX6gr5RNrOd1mbAxc",
+    "google-site-verification=CQHqDeJv5QbFRN_ViQvKJa3jeMDrCiw2iEPs1XcdAmk",
+    "_globalsign-domain-verification=G4pmLP5PAulm6_AO-5Y0HEuhahIMTUWMSPJP5mlrbe"
+   ],
+   "MX": [
+    "10 mx3.hanmail.net",
+    "10 mx2.hanmail.net",
+    "10 mx1.hanmail.net",
+    "10 mx4.hanmail.net"
+   ]
+  },
+  "_spf.daum.net": {
+   "TXT": [
+    "v=spf1 ip4:1.201.15.0/24 ip4:58.225.179.128/27 ip4:61.250.111.0/24 ip4:175.126.189.0/24 ip4:203.133.180.0/23 ip4:210.109.145.0/24 ip4:211.43.197.0/24 ip4:211.110.62.0/23 ip4:211.231.106.0/24 ip4:211.249.240.0/22 ip4:220.64.108.0/22 ip4:222.231.34.38 ~all"
+   ]
+  },
+  "_external_smtp.daum.net": {
+   "TXT": [
+    "v=spf1 ip4:23.251.224.159 ~all"
+   ]
+  },
+  "_dmarc.daum.net": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_reports@axzcorp.com"
+   ]
+  },
+  "daum.net._report._dmarc.axzcorp.com": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "mx3.hanmail.net": {
+   "CNAME": null,
+   "A": [
+    "211.249.219.43"
+   ],
+   "AAAA": []
+  },
+  "mx2.hanmail.net": {
+   "CNAME": null,
+   "A": [
+    "211.183.211.51"
+   ],
+   "AAAA": []
+  },
+  "mx1.hanmail.net": {
+   "CNAME": null,
+   "A": [
+    "211.249.219.37"
+   ],
+   "AAAA": []
+  },
+  "mx4.hanmail.net": {
+   "CNAME": null,
+   "A": [
+    "211.183.208.52"
+   ],
+   "AAAA": []
+  },
+  "kakao.com": {
+   "TXT": [
+    "v=spf1 ip4:103.246.58.76 ip4:103.246.58.77 ip4:103.246.58.78 ip4:103.246.58.79 ip4:103.246.58.61 ip4:103.246.58.62 ip4:103.246.58.63 ip4:103.246.58.64 ip4:103.246.58.65 include:_spf.daum.net include:_spf.kakao.com ~all",
+    "atlassian-domain-verification=v/Gl0RBTzWUdlmKuvbNVoZXYfVdTcyT6AHQOvCuzHMnwPWSqtd496BGyuB7rH49o",
+    "google-site-verification=WO3BhsNNCPrfc_jvi4eOZoqNPaY2rw1o95tmtXUXXG8",
+    "google-site-verification=rk_MxsjBvzXTt_F1ZI6877Z3V2dAH3B1BMc7bmdcWng",
+    "rovag_verification_token=D6FFB92C646749648E94FA00D3D0584D",
+    "google-site-verification=OVqf3b_fME-xxHijfDRV8CIZmbAbauZlS97ScYKYy7I",
+    "google-site-verification=puTbVVviI88yMTQf88LO_8L9y2pdlP6bI98p3qO0XdA",
+    "google-site-verification=Qljvs5WkxGiGJL4EzIB-BmmzJ9aOivVkrm0PrmWSZss"
+   ],
+   "MX": [
+    "10 mx1.kakao.com",
+    "10 mx3.kakao.com",
+    "10 mx2.kakao.com",
+    "10 mx4.kakao.com"
+   ]
+  },
+  "_spf.kakao.com": {
+   "TXT": [
+    "v=spf1 ip4:121.53.202.75 ip4:121.53.206.0/24 ip4:211.231.106.98 ip4:220.64.108.0/24 ip4:220.64.109.0/24 ~all"
+   ]
+  },
+  "_dmarc.kakao.com": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_reports@kakaocorp.com"
+   ]
+  },
+  "kakao.com._report._dmarc.kakaocorp.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "mx1.kakao.com": {
+   "CNAME": null,
+   "A": [
+    "121.53.91.20"
+   ],
+   "AAAA": []
+  },
+  "mx3.kakao.com": {
+   "CNAME": null,
+   "A": [
+    "121.53.91.28"
+   ],
+   "AAAA": []
+  },
+  "mx2.kakao.com": {
+   "CNAME": null,
+   "A": [
+    "211.183.209.53"
+   ],
+   "AAAA": []
+  },
+  "mx4.kakao.com": {
+   "CNAME": null,
+   "A": [
+    "211.183.210.53"
+   ],
+   "AAAA": []
+  },
+  "hanmail.net": {
+   "TXT": [
+    "google-site-verification=qVDHh3ldZGO0jk3hMPI1ySsycLDAfiuyhP-TMKX3Umk",
+    "v=spf1 include:_spf.daum.net include:_external_smtp.daum.net ~all"
+   ],
+   "MX": [
+    "10 mx1.hanmail.net",
+    "10 mx3.hanmail.net",
+    "10 mx2.hanmail.net",
+    "10 mx4.hanmail.net"
+   ]
+  },
+  "_dmarc.hanmail.net": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_reports@axzcorp.com"
+   ]
+  },
+  "hanmail.net._report._dmarc.axzcorp.com": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "nate.com": {
+   "TXT": [
+    "v=spf1 ip4:203.226.253.0/24 ip4:203.226.255.0/24 ip4:117.53.114.0/24 ip4:117.53.115.0/24 ip4:211.188.224.0/24 ~all",
+    "google-site-verification=LxbL9BpbtCPAayuQpq6uKqXtSF8hJF7E2i0p0yKZjxo"
+   ],
+   "MX": [
+    "10 mx1.nate.com"
+   ]
+  },
+  "_dmarc.nate.com": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_reports@nate.com"
+   ]
+  },
+  "mx1.nate.com": {
+   "CNAME": null,
+   "A": [
+    "117.53.116.15"
+   ],
+   "AAAA": []
+  },
+  "github.com": {
+   "TXT": [
+    "00Dd0000000hHE0=1TBKg000000TN2r",
+    "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805",
+    "MS=ms44452932",
+    "MS=ms58704441",
+    "TAILSCALE-xOzoDvFUzZr5YYVCQFuD",
+    "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b",
+    "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm",
+    "apple-domain-verification=RyQhdzTl6Z6x8ZP4",
+    "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8",
+    "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP",
+    "cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3",
+    "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd",
+    "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50",
+    "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks",
+    "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o",
+    "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ",
+    "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE",
+    "loom-site-verification=f3787154f1154b7880e720a511ea664d",
+    "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9",
+    "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1",
+    "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue",
+    "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o",
+    "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f",
+    "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+   ],
+   "MX": [
+    "0 github-com.mail.protection.outlook.com"
+   ]
+  },
+  "spf.protection.outlook.com": {
+   "TXT": [
+    "v=spf1 ip4:40.92.0.0/15 ip4:40.107.0.0/16 ip4:52.100.0.0/15 ip4:52.102.0.0/16 ip4:52.103.0.0/17 ip4:104.47.0.0/17 ip6:2a01:111:f400::/48 ip6:2a01:111:f403::/49 ip6:2a01:111:f403:8000::/51 ip6:2a01:111:f403:c000::/51 ip6:2a01:111:f403:f000::/52 -all"
+   ]
+  },
+  "_netblocks.google.com": {
+   "TXT": [
+    "v=spf1 ip4:74.125.0.0/16 ip4:209.85.128.0/17 ~all"
+   ]
+  },
+  "_netblocks2.google.com": {
+   "TXT": [
+    "v=spf1 ip6:2001:4860:4000::/36 ip6:2404:6800:4000::/36 ip6:2607:f8b0:4000::/36 ip6:2800:3f0:4000::/36 ip6:2a00:1450:4000::/36 ip6:2c0f:fb50:4000::/36 ~all"
+   ]
+  },
+  "mail.zendesk.com": {
+   "TXT": [
+    "v=spf1 ip4:103.151.192.0/23 ip4:185.12.80.0/22 ip4:188.172.128.0/20 ip4:192.161.144.0/20 ip4:216.198.0.0/18 ~all"
+   ]
+  },
+  "_spf.salesforce.com": {
+   "TXT": [
+    "v=spf1 exists:%{i}._spf.mta.salesforce.com -all"
+   ]
+  },
+  "servers.mcsv.net": {
+   "TXT": [
+    "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ip4:148.105.0.0/16 -all"
+   ]
+  },
+  "mktomail.com": {
+   "TXT": [
+    "yahoo-verification-key=b3fByyORggzdu8uzicQakiKHtuQj7bXZxVFk5bCi1Jk=",
+    "google-site-verification=hlFqCorHDm61oaA9tEbxS2EoxvmpThp60Z3A8osUq5I",
+    "v=spf1 ip4:199.15.212.0/22 ip4:72.3.185.0/24 ip4:72.32.154.0/24 ip4:72.32.217.0/24 ip4:72.32.243.0/24 ip4:94.236.119.0/26 ip4:37.188.97.188/32 ip4:185.28.196.0/22 ip4:192.28.128.0/18 ip4:103.237.104.0/22 ip4:130.248.172.0/24 ip4:130.248.173.0/24 ~all",
+    "MS=ms86038015",
+    "MS=ms63804055"
+   ]
+  },
+  "sendgrid.net": {
+   "TXT": [
+    "5m3r13nvilmq8tgf5foh6ki1uv",
+    "6ifgg010qg6mquqt5lodun8qds",
+    "cemmvnbghpsb500d7c19e35fgm",
+    "google-site-verification=1UEf8ey-RibUjY6gnpqIZFjWNqMknmeyeHz1zTmj0DE",
+    "i52uk89q4nfe1mpgqv5qsmsj3j.",
+    "l8bqrl0r33q4joeb79q8uuj009",
+    "mailru-verification: 2e3995fa8a7d00e0",
+    "p8bnb2lp424dkl3c4io1aemiei",
+    "tdjhrpaflcikf52iqtn9rnggr9",
+    "utjqqjvmeadmlva41ectre9gd3",
+    "v=spf1 ip4:167.89.0.0/17 ip4:208.117.48.0/20 ip4:50.31.32.0/19 ip4:198.37.144.0/20 ip4:198.21.0.0/21 ip4:192.254.112.0/20 ip4:168.245.0.0/17 ip4:149.72.0.0/16 ip4:159.183.0.0/16 ip4:134.128.64.0/18 ip4:159.26.176.0/20 include:ab.sendgrid.net ~all",
+    "yahoo-verification-key=TrufSXS+dfythA5AIMbLUnkX38rjr1HR93gbqHUSY74="
+   ],
+   "MX": [
+    "10 mx.sendgrid.net",
+    "20 mx2.sendgrid.net"
+   ]
+  },
+  "ab.sendgrid.net": {
+   "TXT": [
+    "v=spf1 ip4:223.165.113.0/24 ip4:223.165.115.0/24 ip4:223.165.118.0/23 ip4:223.165.120.0/23 ip4:137.22.245.0/24 ip4:137.22.246.0/24 ~all"
+   ]
+  },
+  "_dmarc.github.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; sp=reject; pct=100; rua=mailto:dmarc@github.com; ruf=mailto:dmarc@github.com; fo=1"
+   ]
+  },
+  "github-com.mail.protection.outlook.com": {
+   "CNAME": null,
+   "A": [
+    "52.101.41.206",
+    "52.101.194.167",
+    "52.101.202.156",
+    "52.101.8.68"
+   ],
+   "AAAA": [
+    "2a01:111:f403:f804::7",
+    "2a01:111:f403:c946::16",
+    "2a01:111:f403:c903::1",
+    "2a01:111:f403:c922::7"
+   ]
+  },
+  "gitlab.com": {
+   "TXT": [
+    "MS=ms60523131",
+    "MS=ms83893381",
+    "_globalsign-domain-verification=4azHJ7gL04Dr8r2VR0txu7OrWg7uZpU6v7LOHVP1b3",
+    "adobe-idp-site-verification=5a5e001556a2c0595ed571d2a1f7b5f8a749a00742853e035eb909bdd31622b8",
+    "apple-domain-verification=UNUD9vY0Jp9z5TjO",
+    "asv=3f763643512ad5bdcc0d42caea1b3951",
+    "atlassian-domain-verification=jDVDxUSCDYQHl7am9SOdsXCrPMLIsqNVali02wn0GxbAt6Pd2xqePpvkMeP5Gx4k",
+    "decagon-domain-verification-cmrbvs=Lb6bOM0iABwwrWBstDaKWS3U8",
+    "docusign=1a7d6818-2cf5-4956-a9fb-c3d2e9a578dd",
+    "drift-domain-verification=fa583cfff88c496bcc62651057550656a98ab3e689c314255a1a6ae848e3e56d",
+    "gitlab-pages-verification-code=5228e61c992af7e65f5f5160f0587fb4",
+    "google-site-verification=6Cb3PPpoMp6-xRavXf2HZz03s7pplQeG5MiUaPGIu_Q",
+    "google-site-verification=QiG7NTIWpedorFi71mMN7OVe2Fo_yA6RclsxO8stOa8",
+    "google-site-verification=XDRo7LEOqv6OV0RfGDFh7G2XgpzdycygGJBqde334q4",
+    "google-site-verification=iWR2UGQb3MvVY83zY47ZFrGFVFLG6ADfpjqchlQjnok",
+    "google-site-verification=lnPjOx5EAxmESH8FSn4colWVMAxe18K4ZIopDB1IEDY",
+    "google-site-verification=uT9dAMjaTlnkbC0VnN5flFWp0Bsze7zHObWjZwkd2p8",
+    "google-site-verification=vPPg6DGiVgf5vhzQg5zGISLao6-07-lVzzpqvmCFe5Y",
+    "jamf-site-verification=nRPNM9HJGzWzUkvBtgvBrg",
+    "mgverify=2dd945066758840fe3bfbd9ccf90e2c6000458f13345baa576338880dcc86658",
+    "mgverify=9549a96a4bc9886fbf483bcd56872eaf2b5b9e690d264024041cf446664cb114",
+    "onetrust-domain-verification=84b59aa2659244d486b0b86f5db073dd",
+    "onetrust-domain-verification=af5b5fda116e45a9b4c4abcd9e571923",
+    "openai-domain-verification=dv-Uq90dak9n7LidGh0WsdFOOUu",
+    "serval-domain-verification-rahzqw=w9adwbCM3CJ9BrXnAleSWuMqz",
+    "smartsheet-site-validation=wTADkxxpf97DU9ZxO4RuFpZJyRvP7MRm",
+    "stripe-verification=E331E16D59119AEFB547211475C2E225C1BF6EB8CB885D300536B2852EAD3D74",
+    "uber-domain-verification=38ba2b7b-5ae3-4694-9701-086b20ea3d36",
+    "v=MCPv1; k=ed25519; p=MmZM6XexKcX4jiWqHtn3M0av9Q7HDmonAdP6PqktwX0=",
+    "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email ~all",
+    "verification_token=8FqT6wRlbrh3HQcHHiKudS5Ru",
+    "zapier-domain-verification-challenge=a1d665be-8176-4ada-9707-4332dfa7a2cc"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email": {
+   "TXT": [
+    "v=spf1 -all"
+   ]
+  },
+  "_dmarc.gitlab.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:dmarc_agg@vali.email;"
+   ]
+  },
+  "gitlab.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "aspmx.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "142.250.107.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:400e:c01::1a"
+   ]
+  },
+  "alt1.aspmx.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "142.250.101.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:c06::1a"
+   ]
+  },
+  "alt2.aspmx.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "192.179.30.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:200f::1a"
+   ]
+  },
+  "alt3.aspmx.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "172.217.216.26"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:2803::1a"
+   ]
+  },
+  "alt4.aspmx.l.google.com": {
+   "CNAME": null,
+   "A": [
+    "172.253.145.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:3003::1b"
+   ]
+  },
+  "microsoft.com": {
+   "TXT": [
+    "d365mktkey=3uc1cf82cpv750lzk70v9bvf2",
+    "facebook-domain-verification=fwzwhbbzwmg5fzgotc2go51olc3566",
+    "google-site-verification=pjPOauSPcrfXOZS9jnPPa5axowcHGCDAl1_86dCqFpk",
+    "fg2t0gov9424p2tdcuo94goe9j",
+    "t7sebee51jrj7vm932k531hipa",
+    "google-site-verification=M--CVfn_YwsV-2FGbCp_HFaEj23BmT0cTF4l8hXgpvM",
+    "google-site-verification=GfDnTUdATPsK1230J0mXbfsYw-3A9BVMVaKSd4DcKgI",
+    "d365mktkey=SxDf1EZxLvMwx6eEZUxzjFFgHoapF8DvtWEUjwq7ZTwx",
+    "hubspot-developer-verification=OTQ5NGIwYWEtODNmZi00YWE1LTkyNmQtNDhjMDMxY2JjNDAx",
+    "d365mktkey=QDa792dLCZhvaAOOCe2Hz6WTzmTssOp1snABhxWibhMx",
+    "d365mktkey=6358r1b7e13hox60tl1uagv14",
+    "google-site-verification=uFg3wr5PWsK8lV029RoXXBBUW0_E6qf1WEWVHhetkOY",
+    "docusign=d5a3737c-c23c-4bd0-9095-d2ff621f2840",
+    "d365mktkey=j2qHWq9BHdaa3ZXZH8x64daJZxEWsFa0dxDeilxDoYYx",
+    "atlassian-domain-verification=xvoaqRfxSg3PnlVnR4xCSOlKyw1Aln0MMxRiKXnwWroFG7vI76TUC8xYb03MwMXv",
+    "workplace-domain-verification=lK0QDLk73xymCYMKUXNpfKAT8TY5Mx",
+    "google-site-verification=uhh5_jbxpcQgnb-A7gDIjlrr5Ef34lA2t2_BAveYpnk",
+    "MS=ms79629062",
+    "d365mktkey=3l6dste9txazu0Qd2zu4135PUB4E35txLxyzJxjkPbsx",
+    "d365mktkey=wbU64GRacxVEQxwcLSQnx0zisXLYzgUbfvsufIqO9ZUx",
+    "linear-domain-verification=iuq6saifcnbe",
+    "d365mktkey=ZGFU0tlXPekPusNHPo5QQQWpVf0gic0xpuKroNy3NQEx",
+    "d365mktkey=JlXV17lfZjyvWxNje1qiP390ACSKzTxo5mGqZ3V2BmYx",
+    "d365mktkey=PNcDqkW71x8VOUhcE96aGM4l5PYX1gnlRl6ieXUl5eMx",
+    "d365mktkey=Fu49WtSTeClkHtK7S14227RIVpGwwGrzEsO6RVs1I2Ax",
+    "ms-domain-verification=25524f4b-1476-489c-a086-30f4c5016ecc",
+    "ms-domain-verification=1c4e4677-e58f-4117-8d61-e5b2810388c2",
+    "mixpanel-domain-verify=5803bc4c-5bb6-4ce1-8076-753800097373",
+    "sitecore-domain-verification=1d46cb5467624e33a408d14324874088",
+    "ms-domain-verification=478640ad-6524-43d5-86c4-a914804b9e93",
+    "ms-domain-verification=561512fc-b4ba-4ac7-a946-e464c8f49f1b",
+    "_zx2p8gpzv720db2aqmozy4jhwk2nl43",
+    "airtable-verification=79a09e4a8013ff5737798ffb4ea88eee",
+    "1password-site-verification=35ZTURTFFFDC5BW7GFQKRJ77QM",
+    "d365mktkey=8fEQahTresJms7tZGxGFr94T1zDz36oCbUt1LJc99mox",
+    "d365mktkey=heYmJ57sWrwMjCgIG1xRwTREJrQokUIDtBcNfGuxoWQx",
+    "ms-domain-verification=d6545068-89f7-4432-b947-0b137e8a9fe3",
+    "hcp-domain-verification=3ce174a8b9fba88909633ab13eb1d81ce0123454745d66e500052ed84b7248a1",
+    "v=MCPv1; k=ecdsap384; p=As/XxnDWZFxFwHvRZj+HbG5/ImtAeabLkiOWu1h7wCJQFAR216E9HoYQ5Hy6o7StoQ==",
+    "v=MCPv1; k=ecdsap384; p=AoHTKEi2W8L2P8cf9CoDicIxYiuttTkwtIeFOqYCewBGoRZiiF+9/92saUkIDERGAA==",
+    "ms-domain-verification=65f91178-9dfb-41cd-929d-08d1a38ed607",
+    "v=MCPv1; k=ecdsap384; p=Asc8WWov6gsmCCzn4CSrwRuJIh5SqvaitKz/LlTW+SD54lLC52wzcnWhlTI416p2vw==",
+    "liveramp-site-verification=kxcV8fDH_FUNUZQEcAO6lwgim47f_hNLgMP4VG0PF_Q",
+    "v=MCPv1; k=ecdsap384; p=AqXeTHJ/1FCYeuvJ8dc1B+X3uHaa7m2W0s31vzL4opnrJlSaBdtbWTY8Ti5WiZnu9Q==",
+    "v=MCPv1; k=ecdsap384; p=An4mJIFLRys9h1EvjX18SJs5p1uEF5MHcs2JJLYPrI48C5Qt9FpaZEM0sQTV4JvNYw==",
+    "v=MCPv1; k=ecdsap384; p=A/Mf6IKdZzcHfBvpiVz9rkdPTIcCP5IbRDdEkeP3PgXEXF3mNjorahOwaYlMINBF5A==",
+    "v=MCPv1; k=ecdsap384; p=A8qndBCDJGtFF2+3v/IPIMmM0SaVcrJBoSue7rKob6sUeK7QGeFuWkrtvze3AiqUDA==",
+    "zoom-domain-verification=ZOOM_verify_e97a3d385acb4c47b9b924609a280524",
+    "anthropic-domain-verification-phksss=GZrrKDUR4klRLFCvxyOvqcNGE",
+    "v=MCPv1; k=ecdsap384; p=Azw9+u4M8RoH+bxJidKAZzGDmsPkzY1N4cO7rB/uC5x1RBoNfMyBlH/ott0lpo4pOQ==",
+    "dobtdihqagnr18hea8uv1h1mvq",
+    "atlassian-domain-verification=Sn5AwyIdVgkaRaJA/IKj7ZFMnWeCBnppa9bXGLuJvsakRHH4lYoBxS8g7GVlud9M",
+    "openai-domain-verification=dv-sFtCvKOlWoe31gpoSvs7cqsP",
+    "hpe-greenlake-domain-verification=495143304a3330533363357a57684f6335556f316f55654675523541464d3954",
+    "v=MCPv1; k=ecdsap384; p=A/78JIxAOlNwq8f0T/l50w7zhwQFpEuB8/Jz9CafdXNX7ewOluYpS/EEcSmLgxsHXg==",
+    "docker-verification=b912d2f3-8614-4591-962b-9e07dbf7c047",
+    "_ij59qjkrntjw3gpjplj3or17mo3xxvt",
+    "google-site-verification=jwrHU99GU8HSXlRFeywLDZmVawD2DWVCebQ41shKK0M",
+    "v=spf1 include:_spf-a.microsoft.com include:_spf-b.microsoft.com include:_spf-ssg-a.msft.net include:_spf1-meo.microsoft.com -all",
+    "google-gws-recovery-domain-verification=77163048",
+    "google-gws-recovery-domain-verification=77417634",
+    "google-gws-recovery-domain-verification=77931500",
+    "v=MCPv1; k=ecdsap384; p=A1JEwkaQc6zF4wjr9y/EtI68lnpOMBj/ljV/wmJ5knvfBjPstV7DiLOlut9mLNymlQ=="
+   ],
+   "MX": [
+    "10 microsoft-com.mail.protection.outlook.com"
+   ]
+  },
+  "_spf-a.microsoft.com": {
+   "TXT": [
+    "v=spf1 ip4:216.99.5.67 ip4:216.99.5.68 ip4:202.177.148.100 ip4:203.122.32.250 ip4:202.177.148.110 ip4:213.199.128.139 ip4:213.199.128.145 ip4:207.46.50.72 ip4:207.46.50.82 ip4:65.55.42.224/28 include:spf.protection.outlook.com ~all"
+   ]
+  },
+  "_spf-b.microsoft.com": {
+   "TXT": [
+    "v=spf1 include:_spf-mdm.microsoft.com ip4:207.46.22.35 ip4:207.46.22.98/29 ip4:217.77.141.52 ip4:217.77.141.59 ip4:203.32.4.25 ip4:23.103.224.0/19 ip4:206.191.224.0/19 ip4:65.52.80.137/32 ~all"
+   ]
+  },
+  "_spf-mdm.microsoft.com": {
+   "TXT": [
+    "v=spf1 ip4:134.170.113.0/26 ip4:131.253.30.0/24 ip4:157.56.120.128/26 ip4:134.170.174.0/24 ip4:134.170.141.64/26 ip4:134.170.143.0/24 ip4:157.58.249.3 ip4:65.55.29.77 ip4:131.253.121.0/26 -all"
+   ]
+  },
+  "_spf-ssg-a.msft.net": {
+   "TXT": [
+    "v=spf1 ip4:104.44.112.128/25 ip4:134.170.27.8 ip4:157.58.30.128/25 ip4:20.63.210.192/28 ip4:20.94.180.64/28 ip4:40.112.65.63 ip4:52.185.106.240/28 ip4:52.234.172.96/28 ip4:52.236.28.240/28 ip4:66.119.150.192/26 ~all"
+   ]
+  },
+  "_spf1-meo.microsoft.com": {
+   "TXT": [
+    "v=spf1 ip4:52.235.253.128 ip4:20.141.10.196 ip4:20.118.139.208/30 ip4:20.98.194.68/30 ip4:20.83.222.104/30 ip4:20.88.157.184/30 ip4:20.59.80.4/30 ip4:20.51.6.32/30 ip4:20.97.34.220/30 ip4:20.107.239.64/30 ip4:20.105.209.76/30 ip4:20.98.148.156/30 ip4:20.69.8.108/30 ~all"
+   ]
+  },
+  "_dmarc.microsoft.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:itex-rua@microsoft.com; ruf=mailto:itex-ruf@microsoft.com; fo=1"
+   ]
+  },
+  "microsoft-com.mail.protection.outlook.com": {
+   "CNAME": null,
+   "A": [
+    "52.101.60.185",
+    "52.101.60.182",
+    "52.101.202.156",
+    "52.101.60.154"
+   ],
+   "AAAA": [
+    "2a01:111:f403:c946::16",
+    "2a01:111:f403:f909::6",
+    "2a01:111:f403:f900::1",
+    "2a01:111:f403:f901::"
+   ]
+  },
+  "apple.com": {
+   "TXT": [
+    "_eht2v8yfz1agpq7o4zdkkz3k0k86fyr",
+    "_khcec23xgc5b2lb981hup1csjb4cdnz",
+    "77a4a6de-da14-449c-83c4-85366e0f55f9",
+    "apple-domain-verification=X5Jt76bn3Dnmgzjj",
+    "lucidlink-verification=SCDW9V44GJHAVXKFS6ZY6EZ2YR",
+    "cerner-client-id=22dd1d8a-5e8b-4e1e-80ef-39bcdfd42798",
+    "cerner-client-id=ce3abf18-ee87-43b9-9927-9eb24b4bac4a",
+    "ValidationTokenValue=77a4a6de-da14-449c-83c4-85366e0f55f9",
+    "miro-verification=2494d255c4c50b1e521650a0659cbf3fa08b0072",
+    "facebook-domain-verification=n6cqjfucq6plswmtfbwnbbeu1qiq3v",
+    "v=spf1 include:_spf.apple.com include:_spf-txn.apple.com ~all",
+    "adobe-idp-site-verification=6bd5e74c-a3a0-4781-b2e1-e95399b5e11c",
+    "webexdomainverification.8C462=b728ec3f-dfc9-42f9-92cb-9ba8853cbee8",
+    "yahoo-verification-key=Ay+djyw0qWQgXKWGA/jstjYryTMrKb+PBXI5l8u5/jw=",
+    "google-site-verification=8M6XjQCzydT62jk8HY3VXPAG-nKDllTRV-JpA3-Ktyw",
+    "google-site-verification=L5kkMdiFI8npvb6KlHui84fJaCw5G64DWhaDRIAT4_c",
+    "google-site-verification=zBSq1mG5ssu2If-C17UAz_MzSZDcx03MVxmeDwMNc5w",
+    "Dynatrace-site-verification=7d881a7c-c13f-4146-9d27-2731459e2509__iqls0105tagglcsaul0m16ibrf",
+    "cisco-ci-domain-verification=6f3bfb849796a518061f8e8c4356f687a138502d86db742791685059176547dd",
+    "atlassian-domain-verification=mLabq99iaT8kquJechF6l31FAYoNUe3WB7tLpLFUiUYVJCse9SKq83hOJzFkwqrh",
+    "atlassian-domain-verification=qZD4TfnCAoAjCFQgafhoKQpOs9tviekNK4wYE4a5eK3XoRP06hXAvEp8SLU0v7fI",
+    "json:eyJ3aHkiOiJUaGlzIGlzIHRvIHRydW5jYXRlIFVEUCByZXNwb25zZXMgZm9yIFRYVCBxdWVyaWVzIHRvIGFwcGxlLmNvbSIsInBhZGRpbmciOiJpZW4wYWVHaGF0aG9oNmhhaHZpZWphaTNlYXkwYWh2YWhjaGFocXVhZWxlZTBZdWw0cGhpZXRoMHNvNXZpZXllZWNvaDRpZThzaGVlcGllVDNwYWVjaGVpVjZqb2h3aWVwaG82In0K",
+    "json:eyJ3aHkiOiJUaGlzIGlzIHRvIHRydW5jYXRlIFVEUCByZXNwb25zZXMgZm9yIFRYVCBxdWVyaWVzIHRvIGFwcGxlLmNvbSIsInBhZGRpbmciOiJxdWFoMGVpamFhNGVlajh0aWVkYWlnaG9jZWljaGFlOGVUb3ppZTVmdTVhaFRoMldlaU00aWsyaHVxdThpZXBoaWVxdW9oc2hlaXBhZWdoOUthZWw3b2NoaWVuZ2llem9lc2g1In0K"
+   ],
+   "MX": [
+    "10 mx-in.g.apple.com",
+    "20 mx-in-ma.apple.com",
+    "20 mx-in-rn.apple.com",
+    "20 mx-in-sg.apple.com",
+    "20 mx-in-hfd.apple.com",
+    "20 mx-in-vib.apple.com"
+   ]
+  },
+  "_spf.apple.com": {
+   "TXT": [
+    "v=spf1 ip4:17.151.62.66 ip4:17.151.62.67 ip4:17.151.62.68 ip4:17.171.2.60 ip4:17.171.2.68 ip4:17.171.2.72 ip4:17.179.253.33 ip4:17.179.253.34 ip4:17.179.253.38 ip4:17.179.253.39 ip4:17.179.253.43 ip4:17.179.253.44 ip4:17.179.253.48 ip4:17.179.253.49 ip4:17.179.253.22/31 ip4:17.179.253.24/31 ip4:17.32.222.22/31 ip4:17.32.222.24/31 ip4:17.72.136.23 ip4:17.72.136.24/31 ip4:17.132.96.0/31 ip4:17.132.100.0/31 ip4:17.132.108.0/29 ip4:17.23.4.16/29 ~all"
+   ]
+  },
+  "_spf-txn.apple.com": {
+   "TXT": [
+    "v=spf1 ip4:17.151.1.0/24 ip4:17.171.37.0/24 ip4:17.111.110.0/23 ip4:17.23.6.0/24 ip4:17.132.110.0/24 ip4:17.248.78.0/24 ~all"
+   ]
+  },
+  "_dmarc.apple.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; sp=reject; rua=mailto:d@rua.agari.com; ruf=mailto:d@ruf.agari.com;"
+   ]
+  },
+  "apple.com._report._dmarc.rua.agari.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx-in.g.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.56.176.6"
+   ],
+   "AAAA": []
+  },
+  "mx-in-ma.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.171.208.6"
+   ],
+   "AAAA": []
+  },
+  "mx-in-rn.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.56.176.6"
+   ],
+   "AAAA": []
+  },
+  "mx-in-sg.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.23.14.18"
+   ],
+   "AAAA": []
+  },
+  "mx-in-hfd.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.57.165.2"
+   ],
+   "AAAA": []
+  },
+  "mx-in-vib.apple.com": {
+   "CNAME": null,
+   "A": [
+    "17.57.170.2"
+   ],
+   "AAAA": []
+  },
+  "amazon.com": {
+   "TXT": [
+    "00DcX000002xu6h=1TBcX00000000Xt",
+    "DomainVerification=6BSORJ4NP9YO8U8EZFZDKIJVIL6TCYG69G7CXADQ8QOV3K8883K86XT2J9EX5R0J",
+    "DomainVerification=N7RY5OMTXWGATZ5K4MF1NUY11TNKM5K4LCNZP8T2LHD6HNJFAWAJHK3HXVALSY3B",
+    "MS=4B600B22799EB2CAC0D8FF0A3A3CAECA5EE2BF3A",
+    "TS1760027",
+    "ZOOM_verify_6OUC1znUonKMCoyMMGyFfX",
+    "ZOOM_verify_ARI4AiKALCcjulAUZNwR8S",
+    "apple-domain-verification=4wbNaeWvAH0pU1yi",
+    "apple-domain-verification=CxFsepaZJfn7w3wJ",
+    "apple-domain-verification=_j3fIZD8uuYetbG64YKTEpz-8mwyvYrLRqM5CoVZVTk",
+    "apple-domain-verification=dVkKZnu17XS0EN2X",
+    "atlassian-domain-verification=ZT4AapXgobCpXIWoNcd7gtMjZyOUdr4EDFMnFUWrqqqgdaQVbDvoGpRaIwj/tgPH",
+    "autodesk-domain-verification=dmryiygGOGBJFJFVo5Bl",
+    "bluebeam-verification=042eaxvbk65qgh5qom1ajtm4eyuo1k",
+    "box-domain-verification=ffea95cd0e0d61c302198367155b07e74fd534fa1d867662dc9bf9969b6f535d",
+    "brevo-code:9be7f7c39958d253a31de6593fa831bc",
+    "canva-site-verification=Hksh9WEUPWP13_SEU1mPMA",
+    "canva-site-verification=WhUvTbfe6tUQWmIXnQifGA",
+    "cisco-ci-domain-verification=1b256bd11daa486ba2fa405d2d5de70f75feb6757dd8993ca8de685a7dfea1df",
+    "dell-technologies-domain-verification=amazon.com_2dc4b285-482d-4948-bf92-16e698f2cab9_1738858526",
+    "docker-verification=1779f74e-699a-4d8b-acdc-ce242d73559f",
+    "facebook-domain-verification=d9u57u52gylohx845ogo1axzpywpmq",
+    "google-site-verification=14WGW2MdNMxchG8PlinF7LgqqE0OwwHqOq0HKhb7rDQ",
+    "google-site-verification=D0RwRb_QApkpApKTFaFlRwbm_yrkey0uokKw0wQUIdk",
+    "google-site-verification=G_-mXb0ZYjjGkQVGjpOOB2deSOaVdxVj4i4vozJTREs",
+    "google-site-verification=NV91qEfNgqDZOPzwlhXE-KtDUfCBSNgAsdxaFebyh80",
+    "heygen-verification=yn27jhxlnvzhf9s77oog93ykvh61e2cb",
+    "kahoot-domain-verification=0a79e1c18457eed9572b28cd75792e4bbd220bc69b62d707c1f88e53956348d6",
+    "liveramp-site-verification=jZJKgMEQ_1mdjMhKj02iqNACZ-NJHRWhCEQdQ_OuCMo",
+    "lucidlink-verification=QG752KJ3CMZAZTZ3ERMX1AXMCG",
+    "neat-pulse-domain-verification-QgvLWLN=f37f2998-0bb3-493b-a3aa-c4ff8f3dce08",
+    "pardot326621=b26a7b44d7c73d119ef9dfd1a24d93c77d583ac50ba4ecedd899a9134734403b",
+    "pendo-domain-verification=ecbe1a51-954d-4202-ab86-d15e04b96769",
+    "pstk-verification-a938892542ffacd51af9339e4755dc1a",
+    "sending_domain1003771=199bc63a54ace5d8d5c5d08286af86d7049b4afacb5ef7decd6b22cf9e8d5efb",
+    "sending_domain1003771=f1303d8ee3b86e39db2703b11feb83e1e8b712a9ffc64c3d56505192e5b3bf4f",
+    "sending_domain1014172=003846595520e80ec84e8cc47c07e3a71afb855fc743bb92cdec93f88c7a4029",
+    "sending_domain197572=555e96ed2e576ced81c89f7001740cb72f9c66aeb136d0d05734aad625766bc1",
+    "sending_domain229492=341509a116ea4311fcb2e489303bf09a139b10ce9b90e5029d2677055cb4dc89",
+    "sending_domain229492=7cde83fbc5246557c64d9d9ba79f0d11f7ba9eb6127f60451a9aa6f8dead4381",
+    "sending_domain608861=81b0d52095dae60d604e7cbea5e58e1d842f7d950d6673a43feae339b664ca31",
+    "sending_domain608861=d33a88e8540c33a1217138cf8a25879734bd35673bb7cfbd639f95c550b33ec4",
+    "sending_domain949422=1fa3e2bc8017cffb9de6a77aa0daa0ccb4e756a5851fb421d72482abf6d4216c",
+    "sending_domain949422=43d714838567583460e7720e6049505edb8e25c1ef4321419d41bc5255db7ba5",
+    "sending_domain949422=99a7b44052aefc4dec2abf56189160824664d2fdac00ca962f4455be62b51d56",
+    "sinch-domain-verification=5f56dade-0a7e-40c4-9158-91cac2686de2",
+    "spf2.0/pra include:spf1.amazon.com include:spf2.amazon.com include:amazonses.com -all",
+    "stripe-verification=1D421397AAEC571CCBD9F25DDC90F00EDEBC3E74F4047270EC9A13B784579E34",
+    "stripe-verification=26EFABF97D624D7F4F3C062366A04C4B1399841F23F275DD81E58D00A981979C",
+    "stripe-verification=35A865E5A20C09CD0288F87ACA29DE73FF8A704D21F7310A5AAFF4CB63062E81",
+    "stripe-verification=45f746e3b195198f419af3f685fdf217532ce552b4b47070b3caefe325559a67",
+    "stripe-verification=65883709F0B36AB2B73FFC870338AE9F817315DDBB1CAB28910F074F4A8DE1EC",
+    "stripe-verification=6a5d107aa37465eac2101bb1c725b02072689a4fa7bd38b455970baac4979a17",
+    "stripe-verification=76924B623B7105057C67D4F5EAE19F65EE8BD92635581BCACA2CCACA4D38FE1B",
+    "stripe-verification=79C640ED20153B836A623F16A3DCF65E2072948FB80C42D19300514DADF94EC5",
+    "stripe-verification=8E217BE0FF12B50596BD78EEA3F81E62C6C7A2AC78FBD46DAD95B7D21BA2F8BF",
+    "stripe-verification=B0AD8DC1918B8A717E5B6A29C2E04594A9872AB05F8DA24CB762BBA0A0487BC6",
+    "stripe-verification=C7ABA7B41F5AC26E3C397015A34CD46ACD2130DC8DAAFA7F59AAEFEDBC3FA517",
+    "stripe-verification=a27edc0da55836ea6bb7eac592bf2ca8e246eb652608d54493119df7df005afc",
+    "stripe-verification=a5c01aa4d732f4b93154d67983d77982ef1a2db73fecfd4bcd64e224d3ab4075",
+    "uber-domain-verification=01e9f567-7b84-45dd-9326-53992a028b40",
+    "uber-domain-verification=0ddb4c64-175c-4e7a-8a7a-f552034222e8",
+    "uber-domain-verification=5f5cc242-4dbe-4871-b726-bbbe085ff053",
+    "uber-domain-verification=72ffdffb-d431-452c-932e-cd1030d1eb46",
+    "uber-domain-verification=7a35217f-6956-41a0-be5c-a28ea2646964",
+    "v=spf1 include:spf1.amazon.com include:spf2.amazon.com include:amazonses.com -all",
+    "vizcom-domain-verification-Otrns5=NtkDXOBddZZnm9ETuwyrltTdl",
+    "wrike-verification=MzI3NzM2ODo2NDk5MjE4NjQ2MWJmOTEwMGMxM2MzNzJmNWJlY2U5ZDU4MmVlNzQ2NWU4MTY5OWJjMjlmYjQ4Mjc5M2JiMzky"
+   ],
+   "MX": [
+    "5 amazon-smtp.amazon.com"
+   ]
+  },
+  "spf1.amazon.com": {
+   "TXT": [
+    "spf2.0/pra ip4:207.171.160.0/19 ip4:87.238.80.0/21 ip4:72.21.192.0/19 ip4:194.154.193.192/27 ip4:194.7.41.152/28 ip4:212.123.28.40/32 ip4:203.81.17.0/24 ip4:178.236.10.128/26 ip4:52.94.124.0/28 ip4:99.78.197.208/28 ip4:52.119.213.144/28 -all",
+    "v=spf1 ip4:207.171.160.0/19 ip4:87.238.80.0/21 ip4:72.21.192.0/19 ip4:194.154.193.192/27 ip4:194.7.41.152/28 ip4:212.123.28.40/32 ip4:203.81.17.0/24 ip4:178.236.10.128/26 ip4:52.94.124.0/28 ip4:99.78.197.208/28 ip4:52.119.213.144/28 -all"
+   ]
+  },
+  "spf2.amazon.com": {
+   "TXT": [
+    "spf2.0/pra ip4:176.32.105.0/24 ip4:176.32.127.0/24 ip4:106.50.16.0/28 ip4:205.251.233.32/32 ip4:205.251.233.36/32 ip4:72.21.217.142/32 ip4:52.95.48.152/29 ip4:52.95.49.88/29 include:spf3.amazon.com -all",
+    "v=spf1 ip4:176.32.105.0/24 ip4:176.32.127.0/24 ip4:106.50.16.0/28 ip4:205.251.233.32/32 ip4:205.251.233.36/32 ip4:72.21.217.142/32 ip4:52.95.48.152/29 ip4:52.95.49.88/29 include:spf3.amazon.com -all"
+   ]
+  },
+  "spf3.amazon.com": {
+   "TXT": [
+    "spf2.0/pra ip4:18.156.205.64 ip4:3.65.3.180 ip4:3.72.182.33 ip4:3.74.81.189 ip4:63.176.194.123 ip4:18.197.217.180 ip4:3.75.33.185 ip4:35.158.23.94 ip4:3.64.237.68 ip4:63.178.143.178 ip4:52.28.197.132 ip4:52.57.120.243 ip4:63.178.132.221 ip4:18.199.210.3 ip4:18.158.153.154 ip4:44.245.243.92 ip4:44.246.1.125 ip4:44.246.68.102 ip4:44.246.77.92 ip4:52.13.214.179 ip4:52.26.1.71 ip4:52.34.181.151 ip4:52.42.203.116 ip4:35.155.198.111 ip4:52.12.53.23 ip4:52.35.192.45 ip4:35.162.73.231 ip4:34.218.115.239 ip4:35.83.148.184 ip4:50.112.246.219 ip4:107.22.191.150 ip4:13.216.54.180 ip4:13.216.7.111 ip4:18.207.52.234 ip4:3.211.80.218 ip4:3.216.221.67 ip4:3.221.209.22 ip4:34.193.58.168 ip4:34.198.94.229 ip4:34.197.254.9 ip4:54.211.126.101 ip4:34.197.10.50 ip4:34.198.218.121 ip4:50.16.246.183 ip4:44.210.169.44 -all",
+    "v=spf1 ip4:18.156.205.64 ip4:3.65.3.180 ip4:3.72.182.33 ip4:3.74.81.189 ip4:63.176.194.123 ip4:18.197.217.180 ip4:3.75.33.185 ip4:35.158.23.94 ip4:3.64.237.68 ip4:63.178.143.178 ip4:52.28.197.132 ip4:52.57.120.243 ip4:63.178.132.221 ip4:18.199.210.3 ip4:18.158.153.154 ip4:44.245.243.92 ip4:44.246.1.125 ip4:44.246.68.102 ip4:44.246.77.92 ip4:52.13.214.179 ip4:52.26.1.71 ip4:52.34.181.151 ip4:52.42.203.116 ip4:35.155.198.111 ip4:52.12.53.23 ip4:52.35.192.45 ip4:35.162.73.231 ip4:34.218.115.239 ip4:35.83.148.184 ip4:50.112.246.219 ip4:107.22.191.150 ip4:13.216.54.180 ip4:13.216.7.111 ip4:18.207.52.234 ip4:3.211.80.218 ip4:3.216.221.67 ip4:3.221.209.22 ip4:34.193.58.168 ip4:34.198.94.229 ip4:34.197.254.9 ip4:54.211.126.101 ip4:34.197.10.50 ip4:34.198.218.121 ip4:50.16.246.183 ip4:44.210.169.44 -all"
+   ]
+  },
+  "amazonses.com": {
+   "TXT": [
+    "google-site-verification=aOJq8aXEtCO23r176f6iOTGt-RVuPv81XPtBuIzRTx0",
+    "mailru-verification: 71ab435de908d6ed",
+    "v=spf1 ip4:199.255.192.0/22 ip4:199.127.232.0/22 ip4:54.240.0.0/18 ip4:69.169.224.0/20 ip4:23.249.208.0/20 ip4:23.251.224.0/19 ip4:76.223.176.0/20 ip4:54.240.64.0/18 ip4:76.223.128.0/19 ip4:216.221.160.0/19 ip4:206.55.144.0/20 ip4:24.110.64.0/18 ip4:98.77.0.0/16 -all",
+    "yahoo-verification-key=OL6T0cZm2ykeymVyCj7mnvnTL3zAtLwrRXGAgBFtvFw="
+   ]
+  },
+  "_dmarc.amazon.com": {
+   "TXT": [
+    "v=DMARC1;p=quarantine;pct=100;rua=mailto:report@dmarc.amazon.com;ruf=mailto:report@dmarc.amazon.com"
+   ]
+  },
+  "amazon-smtp.amazon.com": {
+   "CNAME": null,
+   "A": [
+    "44.231.24.41"
+   ],
+   "AAAA": []
+  },
+  "paypal.com": {
+   "TXT": [
+    "MS=ms95960309",
+    "mgf84gx1cv1c759pmjqx0wnths9ss9f6",
+    "docker-verification=2deb3c1f-56d2-4fe4-8a09-d48b7bf8a918",
+    "workplace-domain-verification=F7ezsH9uapvYDGd2VtPARy1qq9ymN6",
+    "globalsign-domain-verification=KXa3jn_dNODlTVQ4eg1Wx3vA-RrHZ2K7iLQN0vdJBx",
+    "mgverify=e00c4bf7480ee22be851faa9acd20e41b8fd0f7b75b434bbe38aa257e5aae3a0",
+    "intersight=6d86ec09a7c6926c6f9b8eff8ef0ef06679d84aab4999756a0920a8d430ed8ae",
+    "Notion_verify_uVqjH2PpjVthR9xxfR5BZGsuYGtqb6Za4uDHPaA917v5Cg5J0rRwiATz84PWHZh8Px7vFK",
+    "stripe-verification=549bef27619f14f935a84c6a23492e80f49ff57a341d9ddc74d8486881cd0d8c",
+    "adobe-idp-site-verification=11600efbec96c0e73dd8820cd33ca906ec4302aea4487d208a42a2b01806144c",
+    "atlassian-domain-verification=Q8BdHlO6NYSN5njfC2rlbPQxksVfADlcxarxq4fesYJErtGKylvfcfyfwrPD/wnv",
+    "v=spf1 include:pp._spf.paypal.com include:3ph1._spf.paypal.com include:3ph2._spf.paypal.com include:3ph3._spf.paypal.com include:3ph4._spf.paypal.com include:sendgrid.net include:aspmx.pardot.com ~all"
+   ],
+   "MX": [
+    "10 mx1.paypalcorp.com",
+    "10 mx2.paypalcorp.com"
+   ]
+  },
+  "pp._spf.paypal.com": {
+   "TXT": [
+    "v=spf1 ip4:173.0.84.224/27 ip4:66.211.170.85/30 ip4:66.211.170.88/29 ip4:173.224.165.0/26 ip4:173.224.166.48/28 ip4:173.0.94.244/30 ip4:173.224.161.128/25 ip4:173.0.84.0/29 -all"
+   ]
+  },
+  "3ph1._spf.paypal.com": {
+   "TXT": [
+    "v=spf1 ip4:208.201.241.163 ip4:67.72.99.26 ip4:206.165.246.80/29 ip4:64.127.115.252 ip4:194.64.234.129 ip4:65.110.161.77 ip4:204.13.11.48/29 ip4:63.80.14.0/23 ip4:208.64.132.0/22 ip4:81.223.46.0/27 ip4:216.136.168.80/28 ip4:129.41.77.70 ~all"
+   ]
+  },
+  "3ph2._spf.paypal.com": {
+   "TXT": [
+    "v=spf1 ip4:208.85.50.137 ip4:157.151.208.65 ip4:208.40.232.70 ip4:12.130.86.238 ip4:198.178.234.57 ip4:67.221.168.65 ip4:216.136.162.120/29 ip4:216.136.162.65 ip4:74.112.67.243 ip4:204.92.114.187 ip4:65.212.180.36 ip4:8.20.114.31 ~all"
+   ]
+  },
+  "3ph3._spf.paypal.com": {
+   "TXT": [
+    "v=spf1 ip4:8.20.114.31 ip4:108.175.18.45 ip4:108.175.30.45 ip4:54.244.242.0/24 ip4:209.67.98.46 ip4:206.25.247.143 ip4:209.46.117.179 ip4:54.241.16.209 ip4:209.67.98.59 ip4:54.214.39.184 ip4:209.46.117.168 ip4:206.25.247.155 ip4:198.61.254.231 ~all"
+   ]
+  },
+  "3ph4._spf.paypal.com": {
+   "TXT": [
+    "v=spf1 ip4:182.50.78.64/28 ip4:204.14.232.64/28 ip4:96.43.148.64/28 ip4:96.43.144.64/28 ip4:96.43.151.64/28 ip4:204.14.232.64/28 ip4:204.14.234.64/28 ip4:208.185.229.45 ip4:66.170.126.97 ip4:216.128.126.97 ip4:216.66.217.240/29 ip4:208.72.249.240/29 ~all"
+   ]
+  },
+  "aspmx.pardot.com": {
+   "TXT": [
+    "v=spf1 include:et._spf.pardot.com -all"
+   ]
+  },
+  "et._spf.pardot.com": {
+   "TXT": [
+    "v=spf1 ip4:198.245.81.0/24 ip4:136.147.176.0/24 ip4:13.111.0.0/16 ip4:136.147.182.0/24 ip4:136.147.135.0/24 ip4:199.122.123.0/24 -all"
+   ]
+  },
+  "_dmarc.paypal.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:d@rua.agari.com,mailto:dmarc_agg@vali.email; ruf=mailto:d@ruf.agari.com,mailto:MTc4Mzcw@ruf.vali.email"
+   ]
+  },
+  "paypal.com._report._dmarc.rua.agari.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "paypal.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx1.paypalcorp.com": {
+   "CNAME": null,
+   "A": [
+    "173.224.165.17"
+   ],
+   "AAAA": []
+  },
+  "mx2.paypalcorp.com": {
+   "CNAME": null,
+   "A": [
+    "173.224.166.50"
+   ],
+   "AAAA": []
+  },
+  "netflix.com": {
+   "TXT": [
+    "1password-site-verification=BXCRTZRWNVG4PFLIYFIBWSYHX4",
+    "5f5a7676-2a28-4400-a64e-465626e5ff6b",
+    "8cd468d7d5994fcc9d350683a8cb07a1",
+    "anthropic-domain-verification-vxqysx=XDtJHKRTpvy6QvuMuyVMXbMxT",
+    "apple-domain-verification=Ohlo8qLyb9N4JaIm",
+    "apple-domain-verification=U1j_Aj0pS5fid78Cag85YGM14jHrzxM-S2ICXc8rGxg",
+    "appspace-domain-verification=59cd40985507690b0ac0e2c83d24dd6dfa24c7d7571f00b7401e01d5c12332af",
+    "asv=4853f01b1e9226ed9d0031284948059f",
+    "atlassian-domain-verification=TX0Efjn8bXAu0o9GAHyYowM0mcu4oDPHFf10cqaDXFCvU9tRB7R/A9oeQcDmEAD8",
+    "bluebeam-verification=ivn6qi30eug84iz4njykvb8jenp2wm",
+    "canva-site-verification=DW6T-OKEapKu9QB9ChMocw",
+    "deepl-domain-verification=f6610dd4c1414006bd6382c115542467",
+    "docker-verification=5f9a055c-22b9-4d40-be7f-5af4171e1e71",
+    "docusign=f249396f-8150-48f8-8bd2-705be6e03826",
+    "docusign=f3d36bef-ec7d-42e5-9334-626611acb127",
+    "dropbox-domain-verification=htwo11xk2yl1",
+    "e6060ec6-b362-4acb-9a1f-b80e99d17753",
+    "elevenlabs=yhxq_JyMuzy2_pQ5B-M4HJ8sZaFLLiQGelMOuBcTWE4",
+    "facebook-domain-verification=k65vedr09b2tp2q144ho1zewp3xsc6",
+    "freepik-domain-verification=eeb4ee5ff6237e57ea15d2369b574c68",
+    "google-site-verification=9DgwSKXMlFzcnW-HuGWef6aVVHWDCQNehxHTq0Ps9IA",
+    "google-site-verification=F6fRKDfeR1Uqz8qJvmH3HmQQxpu9JYY9GJUFeV3hU3Y",
+    "google-site-verification=VQKoV3pv-QYIDfbQa1N4r97x8W07veRTK6JhWUavIuc",
+    "google-site-verification=Wn4h4x_Gf8Zs5qiw88ZingFRjLUNzga-zJXts2UPics",
+    "google-site-verification=YVxAf7gFR4vFk1RkUwiYt3pzl2AVUP6aPdBgV1qtwcw",
+    "google-site-verification=a8Lak2UwVjIlmH1xRYU3mJ6nSQ7rJnyf2VKWtH4nKZI",
+    "google-site-verification=nCi1QdlMabPJOvtQNCo5KaPyDfwog9pDr3d8IN767YA",
+    "h1-domain-verification=AYCqXFtcqVzAhHLWr58GvY2WrbTfkGeMsijza2jPS2E1qcn1",
+    "infoblox-domain-mastery=83433630723145c8e700674aa65ad12bf58d7cd22434a5527c383d131ccc354a77",
+    "jamf-site-verification=vqjVdHx1f_q52DK-WclChA",
+    "klaviyo-site-verification=UM4UEX",
+    "klaviyo-site-verification=WwbqJa",
+    "liveramp-site-verification=c4XP8ez29qKzSu9NkQxGHyPqkfSUTcQUKTsFYEzKAu0",
+    "logmein-verification-code=4FVB4FQ17eVMyHCC7RAApS4Zp",
+    "logmein-verification-code=905b1ed4-1c2e-466f-b24c-756e6ca39eb5",
+    "loom-verification=0004053852",
+    "lucidlink-verification=8XRGA7HR9S7XZ469MR70GSABB0",
+    "lucidlink-verification=BC5DTMP5YWAJHDNPRF5ASW8QA0",
+    "lucidlink-verification=GSM5VV6S2T2DZADV5JM8WPBYZM",
+    "lucidlink-verification=TZFHBCZT2MG33J59D4FB3W9EKG",
+    "luma-ai-domain-verification-340eet=BLdaj62h2qtpk2yvLLYFNuMA9",
+    "miro-verification=9ac407d6774b2ec4313b004d40204399e37f3b48",
+    "neat-pulse-domain-verification-6X6Z7kX=56aa4659-fdcc-42df-802e-f1cce082b1ea",
+    "notion-domain-verification=MHmHAv2mrRGxVuA3rhIRmz6vwrsAEbsqCR6yRIycSoj",
+    "smartsheet-site-validation=zZPtdlBFlbl-n54tmRUUcd6Bd8lllpAR",
+    "sso-domain-verification-7wfrk6=LfxRM5a023zTb2jO6QWeDcZ9e",
+    "tiktok-domain-verification=e8242b26316716e951678da03b794de5a838482929d5b62ea2e0a3b4baf843f3",
+    "unity-sso-verification=46eb4cbd-e316-4691-84c2-4f4bce784d84",
+    "v=spf1 include:_spf_ipv4.netflix.com include:_spf.google.com include:amazonses.com include:servers.mcsv.net include:_spf.salesforce.com include:_spf.createsend.com -all",
+    "zapier-domain-verification-challenge=d740d03c-47a4-491c-934d-c61bdba6099e"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "_spf_ipv4.netflix.com": {
+   "TXT": [
+    "v=spf1 ip4:205.139.44.20 ip4:66.150.112.120 ip4:205.139.45.20 ip4:209.177.164.2 ip4:209.177.166.34 ip4:207.45.73.162/31"
+   ]
+  },
+  "_spf.createsend.com": {
+   "TXT": [
+    "v=spf1 ip4:103.28.42.0/24 ip4:146.88.28.0/24 ip4:163.47.180.0/22 ip4:203.55.21.0/24 ip4:204.75.142.0/24 ip4:27.126.146.0/24 ~all"
+   ]
+  },
+  "_dmarc.netflix.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; fo=1; rua=mailto:netflix@rua.netcraft.com,mailto:dmarcreports@netflix.com,mailto:dmarc_agg@dmarc.250ok.net;ruf=mailto:netflix@ruf.netcraft.com,mailto:dmarcreports@netflix.com,mailto:dmarc_fr@dmarc.250ok.net"
+   ]
+  },
+  "netflix.com._report._dmarc.rua.netcraft.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "netflix.com._report._dmarc.dmarc.250ok.net": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "aspmx2.googlemail.com": {
+   "CNAME": null,
+   "A": [
+    "142.250.101.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:c06::1a"
+   ]
+  },
+  "aspmx3.googlemail.com": {
+   "CNAME": null,
+   "A": [
+    "192.179.30.27"
+   ],
+   "AAAA": [
+    "2607:f8b0:4023:200f::1b"
+   ]
+  },
+  "salesforce.com": {
+   "TXT": [
+    "00DF0000000gZsuMAE",
+    "00DF0000000gZsumae",
+    "5/1ESlGdIH/mwCF+T9SOo3PjURgk0lqakv0VJ8er4Ss=",
+    "bfoL2cbOzLBDjg5nkNl2xsQlxPZhJ8tnn23pQsJjpaw=",
+    "q/gkc5aD1q4LsIqGZNnaWloUcU7mg85GZT6HtmD/YLw=",
+    "SFMC-cGJQFeEomoQQt-tQ3c_QXefdwzOGuj_Tjl4oWwrW",
+    "jamf-site-verification=6VMo4NqTt2upSV1B7wb8sw",
+    "canva-site-verification=_abffN3m74Bc2XZ_68lccw",
+    "cloudhealth=7fe179e6-9085-4d4a-b2cd-eeb11f0c2468",
+    "1password-site-verification=IIVOBJGQRBCNTB3RNSU7CCAFQY",
+    "docker-verification=b238c187-0eb6-4710-ac1f-0d2ed19765b5",
+    "mixpanel-domain-verify=f2151de7-1e89-41b1-8968-b7cdd8df6740",
+    "vmware-cloud-verification-edb072dd-c0ed-478e-a55f-1aa17364e617",
+    "remarkable-domain-verification=394b7d94-d630-4c40-ac32-413a38622f73",
+    "google-site-verification=AF6Xx_zcM9CpPWi0iT5dSiHH05tVgT3Gr2ERgAZ0-m0",
+    "google-site-verification=AgWPJ-RJmfrnOtIUUO5mTFDFVNb5XJPAJAUduwbF9PE",
+    "google-site-verification=D6BlHxqITDdvcLDrxA3_ltYf9P3rRxm8AKKNT3rk4W8",
+    "google-site-verification=HV79FO1Y0siBF9WSte-fAOzLI3om9c1V08sBXq2p39M",
+    "google-site-verification=OXivRKiSmufeLZHqZHxzvbEU_LFMiy4XwYtJiSS1BhQ",
+    "google-site-verification=XHgruaJj29eI7YjqDkEWZivuT0wlakIWgB2N4DRa_QM",
+    "google-site-verification=YWwSjixMcFJ1lVJe2XyMsPgFOe8E5vaW6xV-pVmxQQs",
+    "google-site-verification=h5tEfIPH1oMV9hxvFY7mWCS870JmVhm-bpbKTTg5L4A",
+    "tiktok-developers-site-verification=6SG6XJHEtcx9rqix8FICiM4RxxkC4g1L",
+    "zoom-domain-verification=ZOOM_verify_6429ec4f4e4f49e58350c473496f0f18",
+    "zoom-domain-verification=ZOOM_verify_d9d75d3013184f4ba571502ca24dfaf6",
+    "liveramp-site-verification=EIEl6MgS2nOv3dKtxxVir8tWpKE85lmKSh2s7wGwE4w",
+    "notion-domain-verification=Lh3bZWCwAyG9KMR88UmcLLXPlUj4eIud9Gp4gf85VGJ",
+    "pardot1=6eae4d5ab80fc91a64539164ab421392a58d97551b230b12152dffb7553ea905",
+    "neat-pulse-domain-verification-zDvG1kM=5074fe39-a4bb-479e-9018-9ef1878fd2f1",
+    "pardot220122=922f8d6c355d7ff72ed3e771a2eca71656d0249cfdc70a8cebb481d367d6f006",
+    "hubspot-developer-verification=YjRkOWExNDAtM2JjZS00YWQ0LWExNzItMGVkYzljMDEwM2M3",
+    "stripe-verification=7a979e02f78e0a07950be0a127275cc4866db0a196913cfceaaa8035b8dbf959",
+    "stripe-verification=92ed39e34d3d3361667499947254c2fe1e02c212ca373bf11734c1423133dcfe",
+    "stripe-verification=9ca4e73f9b5286bdcdbd5b91f97ad519544e5ee56eebb2f2dc6b48dbec579fe0",
+    "stripe-verification=B20840C7B159BD229B805ABB54423AE52404E97B4697AA9C23ECF43BA3E8BC37",
+    "sending_domain182062=ecf3eec4d6ebcf61c5f77be11dffd322fd0f57d8d10fc75c7ae07ffc21d427a7",
+    "sending_domain373542=845254d896ac5dfad0d6494e4908a8b6a5e057fdcce30d211eebadeb6b4e87cc",
+    "hcp-domain-verification=92c617d35c9102aa0d57a73ea5894ce0a593b2ec34bb05486eeb69f6ef15f7fd",
+    "wiz-domain-verification=bd7c056632587f3ed47469d69d09e588d678f394514dec498839f1932beb4461",
+    "atlassian-domain-verification=vTF7JaBo8Jpp/uhUFDPztkIr5aildFzbq9aLIcBbwK5aIdI9s8WQRGPTnKRONIiM",
+    "v=spf1 include:_spf.google.com include:_spf.salesforce.com exists:%{i}._spf.corp.salesforce.com ~all",
+    "DirectFedAuthUrl=https://salesforce.okta.com/app/salesforce_w19107268_1/exky1kgawwTUSZCb2697/sso/saml",
+    "DirectFedAuthUrl=https://salesforce.okta.com/app/salesforce_pwcidentitypro_1/exk12ojlg6rjhBkTY698/sso/saml"
+   ],
+   "MX": [
+    "10 mxa-00177002.gslb.pphosted.com",
+    "10 mxb-00177002.gslb.pphosted.com"
+   ]
+  },
+  "_dmarc.salesforce.com": {
+   "TXT": [
+    "v=DMARC1;p=reject;fo=1:d:s;pct=100;rua=mailto:dmarc_agg@vali.email,mailto:0e5a5c34@inbox.ondmarc.com;ruf=mailto:0e5a5c34@inbox.ondmarc.com"
+   ]
+  },
+  "salesforce.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "salesforce.com._report._dmarc.inbox.ondmarc.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mxa-00177002.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "148.163.150.200"
+   ],
+   "AAAA": []
+  },
+  "mxb-00177002.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "148.163.154.137"
+   ],
+   "AAAA": []
+  },
+  "shopify.com": {
+   "TXT": [
+    "00078847",
+    "0lc931fl5ld2dpl15vx2flfkdwyvrrzx",
+    "MS=ms27001972",
+    "_globalsign-domain-verification=1x11a1Wg3i08rScgK7aAMUJm_fdzKxH4whkWxr1bbg",
+    "_globalsign-domain-verification=_PJNYsq_1XyZleC1yx45rb_EUgbgkaJU36yk3CK0tk",
+    "adobe-idp-site-verification=45576d365ff5492a15bc403c11382aad83403810324300fd62c5f196ce9e9063",
+    "amazonses:CxAO0EM1odef6TrFP0hDQh/2R7RoZYy8YlHYktk2Frk=",
+    "apple-domain-verification=eMDCoIZdcJThX3yQ",
+    "atlassian-domain-verification=aakXh8UjEwy75X6ck4l8jTIJDWHQ9CIunnUsE00mRgxM8IUzaJGlIt8zIINLFALR",
+    "autodesk-domain-verification=e9Nbi4FUDsS7clWU8iNj",
+    "bitrise-verification=990e159e8448fcb6-hCIxnrabFeH9",
+    "ca3-86f15a314f3342baac2abe7a8849163c",
+    "ca3-fc9272b0aba34ba6991c0a62bc1998a0",
+    "docusign=de9614db-a0fa-4060-a1fa-2c444429ed9a",
+    "drift-domain-verification=9b23e1f43b57171c988b4510e75a686bda241639096f7eaabe8ff3d72ac63476",
+    "dtm-domain-verification=LhGwRr1DLWJoF6bVodh035n_BRj4Xu8PaEZ6bvvgd2Y",
+    "facebook-domain-verification=u17rffysxyek688vqh4s02307suaza",
+    "globalsign-domain-verification=Cpw4zOAIT5WSnINjnI4gafPgxsCJlEF4Ac_70Xm93I",
+    "globalsign-domain-verification=lfM-pzwumuFWKV-wNEGq7a3KtsmRLJKsDxZzQaMjkw",
+    "google-site-verification=0nU18bxQue6doDAWZDptfd66kTIqHqW00fDhfJSd9es",
+    "google-site-verification=96L28-MtSBLeQmyYR04q9iKI_Ib5qZd0YzVL8s1_gD0",
+    "google-site-verification=JgEyZqBZKEcjrJGJxu3c2BiMeEmd6HmDU0WImDNSBjM",
+    "google-site-verification=Vm4475oXq82Dl_WCtZcmlaW3xrpB-6fyQXboHBjzzPY",
+    "google-site-verification=a4GkGdS7vBnkI284VSCo4bfYDNg-8OcEyjz8PR8ZhDM",
+    "google-site-verification=vEpSvWK6hOKDBrCrJ4uUeCliFPV0nyP9m_UCOEjJv1Q",
+    "klaviyo-site-verification=RcWeYn",
+    "klaviyo-site-verification=SA72ug",
+    "klaviyo-site-verification=SuEeFy",
+    "klaviyo-site-verification=UBeZ6P",
+    "klaviyo-site-verification=UfTdFX",
+    "klaviyo-site-verification=VbLhyy",
+    "klaviyo-site-verification=VrspSg",
+    "klaviyo-site-verification=XxDdwy",
+    "klaviyo-site-verification=Y2Hvrx",
+    "klaviyo-site-verification=YA4hNy",
+    "linear-domain-verification=3xuktyudsdny",
+    "liveramp-site-verification=N48gDNFN3IB2NKIf75Fl46_sUzjxAbY3c1mfWs5pIKM",
+    "lucidlink-verification=7VB3ACRNY28GWP54ZC3YXN7QWR",
+    "mailru-verification: a6784d11ca5a5f7b",
+    "mongodb-site-verification=vBP464dSOK9bgg6FWBthUMqVjYfqnjuY",
+    "openai-domain-verification=dv-2etxemuOx7cXQDQ5EjEWGZ9A",
+    "openai-domain-verification=dv-3UNPEg4DuUI5Ace0uw1hzLq3",
+    "openai-domain-verification=dv-SSeJm7iAiW11oexpj9ZCqdil",
+    "protonmail-verification=c7bd7e61072d9855cfcab2f08804404f639439f9",
+    "qqmail-site-verification=bc0dd9aa889c6a66d9a58b31e496873cc7ae214ca8f",
+    "rfs0f736s88q7ml97jw9qhg1yy2wmdy5",
+    "rzp-site-verification=0c152e27933f70c5c7df025be3319f65",
+    "shade-domain-verification-r0z61s=ex7Hq497INFAvdH1CaYKPlIM6",
+    "stripe-verification=61e8fb112f5e7ac2708127ea93fd0369d6a4f768bd498fd0d928c206a6240bd7",
+    "teamviewer-sso-verification=85d99b4ff4b64f03a469d0c42c1eee61",
+    "twilio-domain-verification=ebc01f01cee0f1aea3f4c069b8865de9",
+    "v=spf1 include:_spf.google.com include:mail.zendesk.com include:sendgrid.net ~all",
+    "yahoo-verification-key=9t6XYs7YEajKycpYmHz742ZV/lm84njkfUfGUldOtZM=",
+    "zapier-domain-verification-challenge=506c545d-443f-4439-8d84-64648211b1f1"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "_dmarc.shopify.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; fo=1; rua=mailto:dmarc-aggregate@shopify.com;ruf=mailto:dmarc-reports@shopify.com"
+   ]
+  },
+  "stripe.com": {
+   "TXT": [
+    "00D50000000JV6w=1TBTQ0000000CIv;00DDn000000HWol=1TBVY00000002Hx;00D4x000003vxGL=1TBPQ00000008Tp;00Dfn00000BUlWD=1TBan0000000LPR",
+    "MS=ms80697640",
+    "VISA=38A3D7A1AA5D71E43525144DD886F6B8",
+    "_2m7hdcar6jar33f5vyr8h0xaru6rvrn",
+    "_c2ygqoyhcuwjjnqk7h1mcm0x144rm1z",
+    "anthropic-domain-verification-zk7x9c=QfN52ECybLPUWh51R9pKF0QO3",
+    "apple-domain-verification=8kIS0gmJTvILWQuI",
+    "asv=8de0c1a866b958297e22a36216e594a6",
+    "atlassian-domain-verification=upLp21qQgja1aHG2gnAb1AmXRqb/zG0UK1a0n3zTSXZg5DgOSttR3i5uzA3T9Cdk",
+    "canva-site-verification=xLypn0D9XANRy-lbwcMfHA",
+    "cloudflare_dashboard_sso=135ecd6078949a45f949f6c7035e0946",
+    "cursor-domain-verification-vncvvm=D0NzeIDbQa8PPgIf1ukp9UPiu",
+    "docker-verification=ccde1a0d-8d2c-44b5-9d20-6c4e19113fc9",
+    "docusign=4a93db58-af07-4632-a881-b569d41a6c57",
+    "docusign=4c9f5602-1c19-4e4c-bde7-77dc4b9ea8a0",
+    "edcbf4c7-b604-457b-870e-1b05f655e769",
+    "elevenlabs=NpcIkVJW_8Vyd2gLKzPviuaU1g5rz83KiWQQ3sWKGtI",
+    "facebook-domain-verification=m7id9rt8ehlgcg9tt2yggbsi6gro7i",
+    "fastly-domain-delegation-3c9tdnjzdwy7wfffvyyy-786084-2024-07-08",
+    "google-site-verification=NLkFgZLHeVMVYlR3t1UZC9_1LzmqCAefJyNDs6ZQqBA",
+    "google-site-verification=PrlpJHdk11CIkPsiXoHEAJevWHAk39JRFAqVSe9l7n0",
+    "google-site-verification=ZgGi2-xDdfnaWxdfjn5AqtUS11jKWqSXAV_EHODFzdE",
+    "google-site-verification=hPfjsDwiisKJ4RP1ExOst9gAOD_0P8Q7-kxdcKUvEcc",
+    "google-site-verification=pmz8ueKvWMPxNlwUDcVroF91-tq6I9VM6wSO_0i7-wc",
+    "google-site-verification=qjP3OAiraClha_40cX9Z9FrG5q3O_0InXSamXOswY-s",
+    "h1-domain-verification=KhpNX9YNAc7bX95agGvFsPPKbYTVe1KC6xj7P1zKZrRzxcuS",
+    "linear-domain-verification=prudk75mtrrj",
+    "liveramp-site-verification=7gyFkTwGYsvgd7IUQwyAOfImETwR06wgKjKiXq90KEY",
+    "neat-pulse-domain-verification-8GMn8nv=36eba03d-345e-421a-a823-d6d1f28938a4",
+    "notion-domain-verification=RiTcKyty6EM1QnZKSBkHQd7P12GPzeu8CWryKmiLPJv",
+    "openai-domain-verification=dv-9tiBE20GDN0Td9lCfVtA3DwG",
+    "postman-domain-verification=c3b168067b16085c452b04b643ae1000079b095e383b53d1074e409b0e600b6265e1c7963beca1ca87cc63c381dcea332544c92c919651e4cda69f9a6303079c",
+    "stripe-verification=82ce82470fb8324e19fa65abdb6fd370da5a8f90bba09712f259760f625d0790",
+    "v=MCPv1; k=ed25519; p=WMeka0C1fIH9HQLMtsSM9DD9cM6Bz6Wz34mHnK86UcM=",
+    "v=spf1 ip4:198.2.180.60/32 ip4:13.111.2.227/32 include:spf1.stripe.com include:greenhouse-outbound-mail.stripe.com include:_spf.qualtrics.com ~all",
+    "vercel-domain-verification-0x8270=XezzJjJYrYZwY6CahDneh2ruB",
+    "vercel-domain-verification-9rcztj=vE2uCkG0lJyU17dOW1DamoD7v",
+    "vercel-domain-verification-d2ks5d=rkbS4OdBoLxPogGq2IhBN1OZV",
+    "vercel-domain-verification-n462w8=JRePwTQbccpon6VAqYhidisHw",
+    "whimsical=253112f9add9790f3a27b9d9893626451fc4cda1",
+    "z4mthhzk10l6qc0rg4211mnnppkh2y5b"
+   ],
+   "MX": [
+    "10 aspmx.l.google.com",
+    "20 alt1.aspmx.l.google.com",
+    "20 alt2.aspmx.l.google.com",
+    "30 aspmx2.googlemail.com",
+    "30 aspmx3.googlemail.com"
+   ]
+  },
+  "spf1.stripe.com": {
+   "TXT": [
+    "v=spf1 include:_spf.google.com include:amazonses.com include:mail.zendesk.com ~all"
+   ]
+  },
+  "greenhouse-outbound-mail.stripe.com": {
+   "TXT": [
+    "v=spf1 ip4:69.72.40.93 ip4:69.72.40.94 ip4:69.72.40.95 ip4:69.72.40.96 ip4:69.72.40.97 ip4:69.72.40.98 ip4:69.72.40.99 ip4:69.72.47.205 include:greenhouse-outbound-mail-old.stripe.com"
+   ]
+  },
+  "greenhouse-outbound-mail-old.stripe.com": {
+   "TXT": [
+    "v=spf1 ip4:146.20.191.233 ip4:23.253.182.234 ip4:192.237.158.85 ip4:23.253.183.250 ip4:209.61.151.40 ip4:104.130.122.229 ip4:50.23.218.215 ip4:209.61.151.128"
+   ]
+  },
+  "_spf.qualtrics.com": {
+   "TXT": [
+    "v=spf1 ip4:162.247.216.0/22 ip4:139.60.152.0/22 ip4:98.97.248.0/21 ip4:64.69.212.0/24 ip4:54.186.193.102/32 ip4:52.222.73.120/32 ip4:52.222.73.83 ip4:52.222.62.51 ip4:52.222.75.85 ip4:52.222.89.228 ip4:160.1.62.192 ip4:52.61.91.9 ip4:15.200.21.50 ip4:15.200.201.185 ip4:15.200.44.248 -all"
+   ]
+  },
+  "_dmarc.stripe.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; fo=1; rua=mailto:dmarc-reports@stripe.com; ruf=mailto:dmarc-forensics@stripe.com;"
+   ]
+  },
+  "slack.com": {
+   "TXT": [
+    "OSSRH-54733",
+    "_0vidyxobp6x350odqhb4fo7fdxhmtq3",
+    "spycloud-domain-verification=02e4c0be-cf43-44e4-beaf-4f99702ca632",
+    "google-site-verification=2PK67oVPNyEtS1avSlr3PhH5nSiFuticbQv_bT4pM2k",
+    "google-site-verification=KqX3Ngw0XEjz_0GVx_xwFFlCoO-bskhqU_lxv0Q77mk",
+    "google-site-verification=QvelFPjIOe3Vavw0q-aAVYaAPKmWCRjmmVVEAjgfjQc",
+    "google-site-verification=efuXt5-oMr2CdNmVi6A9IO29KMKifpseD1qokxjWwcE",
+    "google-site-verification=kB1KvgpSk9YkHsFmsj1VPI5YmDvfKctPxnplhGjyqtE",
+    "google-site-verification=o2grd1TLmZZ8GrqbhVIFtzO2MRLTtSUpBBIBYfhQVCQ",
+    "google-site-verification=v-LLB__IhraaI7ZzuE3jvRFIm2vERPLzWoepAEZJtKQ",
+    "hubspot-developer-verification=OTE4NzYxYTgtMDUwZi00MzgzLTk2YTUtZDAwNjBlODg1MWM0",
+    "v=spf1 include:_spf.qualtrics.com include:mail.zendesk.com include:_spfextra.slack.com -all"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "_spfextra.slack.com": {
+   "TXT": [
+    "v=spf1 ip4:54.240.37.230/31 ip4:76.223.142.180/28 ip4:76.223.142.192/31 ip4:23.249.223.4/30 ip4:76.223.146.27/32 ip4:76.223.146.28/30 ip4:76.223.146.32/28 -all"
+   ]
+  },
+  "_dmarc.slack.com": {
+   "TXT": [
+    "v=DMARC1;p=reject;fo=1:d:s;pct=100;rua=mailto:dmarc_agg@vali.email,mailto:0e5a5c34@inbox.ondmarc.com;ruf=mailto:0e5a5c34@inbox.ondmarc.com"
+   ]
+  },
+  "slack.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "slack.com._report._dmarc.inbox.ondmarc.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "zoom.us": {
+   "TXT": [
+    "HaFoSdUeCSdJo9U8lG@NWZ6vnoRltUteEAl&yuY$$eE25sKJguFH58Lss%9@e73OK#XigH^i3mCDjax&gfZq*90lw4k4Vi3UMpC",
+    "SFMC-FEDGKE8lGkIFM2TngfZtUoES_Ep-nR1DSOvRZFxz",
+    "adobe-idp-site-verification=7116ab50a89b2c2402382aea3362209410eac90f2a590f358ce1189d0ca1a8c4",
+    "anthropic-domain-verification-8fadf7=uwajz3dDn6eAq3Yl6LtArZNBA",
+    "apple-domain-verification=CbBNkhNvbPFzgvvv",
+    "atlassian-domain-verification=4y6yoGrdYbj4zq5bMXvpGI1KFVEzSVuWMYG4/Gv4BuFjIthTVBWnV8qf47TYfL5Q",
+    "atlassian-domain-verification=o4YG+mXlOE6uTJb7uGimcl9DJZnVg4aimBCf/4UrplRJvMk84JnXh2zF8jZz21Fx",
+    "autodesk-domain-verification=oPP5RpbpIX2AL7W7H2p2",
+    "canva-site-verification=Fxuo9x2-ohLElGZ9w9XYHw",
+    "cui69v35i9t5lj9360gajgt1tc",
+    "docker-verification=e55e0281-9c6f-4cba-8788-e50c50899b3f",
+    "docusign=b21dec83-4d62-479c-b2aa-43a0cd4c125a",
+    "dropbox-domain-verification=3s15m13l23wp",
+    "facebook-domain-verification=r9u6lu6z5wy3yokf7yd52l6k08xqsx",
+    "google-site-verification=G6mELnMFHZrRpJ_rAqHPDP2voFX3_g-lN78U-eJ7xJY",
+    "google-site-verification=JvBsPulrJw4xeN9DV9oeGqFDDUlAsJv-vLu1PriMw1g",
+    "google-site-verification=RA1o2A5KlW67SrvzJ4JovDWlkMzOtxJnS6Lq4MWso1Q",
+    "google-site-verification=kzxH5gxEvbMw9EUX-uQNCNxzoHNk7eksOJdaOLt-WYA",
+    "google-site-verification=r5_uj4r2YuGNrhng2dLo4xfDAvaYGhNuqv6icJiQdxA",
+    "google-site-verification=yofTND47qXdSBHRBZSkPUrP0QQ-WF76h-K-F05IHmj0",
+    "h1-domain-verification=5yw85Ewx1obuckMSkZQokfDYewnzdBw9JqKmZWMXqFs2F3cq",
+    "knowbe4-site-verification=c3a762336824e50b8902fc5d47a79dd9",
+    "ljtjrbvpt98v132shnhkm0thlt",
+    "mongodb-site-verification=LuLsVGWKjIwOk54WdscqbRmXgqU2kGIc",
+    "nintex.5e7289cea709bf0d10e77561",
+    "oo414pse7fk8ntk80qoms9poc1",
+    "paloaltonetworks-site-verification=ab6a946a97f44c0b83b5cc59ba90e5f0c768666814ce8347703af032dbeff05c",
+    "pardot_84442_*=f0bf83bf261ad77163f6e86fc94ae06036d153cc65df5531309b396933da9591",
+    "slack-domain-verification=DPFh88HZR7KVwJkwlh98Y0PgSABl6BKgY1hVlwhC",
+    "smartsheet-site-validation=DYfGXuyJc7oq-_D05ZZyl6QGXpRWSWpR",
+    "spycloud-domain-verification=889b71d1-9e56-48da-a7cc-f3bc6497ca2f",
+    "status-page-domain-verification=pc76p1k8712r",
+    "stripe-verification=0628546b6023b9d18ecddf4eec9658f8513bb619d4ae413b1143f81b31ee7018",
+    "stripe-verification=29700ec8c3d8a93a634139f4dfe8a23a87f6b97829d3e6ea123d07f7e58504d0",
+    "stripe-verification=56bc5cf2da44b2033da49b45ed3789209db29432268975666693a750ecfde757",
+    "stripe-verification=64a9e3b2f28cc3bb2182307c5c2ea98aa78bfe6a36ed5f22bd3d0bc9667a2510",
+    "stripe-verification=68b6edce67880909a44aad0af814c3afe0bf8e053e70f81c70264bf9156c4861",
+    "stripe-verification=933cf52c0e93778a0f3fbdc96954c1f6bd9813b6356cdc71667df03b44336c1e",
+    "stripe-verification=c9c277e76c265ef8b27ee1fb8b7f6e6240daacf25d36f96d586c05301b0306eb",
+    "stripe-verification=f613690c5cef6193bdc4638549691d7c4b80994cd6b47c182d9ce9afa560b964",
+    "teamviewer-sso-verification=4f42e066d37d4305b4091646efd91add",
+    "v=DMARC1; p=reject; ri=3600; rua=mailto:sesbounce@zoom.us,mailto:dmarc_rua@emaildefense.proofpoint.com",
+    "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com include:_spf.google.com include:amazonses.com ip4:52.38.191.241 include:servers.mcsv.net include:_spf.salesforce.com ip4:13.110.78.0/24 ~all",
+    "v=zoomadn us.zoom.idp.commercial=zoom.okta.com",
+    "vmware-cloud-verification-4d68d199-43dd-455f-ad71-18141d5d09c8"
+   ],
+   "MX": [
+    "10 mxa-00569201.gslb.pphosted.com",
+    "10 mxb-00569201.gslb.pphosted.com"
+   ]
+  },
+  "%{ir}.%{v}.%{d}.spf.has.pphosted.com": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "_dmarc.zoom.us": {
+   "TXT": [
+    "v=DMARC1;p=reject;ri=3600;rua=mailto:sesbounce@zoom.us,mailto:dmarc_rua@emaildefense.proofpoint.com;"
+   ]
+  },
+  "zoom.us._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mxa-00569201.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.178.27"
+   ],
+   "AAAA": []
+  },
+  "mxb-00569201.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.166.26"
+   ],
+   "AAAA": []
+  },
+  "notion.so": {
+   "TXT": [
+    "_eohaffzltripfzavo0ehlmi84k0tkxw",
+    "facebook-domain-verification=2agf76ffad9vxlxya597jrzil7xoxf",
+    "google-site-verification=01Xid8U6cE4LuiG2OeRTL-hnDC9MxKvVD6mAgAS51Oo",
+    "google-site-verification=LBOGI6TChsA_9vwaJYLU7RXgunDGAWKG0fcHxiU2-o4",
+    "google-site-verification=U2r6h9FWkKMadZDxW94daNJ1YUGXP-9_tJ7PUYfYz4c",
+    "google-site-verification=_aahlmtDiPlbg224pU3M_8w9Ka-3tcGUmBd6ZW052AU",
+    "proxy-ssl.webflow.com",
+    "v=spf1 ~all"
+   ],
+   "MX": [],
+   "A": [
+    "208.103.161.17",
+    "208.103.161.16",
+    "208.103.161.1",
+    "208.103.161.2"
+   ],
+   "AAAA": [
+    "2602:f79a:0:1::2",
+    "2602:f79a:0:1::1",
+    "2602:f79a::2",
+    "2602:f79a::1"
+   ]
+  },
+  "_dmarc.notion.so": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; pct=100; rua=mailto:re+1b3a27dd30bc@inbound.dmarcdigests.com;"
+   ]
+  },
+  "notion.so._report._dmarc.inbound.dmarcdigests.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "figma.com": {
+   "TXT": [
+    "1password-site-verification=LUTCLEML6JDMHACYUXWAJAOV74",
+    "MS=ms23440957",
+    "MS=ms46247837",
+    "ZOOM_verify_vCQSjij2TCG8TawaqXfiMQ",
+    "adobe-idp-site-verification=8761b40fa7a309149c45c025ecf2d2eea8fb4ecb489194cce3e2efede17c781e",
+    "anthropic-domain-verification-4rt01s=L6y4AArUwEXaF4KxpmWGKAKXI",
+    "apple-domain-verification=1IOgJXKcT9knvlrK",
+    "asv=ab4063da93d45ff3539b2aa55f7e8976",
+    "atlassian-domain-verification=oDxpYa6fakpgoavsUf0n1AppTm13MnKzy2d01eAF1xtr9jA58AKXqtjU68cCkFtJ",
+    "bzagy7hkzg",
+    "cloudflare_dashboard_sso=9b4d3b2aa5748ef37a36cc90e9b58d2e",
+    "cursor-domain-verification-cvxp0h=ZYVC7GrCWXWBT8QrWSy3lnmoH",
+    "decagon-domain-verification-7ddqfp=9iCyjPaUwRA8hgPJua5GQcuzu",
+    "docusign=f6914af5-107a-4dfa-9793-e34a09f627f0",
+    "drift-domain-verification=1dcdd2801b99b27623f8d35030ff747cc591acd43ff39054869a54dd645ee0f8",
+    "dropbox-domain-verification=u0lztjyam5gd",
+    "figma-domain-verification=39be13b4a7b58a195f2f21f08e89010fd0e725ba1486664057a14988dac09557-1744290303",
+    "gather-domain-verification=084584f7-e59a-411f-9de8-433a580f05c2",
+    "gc-ai-domain-verification-af1e5b=9rPoWvCtOGSMSPWRfd3aNrrCz",
+    "google-site-verification=56-T7QBpEBj_eJAQEeNBiiDaKx2ylEDgBH0heMnXYkU",
+    "google-site-verification=A9O3cWeQxmKPiLAY-3s7WfVVpktBZCTxlIMU-eDz5Xs",
+    "google-site-verification=HaMs8wg-gbgQs2hFJuwU_ciNQK_YobMtJ5hizbD2BZQ",
+    "google-site-verification=RGkyUdk1Vglm9VUITzietBk9EpJLNF690eAPGADZAO8",
+    "google-site-verification=TUp2QwBcCejFVJKwyvEFK4yMNoQgQy5W0cIvuf66Mvs",
+    "google-site-verification=nB1tDMUrIaTGOd9dydIEsFV5x1dbAIouhQ0VutHrzlU",
+    "google-site-verification=rCFXO7IrgLapurW3LCjK3g10AK27Mu0dMoqL-0yW8wY",
+    "gradle-verification=QB4JUU586IL6KC3JVC3N0U5CNU10H",
+    "launchdarkly-domain-verification=6e258748-cb0a-4cc4-8089-3bc7cb20e878",
+    "linear-domain-verification=5wvb3h3uh9xv",
+    "mongodb-site-verification=sjpVUW9hVx0Fo7xU1OggxAwNUJIEbFXt",
+    "notion-domain-verification=geo971ObbpRnpoT5ZZ73OOXXFxDMUKS0v5PdfY2W20M",
+    "openai-domain-verification=dv-JGOTRvDBX9eV2Gk8RyduugId",
+    "paramark-domain-verification-14hv4r=cMbvnE6e43xLqa9MTwPyjv5HH",
+    "postman-domain-verification=210f61d6c10b3191b254a11856eb960fbca3f02290a007849d4da5460f94b5b3ed2639e6774646700ed3d901432cba790f80b29f3d9d0e44614a53d72553ab0d",
+    "pylon-domain-verification-p2b2gm=v4WR8A9viUtKLdQqbY4iPxu7H",
+    "reachdesk-verification=blmLE2KVMUfpn0pQJUhEbNmcZhtV3APBlujc8UQoeKoT8ffJZ2AQIlMkQtjbZVA0",
+    "segment-site-verification=z2vlLwo9wlSRgpA1gJtKG7Cf7hXGU8ck",
+    "shopify-verification-code=W6bLm0nIDEt0NPjQ0RiAjioCy5vKJP",
+    "stripe-verification=60dc440f0fb540a3a80e4bb56aa675cd75849fd66b427bc012ea67e1f2f4d026",
+    "stripe-verification=E34C635DB81C09C3DB472AF2F6A6AA9C9BD6E615BB4987601C23914790BDE50C",
+    "twilio-domain-verification=6fde6edbfa6565710633cad4ef9e6f16",
+    "v=MCPv1; k=ed25519; p=xG82hehTGzTY42rScErytNIf7E+qNqxT7L6bvuTAU4A=",
+    "v=spf1 a include:_spf.google.com ip4:149.72.216.165 ip4:167.89.79.69 ip4:167.89.87.53 ip4:168.245.25.177 ip4:167.89.97.206 ip4:159.183.18.38 ip4:159.183.180.1 ip4:159.183.180.131 ip4:159.183.180.183 include:mail.zendesk.com include:mg-spf.greenhouse.io -all",
+    "vercel-domain-verification-8yd2vn=8phcrDSXJl62BgJi2TzM2AEok",
+    "wiz-domain-verification=cf7889d49aaa81b869ae25fdca5d98760b6e62f8b3dcdbd31428f6766df6df59",
+    "zapier-domain-verification-challenge=eb661d6f-ce23-49fa-a618-3f0f99e90ca8"
+   ],
+   "A": [
+    "3.175.34.101",
+    "3.175.34.109",
+    "3.175.34.21",
+    "3.175.34.82"
+   ],
+   "AAAA": [],
+   "CNAME": null,
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "mg-spf.greenhouse.io": {
+   "TXT": [
+    "v=spf1 ip4:185.250.239.148 ip4:185.250.239.168 ip4:185.250.239.190 ip4:198.244.59.30 ip4:198.244.59.33 ip4:198.244.59.35 ip4:198.61.254.21 ip4:209.61.151.236 ip4:209.61.151.249 ip4:209.61.151.251 ip4:69.72.40.93 ip4:69.72.40.94/31 ip4:69.72.40.96/30 ip4:69.72.47.205 ~all"
+   ]
+  },
+  "_dmarc.figma.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine;"
+   ]
+  },
+  "openai.com": {
+   "TXT": [
+    "mgverify=22d53df776e7e9198e72a000c4056f5ba1624b8f2a50e3d0f4925fcea15bb5d4",
+    "autodesk-domain-verification=HucZBMSc_T52XRJSn15D",
+    "atlassian-domain-verification=xdHUKPdNqeX/XU/VMyGIRWfzqvhwWmcHR1DhX2J3JllvjIY3A0Aw9Ctst0DXGIgt",
+    "parsec-domain-verification=td_30Hu4AtBG9pDT9HTJCFK42bxN3q",
+    "whimsical=a3593eda7e8523a75b01fd953cac04549faefe0c",
+    "hiAwXiKX20HcM9FtFK90WRyUFLSV1w",
+    "notion-domain-verification=GZFdn3LQ77QuL3XKYZT6BmKDkFfmbiAorjzDIdvLRd6",
+    "onetrust-domain-verification=7acf44f596f84700bc82bfaaeb9b388c",
+    "uber-domain-verification=77dfb7a6-1534-4c1b-a4e2-ba173fa8e9a3",
+    "hubspot-developer-verification=NDFmMGNmMTYtZWYxNS00YTNlLWFkM2ItMjEwYzhmYTk0NTNi",
+    "ms-domain-verification=a14381d7-1e61-4cbf-97fa-4ac14336f0cf",
+    "airtable-verification=dea7eaaa4d90e623ec30a9b2fa12ca5f",
+    "onetrust-domain-verification=6bfaeb2a9cdf438bad3b7b30e745f3ed",
+    "autodesk-domain-verification=C3oU6DmT-SfRlU0htRMR",
+    "miro-verification=0ee819554f4ff63f853affdf30d1cf76a15c6846",
+    "linear-domain-verification=83vxugur897f",
+    "dropbox-domain-verification=mra9n6toqbqj",
+    "box-domain-verification=e2ecedffb7ea6f02e5f7a4afdbb83e2892f81db3acd85ff600633ad76096d459",
+    "google-site-verification=BDCE3pqO3BG5T5jWaEmQl10f5gqe3GAXgjyV0pmA5Jo",
+    "apple-domain-verification=EgaXvYuVUgRwJTk3",
+    "ZOOM_verify_Ji3VecODDwjBgU1GccqGAC",
+    "smartsheet-site-validation=b4J2lcr0i94a3_8qW2jIQxWjyqlGUmF1",
+    "v=spf1 include:_spf.google.com include:spf.protection.outlook.com include:8050860.spf04.hubspotemail.net include:mktomail.com include:spf_c.oraclecloud.com -all",
+    "calendly-site-verification=fBZScJDPHrHKIWIb9dKdryZqPPcCkxGISR8z5xSdX",
+    "google-site-verification=dU3pms6hgznfQnTCxkcq6P4jGjd8LMra0v429l4oElA",
+    "airalo-domain-verification=xFzIMCLQ9JTlUFK",
+    "hibp-verify=dweb_bngtm5m5asvzv8o0xxyy9pxb",
+    "stripe-verification=b1d42b65d1782470604a6dbb360e9dfe8bd7426974e5110605e86b22d945288d",
+    "docker-verification=e315e0c2-f866-4bec-ac0c-844fa287bbec",
+    "atlassian-domain-verification=Q2BUDjXbr3zZaNROQ1MyCjvItM31fbzhL/GR5YEn96BAAyQzrQfkxaxxWC2qj/s5",
+    "figma-domain-verification=274542735efe890a700405d9916de07a971b531a0d1595c237b09d68770febf4-1762810003",
+    "mongodb-site-verification=9cei4YAQ08Y8uafD0DLW2sgyYqTNDtco",
+    "tukj3psjdk",
+    "twilio-domain-verification=c7745eae53aa58c5874d7a8508c510bc",
+    "pylon-domain-verification-na3cfk=bYVknYT5uGxjut616RQY8fCHj",
+    "dtm-domain-verification=yaoiU11N90j1RKR3IObEMhQO8WHP8K4zTGmCYlUIr6k",
+    "MS=ms50231473",
+    "canva-site-verification=3pgWM7c4EwmBo5rsy9b2Mg",
+    "openai-domain-verification=dv-un30neQJyISDPkxgKgArFtEc",
+    "google-site-verification=3uGPpoo5B2gXoFNwT4pfAJwH-1gjVj-fLqVSE6rCXGk",
+    "postman-domain-verification=dc3e890ca92455e54d07dcec9ea8404fc401b0a5a900dfb759062cd1dc68b28f7bc7db58254e4936ff8a9303f38cb9719e1af16757b09e0067c635510c90cde8",
+    "central-10085",
+    "wrike-verification=NjMwNjgwMjo0NmU2YjQ1NjgzNGJkN2M3MmYwNWUyMTNhOWUwOGY0OTQxYjBlNWJmZTEwYjYzOWU5MDNlMDlkYzAxNGZlZDRh",
+    "uber-domain-verification=faf07776-4ec9-4fd0-9ac5-2a6f8c514318",
+    "TAILSCALE-FAWYbK3UOL8Tf83rkJoc",
+    "google-site-verification=9sG4lDm5hmXEmnwpVGkId_ftzq-b84TYi0rwy9J-f9s",
+    "jamf-site-verification=2ysWIpJrXkO40kW1SNc8Qg"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "8050860.spf04.hubspotemail.net": {
+   "TXT": [
+    "v=spf1 ip4:3.93.157.0/24 ip4:3.210.190.0/24 ip4:18.208.124.128/25 ip4:54.174.52.0/24 ip4:54.174.57.0/24 ip4:54.174.59.0/24 ip4:54.174.60.0/23 ip4:54.174.63.0/24 ip4:108.179.144.0/20 ip4:139.180.17.0/24 ip4:141.193.184.32/27 ip4:141.193.184.64/26 ip4:141.193.184.128/25 ip4:141.193.185.32/27 ip4:141.193.185.64/26 ip4:141.193.185.128/25 ip4:143.244.80.0/20 ip4:158.247.16.0/20 ip4:216.139.64.0/19 -all"
+   ]
+  },
+  "spf_c.oraclecloud.com": {
+   "TXT": [
+    "v=spf1 ip4:147.154.59.192/26 ip4:147.154.123.119 include:spf_s1.oraclecloud.com include:spf_s2.oraclecloud.com ip4:170.52.3.228 ip4:192.29.143.169 ip4:159.112.165.64/26 ip4:192.29.42.231 ip4:129.149.37.192/26 ip4:158.178.219.192/26 ip4:158.179.11.192/26 ip4:170.52.4.253 ip4:147.154.14.34 ip4:81.208.187.192/26 ip4:204.216.114.64/26 ip4:158.180.181.192/26 ip4:158.179.135.64/26 ip4:79.72.112.64/26 ip4:64.181.146.64/26 -all"
+   ]
+  },
+  "spf_s1.oraclecloud.com": {
+   "TXT": [
+    "v=spf1 ip4:79.76.16.64/26 ip4:64.181.146.64/26 ip4:161.33.255.64/26 ip4:207.127.109.192/26 ip4:151.104.48.26 ip4:151.104.61.235 ip4:84.235.196.192/26 ip4:84.235.197.192/26 ip4:84.8.179.64/26 ip4:159.13.87.0/26 ip4:129.148.11.192/26 ip4:207.127.107.192/26 ip4:147.154.255.192/26 ip4:192.29.216.192/26 ip4:146.56.127.192/26 ip4:192.29.91.192/26 ip4:204.216.119.192/26 ip4:129.153.243.192/26 -all"
+   ]
+  },
+  "spf_s2.oraclecloud.com": {
+   "TXT": [
+    "v=spf1 ip4:147.154.189.192/26 ip4:141.145.79.16/28 ip4:129.148.219.192/26 ip4:129.157.31.16/28 ip4:207.211.139.192/26 ip4:155.248.28.128/26 ip4:155.248.119.192/26 ip4:155.248.115.192/26 ip4:129.149.63.192/26 ip4:192.29.172.192/26 ip4:207.127.72.64/26 ip4:192.29.207.192/26 ip4:192.29.232.192/26 ip4:192.29.137.192/26 ip4:204.216.127.192/26 ip4:192.29.178.192/26 ip4:129.149.22.192/26 ip4:79.72.22.64/26 ip4:79.72.39.64/26 -all"
+   ]
+  },
+  "_dmarc.openai.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:tdfyvl0n@ag.dmarcian.com; ruf=mailto:tdfyvl0n@fr.dmarcian.com; fo=1; aspf=r"
+   ]
+  },
+  "openai.com._report._dmarc.ag.dmarcian.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "anthropic.com": {
+   "TXT": [
+    "1password-site-verification=TO6XSBV6G5CTTA3Z3KKW2BS44M",
+    "5fnm79lyb330pg223w4zouc1qqd6ke2",
+    "6c43f0e4-7a6e-41f1-b393-a467b815c9ab",
+    "MS=ms40192081",
+    "MS=ms86816014",
+    "asv=0f0dc2f902c508ffccf27f9408c23483",
+    "atlassian-domain-verification=I9Xbb3XhdwM5exlpz4aYPu3j6WwEaPCBQwANPQYdbYWWnqiwB9ULpjyw/bKJtKRf",
+    "atlassian-sending-domain-verification=80547484-e42a-4b89-bf3c-d8ffd4c3ebab",
+    "cursor-domain-verification-crx2da=6b38eKFnztmRYqLTALmFfsXSO",
+    "elevenlabs=gYHFc9PeL2d2VTBdDhfMyRlxwOup_wM5bPLhmo2zux0",
+    "figma-domain-verification=2f896972416abbe687ae16b35930a5e4be308f4dc6466fc8b9715decf967e369-1794860533",
+    "google-site-verification=KkmsJvGLnpKf_BQwhAx5mnK2OmoQPzrxES2P_0dD5rA",
+    "google-site-verification=YYRII7lPleimo7caNN0AKZHuihr3BGBskjT44gBolec",
+    "google-site-verification=_NED9Pp6OpundSy6MNEyuIbF-8mqgRoE2iGQDqH4wKo",
+    "google-site-verification=hcpp8MUuEqp_24yZzaMvQheLydlnxVWZ4Bbsv3rJocc",
+    "google-site-verification=lZ-Chr9wqR_c_yVXYrxvZjm7r4Dg44mLMda6GvQSaPA",
+    "google-site-verification=yIJD2JqRVo-AOCE_9rySL9RZFZDM9a_GatXkDuHGqmY",
+    "h1-domain-verification=ZEejAhpyT5wfKiZRsXi87LTQKM2QBySRC61439biYN9Jnq66",
+    "jetbrains-domain-verification=53i175ssi0qal446eoubiiun1",
+    "mongodb-site-verification=j1N3BwHxhEMDCEr5og46Cub3MmoNzq9x",
+    "paloaltonetworks-site-verification=ff19a5245abd982338280d302303afe5429d84bcecff2cdbb3c4961e8a794caf",
+    "parallel-domain-verification-1nq0xf=gmPYOOzn9XVn1qxa0KlVXIENX",
+    "segment-site-verification=bh66TwguDMclltZFX2wYU8sv2xwL0jYt",
+    "slack-domain-verification=j7g4p0r5GSLrk9O1CswTYqsKJRFURuy5qGKvmAbU",
+    "stripe-verification=421fc24e5cd4975f8577d411a2c34072be068dab6321e75505da641dadd31f84",
+    "stripe-verification=b4a23f9e5d7d2b9b0c10967235226410439ba826a420b7425970bf11dc1e1c5d",
+    "v=spf1 include:_spf.google.com ~all",
+    "wiz-domain-verification=06c4dd0706e50380f788c7acab07945e658246992e140f41657f86fb6c53c5e9",
+    "zoom-domain-verification=ZOOM_verify_7f5dcc9390fc4d5abd26d8a730bf8a6e"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "_dmarc.anthropic.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; sp=reject; rua=mailto:f0cef134490d4d43b9c134fc3c2a3481@dmarc-reports.cloudflare.net,mailto:dmarc-reports@anthropic.com; ruf=mailto:dmarc-reports@anthropic.com; fo=1"
+   ]
+  },
+  "anthropic.com._report._dmarc.dmarc-reports.cloudflare.net": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "cloudflare.com": {
+   "TXT": [
+    "MS=ms70274184",
+    "_neqmkgaq1lq9it5s8qmetrhbnu121wb",
+    "_wkjc0fot0d7qrvrdt78bxkj2e2o67d2",
+    "ZOOM_verify_7LFBvOO9SIigypFG2xRlMA",
+    "asv=894f6d1f9f83bcf44e4b1bc40bc1c4aa",
+    "apple-domain-verification=DNnWJoArJobFJKhJ",
+    "status-page-domain-verification=r14frwljwbxs",
+    "jamf-site-verification=c-eUvHBbhgFxMulFSY-QJQ",
+    "canva-site-verification=oOyaVnHC-OiFoR1BPvetNA",
+    "openai-domain-verification=dv-qAbYqZniLThUNHJ5aD8Gsl6Y",
+    "docker-verification=c578e21c-34fb-4474-9b90-d55ee4cba10c",
+    "miro-verification=bdd7dfa0a49adfb43ad6ddfaf797633246c07356",
+    "facebook-domain-verification=h9mm6zopj6p2po54woa16m5bskm6oo",
+    "databank-domain-verification-hkehd2=fzgu4kmbZwMoW99zENgO4u8NL",
+    "onetrust-domain-verification=bd5cd08a1e9644799fdb98ed7d60c9cb",
+    "uber-domain-verification=58086039-150a-42a4-a4be-b4032921aa0f",
+    "logmein-verification-code=b3433c86-3823-4808-8a7e-58042469f654",
+    "creatopy-domain-verification=97d2ca50-9b6f-4a21-9bdb-fbb630e4cec7",
+    "google-site-verification=C7thfNeXVahkVhniiqTI1iSVnElKR_kBBtnEHkeGDlo",
+    "google-site-verification=ZdlQZLBBAPkxeFTCM1rpiB_ibtGff_JF5KllNKwDR9I",
+    "liveramp-site-verification=EhH1MqgwbndTWl1AN64hOTKz7hc1s80yUpchLbgpfY0",
+    "stripe-verification=5096d01ff2cf194285dd51cae18f24fa9c26dc928cebac3636d462b4c6925623",
+    "stripe-verification=bf1a94e6b16ace2502a4a7fff574a25c8a45291054960c883c59be39d1788db9",
+    "drift-domain-verification=f037808a26ae8b25bc13b1f1f2b4c3e0f78c03e67f24cefdd4ec520efa8e719f",
+    "cisco-ci-domain-verification=27e926884619804ef987ae4aa1c4168f6b152ada84f4c8bfc74eb2bd2912ad72",
+    "atlassian-domain-verification=WxxKyN9aLnjEsoOjUYI6T0bb5vcqmKzaIkC9Rx2QkNb751G3LL/cus8/ZDOgh8xB",
+    "_saml-domain-challenge.2dc00405-79cd-457b-b288-a119c6f0c7b7.71996d53-d178-4ba9-bef4-7f7e46edab74.cloudflare.com=1c8736fd-84b2-4197-985f-3fb2852f2457",
+    "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/dba6756ad312fc13c45f705cf7f5e87f4d658be016c41f950329aa4085b3abc1",
+    "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/ebec933773c69c93420d13e6776adb8c4a190f6281f9d132bcebd7dcb0967bdd",
+    "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all"
+   ],
+   "MX": [
+    "5 mxa-canary.global.inbound.cf-emailsecurity.net",
+    "5 mxb-canary.global.inbound.cf-emailsecurity.net",
+    "10 mxa.global.inbound.cf-emailsecurity.net",
+    "10 mxb.global.inbound.cf-emailsecurity.net"
+   ]
+  },
+  "spf1.mcsv.net": {
+   "TXT": [
+    "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ?all"
+   ]
+  },
+  "spf.mandrillapp.com": {
+   "TXT": [
+    "v=spf1 ip4:198.2.128.0/24 ip4:198.2.132.0/22 ip4:198.2.136.0/23 ip4:198.2.145.0/24 ip4:198.2.186.0/23 ip4:205.201.131.0/24 ip4:205.201.134.128/25 ip4:205.201.136.0/23 ip4:205.201.139.0/24 ip4:198.2.177.0/24 ip4:198.2.178.0/23 ip4:198.2.180.0/24 ~all"
+   ]
+  },
+  "stspg-customer.com": {
+   "TXT": [
+    "v=spf1 ip4:23.253.182.103 ip4:23.253.183.145 ip4:23.253.183.146 ip4:23.253.183.147 ip4:23.253.183.148 ip4:23.253.183.150 ip4:166.78.68.221 ip4:167.89.46.159 ip4:167.89.64.9 ip4:167.89.65.0 ip4:167.89.65.53 ip4:167.89.65.100 ip4:167.89.74.233 ip4:167.89.75.33 ip4:167.89.75.126 ip4:167.89.75.136 ip4:167.89.75.164 ip4:192.237.159.42 ip4:192.237.159.43 ip4:159.112.242.162 ip4:159.135.228.10 ip4:198.244.56.107 ip4:198.244.56.108 ip4:198.244.56.109 ip4:198.244.56.111 ip4:198.244.56.112 ip4:198.244.56.113 ip4:198.244.56.114 ip4:198.244.56.115 ip4:204.220.181.105 ~all"
+   ]
+  },
+  "_dmarc.cloudflare.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; pct=100; rua=mailto:a1c47f179bc04efd8ee4dcd4d85dfc65@dmarc-reports.cloudflare.net,mailto:rua@cloudflare.com"
+   ]
+  },
+  "cloudflare.com._report._dmarc.dmarc-reports.cloudflare.net": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mxa-canary.global.inbound.cf-emailsecurity.net": {
+   "CNAME": null,
+   "A": [
+    "172.65.65.93"
+   ],
+   "AAAA": []
+  },
+  "mxb-canary.global.inbound.cf-emailsecurity.net": {
+   "CNAME": null,
+   "A": [
+    "172.65.65.66"
+   ],
+   "AAAA": []
+  },
+  "mxa.global.inbound.cf-emailsecurity.net": {
+   "CNAME": null,
+   "A": [
+    "141.101.90.40"
+   ],
+   "AAAA": []
+  },
+  "mxb.global.inbound.cf-emailsecurity.net": {
+   "CNAME": null,
+   "A": [
+    "172.65.64.78"
+   ],
+   "AAAA": []
+  },
+  "nytimes.com": {
+   "TXT": [
+    "1password-site-verification=5XOUF7UVRZC5XFXKJ7IH435GPA",
+    "253961548-4297453",
+    "MS=A1BFCA84E21B7011CA98DF9DC251CDDF90E0174B",
+    "MS=ms22827202",
+    "NV=6b9b6zcshr98ey1x",
+    "ZOOM_verify_ClSSgAI2bqqZQA66rT4Z1x",
+    "_b2ao2yybjl1klqaw0mahepejqyvwgq1",
+    "_wufmw8f1leho148v35f8zaogcyux7lx",
+    "adobe-idp-site-verification=5ce4d99c-af0a-4b76-9217-bd49d3336df0",
+    "apple-domain-verification=1BVLidj37w9zRMnU",
+    "atlassian-domain-verification=Vrn33GZgJTapfeggl1snZZ5a8HjNwfFb1K5kBxVNhp7jlMFlRZGUytV9rIHhGdR8",
+    "atlassian-sending-domain-verification=1b4b110f-a2dd-4853-8b13-de36c831aa81",
+    "cursor-domain-verification-cbqk6b=DdvvVJNHMmVswd6oRmD8GZX50",
+    "dell-technologies-domain-verification=nytimes.com_e9803e4c-210b-4501-a26b-705148cb7292_1777730473",
+    "docusign=6a4f88fd-cd2f-4917-acdb-bb2f343438a1",
+    "docusign=bd506110-db79-430e-b159-cc1d74fe1176",
+    "dropbox-domain-verification=4ld3jahx0psi",
+    "gamma-domain-verification-m0hfp8=Kn1CNDywmVQvNK2EE60GxQORI",
+    "google-site-verification=4TE2ggBoy6PktLjtZ03t32A2oEZ0VD0PY6MnTj8IL_g",
+    "google-site-verification=4qJm5sAZa1_29BTwFjqW09t7_7D4Vee3LBFQqg8xYbs",
+    "google-site-verification=NIqXa_F8IaqdPJhTtexgR0NYbzVLD_-X-uRUvyf4GyQ",
+    "google-site-verification=NSmi94k0NzvQaksUCNXeJZPYtJPSoUf52cjJsJcZFy4",
+    "google-site-verification=OJl4BugQ_esE20V0QtVc9DhqvnnxOLHnf5AmFjdLSqk",
+    "google-site-verification=ZTCMdpSKM7HwqTvGUf_00Ef008JhOnbzGgCSUGYfsro",
+    "google-site-verification=ZsySMeZ_SRbJZFu-53ptepytP7h5pxHO0qAg8Z2bKug",
+    "google-site-verification=aReMr8hkX3gxeHLKKk4tJ1s970U7QdEqUMIhMmLUfjQ",
+    "google-site-verification=dNxU4aqYrP-m9U4J4OO_hvaOfjepywv2BN8Luc-q4o8",
+    "google-site-verification=jZcmQFxPEP38yqYpmRvo0v_9hQFAdBZPUEBwTNUPUF8",
+    "google-site-verification=q5oM_szMOT79db0AJjdk_JP1xeurksaWmhbv_dd-MEM",
+    "google-site-verification=tvhSn0gaSi6CUrrc9N1pvq4tmJrzvbfJbKVWPrgg_6Q",
+    "jamf-site-verification=PIprfFrz8CBhH0TK0nNhnQ",
+    "klaviyo-site-verification=NsTtn9",
+    "klaviyo-site-verification=PkxYaQ",
+    "klaviyo-site-verification=VBhmML",
+    "lucidlink-verification=68AVCAYXBWXWDNZ61X4GNN8TDG",
+    "lucidlink-verification=PZP4S4XGS2MW9TT3H76V0TPSY0",
+    "masv=oFbRBdtBUCoWWHaQiRJLZcKASUJZboJz",
+    "miro-verification=ee856857f05022ca58c04ab6f8e4014e564b3d6b",
+    "notion-domain-verification=4wS9fYEvnEgZg6Fc4cQ3atgsNuaj2zZIKwRP34uAGse",
+    "onetrust-domain-verification=1e62f8d767fc41a39fdf3f77025a8105",
+    "onetrust-domain-verification=dee1266d6a984549b43a1bd101957a8f",
+    "parallels-domain-verification=df31386535ac4cbe8d70cde19722e58da9831b130c3d46299f64ca5d0ed0f94d",
+    "segment-site-verification=Z6wALFPYli6z0AlPlgjZXpMVRLZ2KiRb",
+    "serval-domain-verification-bew4y4=VA1qmSGnvHaYCguEOONe1E2Nq",
+    "shade-domain-verification-wys4jv=w07FFVQR3MSW3TNoXqZAYS7O0",
+    "v=spf1 include:nytimes.com._nspf.vali.email include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:_spf.e.sparkpost.com include:amazonses.com ~all",
+    "wiz-domain-verification=f58277d3dd68296f29aace3a12b746a054eee9f6c472f21673207cfcc1991081",
+    "wrike-verification=NjYxMTMwODpmZGRiNmQ3Yjc1Yzk5NjFhMDk2OWI4MWM2NDhkZmYxNjdmOThhODQ2MDJmZmI0ZTMxNTUxOTMzZGRlMzQwZDEw"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "nytimes.com._nspf.vali.email": {
+   "TXT": [
+    "v=spf1 -all"
+   ]
+  },
+  "_spf.e.sparkpost.com": {
+   "TXT": [
+    "v=spf1 exists:%{i}._spf.sparkpostmail.com ~all"
+   ]
+  },
+  "_dmarc.nytimes.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email,mailto:dmarc.report@nytimes.com"
+   ]
+  },
+  "nytimes.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "bbc.co.uk": {
+   "TXT": [
+    "v=spf1 ip4:212.58.224.0/19 ip4:132.185.0.0/16 +include:spf.sis.bbc.co.uk +include:spf.messagelabs.com ~all",
+    "docusign=50f10407-e3e4-4f6a-aae4-712d4eb31329",
+    "docusign=a10ad7b6-cf7e-472d-8157-23061f5b5116",
+    "AqhruG504x81J/Xfsr7HTj4H/GbgcSiCDh6vzEb+x2RvclAu9VyYzaxkjgsnVnzT5P3qGwbGYXOE/FeVU5SUog==",
+    "google-site-verification=Rhy5gpa1LeMjUY6gxrds3K4bhB_SUv-fYU9D3kpeAc8",
+    "google-site-verification=g4yTjpPOOs0WodzDuZ19ElG4j-r0Ipc1FW8fsUTmGVo",
+    "dropbox-domain-verification=l5djk65wpy3z",
+    "adobe-idp-site-verification=9b850a4a56e3fac19aea1e0ac5db302e5cefab444cd73519dce1c72ccd4db058",
+    "google-site-verification=RaiMXJBIiFvqXHd43kv_ekzmXT2l8ibq5Xy0mulndvU",
+    "atlassian-domain-verification=SQsgJ5h/FqwMTXuSG/G4Nd1Gx6uX2keREOsZSa22D5XT46EsEuyaic8Aej4cR4Tr",
+    "Huddle",
+    "J0kgGm0XqA3/6pLD4DHeC5x/dAduzT809P1Iwx/PRCYvVS32rv75RIHKC2aVz47dJxKhPlxGf3h3KXiL6+dyXw==",
+    "apple-domain-verification=jFFO0rdS9IrxgWUR",
+    "msfpkey=3e29l8m08bqxp19k63t73fj5b",
+    "docker-verification=aab67462-78f7-4ade-a86b-358645923430",
+    "slack-domain-verification=wMCDUxtzgNFdmaVVeB6w6mDT8srz7ZIWqzV31zPu",
+    "asv=0f1cb0a74a95764aafe8161309533029",
+    "access-domain-verification=d2445ac4134b4b6322bf8d546458c73e00100ee3eca47fa1a8646350ea2c18bb",
+    "mongodb-site-verification=XEpCXFkFHrAUlb6oIEIe3hJz6NjerLhU",
+    "yahoo-verification-key=+1K3fj4MM7tT8erFBTbBdDwhSGqBf37fO60f7R7MHbE=",
+    "jamf-site-verification=4q3gnFlazt-0uiCXTEJsgw",
+    "neat-pulse-domain-verification-2XpRg7N=1b9fcaeb-2f3b-4386-bf30-4f5efd9b222a"
+   ],
+   "MX": [
+    "10 cluster1.eu.messagelabs.com",
+    "20 cluster1a.eu.messagelabs.com"
+   ]
+  },
+  "spf.sis.bbc.co.uk": {
+   "TXT": [
+    "v=spf1  -all"
+   ]
+  },
+  "spf.messagelabs.com": {
+   "TXT": [
+    "v=spf1 include:nets1.spf.messagelabs.com include:nets2.spf.messagelabs.com ~all"
+   ]
+  },
+  "nets1.spf.messagelabs.com": {
+   "TXT": [
+    "v=spf1 ip4:85.158.136.0/21 ip4:193.109.254.0/23 ip4:194.106.220.0/23 ip4:195.245.230.0/23 ip4:95.131.104.0/21 ip4:46.226.48.0/21"
+   ]
+  },
+  "nets2.spf.messagelabs.com": {
+   "TXT": [
+    "v=spf1 ip4:216.82.240.0/20 ip4:67.219.240.0/20 ip4:117.120.16.0/21 ip4:103.9.96.0/22 ip4:35.228.216.85 ip4:146.148.116.76 ip4:34.141.160.224 ip4:34.70.158.162 ip4:34.74.74.140 ip4:34.83.159.189"
+   ]
+  },
+  "_dmarc.bbc.co.uk": {
+   "TXT": [
+    "v=DMARC1;p=reject;aspf=s;adkim=s;pct=100;fo=0;ri=86400; rua=mailto:dmarc_agg@vali.email;"
+   ]
+  },
+  "bbc.co.uk._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "cluster1.eu.messagelabs.com": {
+   "CNAME": null,
+   "A": [
+    "85.158.142.213",
+    "85.158.142.217",
+    "195.245.230.192",
+    "195.245.230.197",
+    "195.245.231.67",
+    "195.245.231.74"
+   ],
+   "AAAA": []
+  },
+  "cluster1a.eu.messagelabs.com": {
+   "CNAME": null,
+   "A": [
+    "34.91.159.228"
+   ],
+   "AAAA": []
+  },
+  "x.com": {
+   "TXT": [
+    "3089463",
+    "_w548xs1kfxtlqk3jyx19bzwk34c473i",
+    "adobe-idp-site-verification=ab4d9ce3473a73e81f46238da34ea4967fd5ac80e5c43fbfa8dff46d06a5321c",
+    "adobe-sign-verification=c693a744ee2d282a36a43e6e724c5ea",
+    "apple-domain-verification=sEij6tJOW11fVNrG",
+    "atlassian-domain-verification=j6u0o1PTkobCXC84uEF/sWpIPtaZURBVYqKzmTvT8wugLcHT1vvrzzA63iP1qSLN",
+    "atlassian-sending-domain-verification=bd424180-8645-4de5-bd6a-285479c7577a",
+    "central-10416",
+    "figma-domain-verification=ee8420edd01965ba297f3438c907cfc6fbbaa1ee90a07b28f28bcfca8e6017bb-1729630998",
+    "google-site-verification=6Xapa1BbHGcpSKAIcPHcZsxuKK2yK9FCn3OpZDgUBSs",
+    "google-site-verification=8yQmoVhQedzlt36RPeQP41ytrEFk9aHEnde_xm0626g",
+    "google-site-verification=BT51mebIp7CbI7Qy_5Qg6LJLSBrLuCGQ_oznVAgfgKA",
+    "google-site-verification=F6u9mGL--d2lbLljvH3b1UUgXtevQPdcamKr9c8914A",
+    "google-site-verification=isX7U92-gLht5aKvjaPvQ9tWaxoqREy8agpAOcqlfIE",
+    "google-site-verification=lEZNYWieV7-UbDJafAm0u_RvNFb7GGqIYWAP4JmG5qs",
+    "google-site-verification=rbRGYlOADDbtUYJTGd8GEDm0PwPZExviDSaSH4JLR8Q",
+    "google-site-verification=reUF-TgZq93ZGtzImw42sfYglI2hY0QiGRmfc4jeKbs",
+    "kkdl3qb3tcrmdhfsm803p67r0my0svs8",
+    "notion-domain-verification=BnCKbWESk142VKiGKHQ8PZkBfVoWYpsZxzl8Z95k0jB",
+    "shopify-verification-code=cUZazKrqCWgcshrcGvgfFR1lieuhRF",
+    "slack-domain-verification=Csk4bjCPFnJaDLLaKFUwCTFuUpCVvnYlAm2Tba0i",
+    "stripe-verification=11AE5005048CF2B40BD2AC26DA89C512596CF727581C499E240549D95C37CEE0",
+    "stripe-verification=46F7B88485621DC18923B43D12E90E6CDBCE232F2FEBCF084E6EFA91F6BA707D",
+    "v=spf1 ip4:199.16.156.0/22 ip4:199.59.148.0/22 include:_spf.google.com include:_spf.salesforce.com include:_oerp.x.com include:phx1.rp.oracleemaildelivery.com include:iad1.rp.oracleemaildelivery.com -all"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "_oerp.x.com": {
+   "TXT": [
+    "v=spf1 ip4:144.34.32.247 ip4:144.34.33.247 ip4:144.34.8.247 ip4:144.34.9.247 -all"
+   ]
+  },
+  "phx1.rp.oracleemaildelivery.com": {
+   "TXT": [
+    "yahoo-verification-key=5J+1H8iPzEdNwwmL+Hay0yzzeo28rrYcVY2gNX5yrbk=",
+    "v=spf1 ip4:162.88.4.0/23 ip4:162.88.25.0/24 ip4:192.29.103.128/25 ip4:208.76.63.0/24 ip4:216.146.32.0/24 ~all",
+    "google-site-verification=GinBWJdFmLCAWo9E_GjkCQgN8GyaB1yBf4cGPFqiIis"
+   ]
+  },
+  "iad1.rp.oracleemaildelivery.com": {
+   "TXT": [
+    "google-site-verification=pkfczlUl13AUjrEYV1ZbeAgiGFtyIsBrBe20Gy62LEE",
+    "yahoo-verification-key=GMmpHxzdP630u9MhS9euCQUEDc5T8D4L2IVEgD2UmRk=",
+    "v=spf1 ip4:147.154.32.0/25 ip4:162.88.8.0/24 ip4:162.88.24.0/24 ip4:162.88.36.0/24 ip4:208.76.62.0/24 ip4:216.146.33.0/24 ~all"
+   ]
+  },
+  "_dmarc.x.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:caf935f12c8645b2921b0749d1fcd49e@dmarc-reports.cloudflare.net"
+   ]
+  },
+  "x.com._report._dmarc.dmarc-reports.cloudflare.net": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "instagram.com": {
+   "TXT": [
+    "adobe-idp-site-verification=367fda82-a8bb-46cf-9cff-0062d452d229",
+    "_yvfspgyfwcjnwgopowc9qjme14c32od",
+    "v=spf1 include:facebookmail.com include:_spf.fb.com -all",
+    "slack-domain-verification=2Sz3t8oHDaRB4aVudl36MIwEdb1XSR751nZGiDFv",
+    "4cbb1b68-601f-4801-8e7f-e8f68a4a41dd",
+    "ms=ms86975275",
+    "nEXgIFIbDifAKlSMQvAhly5SA-vpsAkm5wiOdwdkrzY",
+    "hyWdekepiNsp/V9b1JCR+wZDdzbESurl4GqY+FLMfiN+7aeFaway0Art+kNDHeL5OnGZipNeV/iIC+lOONSQVQ==",
+    "google-site-verification=GGtId51KFyq0hqX2xNvt1u0P9Xp0C7k6pp9do49fCNw",
+    "google-site-verification=_iQgLr68Rdg7YnN2PqOljSG5dnWOFUUXISF9R77fs5c",
+    "facebook-domain-verification=hksvhmzcutq39t1kgpmlx11kt8314q"
+   ],
+   "MX": [
+    "10 mxa-00082601.gslb.pphosted.com",
+    "10 mxb-00082601.gslb.pphosted.com",
+    "20 mx0b-00082601.pphosted.com",
+    "20 mx0a-00082601.pphosted.com"
+   ]
+  },
+  "facebookmail.com": {
+   "TXT": [
+    "apple-domain-verification=ce5A-XsC4Rf4Skkt-lS4wRYbci7ZHt2QO1gkZY-ECh0",
+    "google-site-verification=ePQQVIoAQdnnJZX0QAy-128omMo-yKPGK1ZtPunjqP0",
+    "google-site-verification=k76l1pDZEIJPFtWuhA4cPgk6LTdZpuBRi5_hAUHcKHE",
+    "v=spf1 ip4:66.220.144.128/25 ip4:66.220.155.0/24 ip4:66.220.157.0/25 ip4:69.63.178.128/25 ip4:69.63.181.0/24 ip4:69.63.184.0/25 ip4:69.171.232.0/24 ip4:69.171.244.0/23 -all"
+   ]
+  },
+  "_spf.fb.com": {
+   "TXT": [
+    "v=spf1 include:spf-00082601.pphosted.com include:spf-00082603.pphosted.com include:spf.protection.outlook.com include:_spf.google.com ip4:163.114.130.16 ip6:2620:10d:c091:400::8:1 ip4:163.114.132.120 ip6:2620:10d:c090:400::8:1 ip4:163.114.134.16 ip6:2620:10d:c09b:400::8:1 ip4:163.114.135.16 ip6:2620:10d:c09c:400::8:1 ip4:208.56.9.224 ip4:208.56.13.196 ip4:69.171.232.180 ip4:69.171.232.181 ip4:66.220.155.178 ip4:66.220.155.179 ip4:66.220.144.178 ip4:66.220.144.179 -all"
+   ]
+  },
+  "spf-00082601.pphosted.com": {
+   "TXT": [
+    "v=spf1 ip4:67.231.153.30 ip4:67.231.145.42"
+   ]
+  },
+  "spf-00082603.pphosted.com": {
+   "TXT": [
+    "v=spf1 ip4:205.220.167.17 ip4:205.220.179.17"
+   ]
+  },
+  "_dmarc.instagram.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:a@dmarc.facebookmail.com; pct=100"
+   ]
+  },
+  "instagram.com._report._dmarc.dmarc.facebookmail.com": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "mxa-00082601.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "67.231.145.42"
+   ],
+   "AAAA": []
+  },
+  "mxb-00082601.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "67.231.145.42"
+   ],
+   "AAAA": []
+  },
+  "mx0b-00082601.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "67.231.153.30"
+   ],
+   "AAAA": []
+  },
+  "mx0a-00082601.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "67.231.145.42"
+   ],
+   "AAAA": []
+  },
+  "facebook.com": {
+   "TXT": [
+    "v=spf1 redirect=_spf.facebook.com",
+    "hubspot-developer-verification=MzQ2OTc4NWYtNDNmNS00ZmFlLWE3YTUtMDEwOTllNmEyYWZm",
+    "zoom-domain-verification=ZOOM_verify_e6c41daeb8a04c56b2c1d1702e312f88",
+    "facebook-domain-verification=y7isfmi3kzyg1r4wophh9vyb6pgbda",
+    "google-site-verification=A2WZWCNQHrGV_TWwKh6KHY90tY0SHZo_RnyMJoDaG0s",
+    "zoom-domain-verification=4b2ef4e1-6dee-4483-9869-9bef353fd147",
+    "google-site-verification=sK6uY9x7eaMoEMfn3OILqwTFYgaNp4llmguKI-C3_iA",
+    "google-site-verification=wdH5DTJTc9AYNwVunSVFeK0hYDGUIEOGb-RReU6pJlY"
+   ],
+   "MX": [
+    "10 smtpin.vvv.facebook.com"
+   ]
+  },
+  "_spf.facebook.com": {
+   "TXT": [
+    "v=spf1 ip4:66.220.144.128/25 ip4:66.220.155.0/24 ip4:66.220.157.0/25 ip4:69.63.178.128/25 ip4:69.63.181.0/24 ip4:69.63.184.0/25 ip4:69.171.232.0/24 ip4:69.171.244.0/23 -all"
+   ]
+  },
+  "_dmarc.facebook.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:a@dmarc.facebookmail.com; pct=100"
+   ]
+  },
+  "facebook.com._report._dmarc.dmarc.facebookmail.com": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "smtpin.vvv.facebook.com": {
+   "CNAME": null,
+   "A": [
+    "66.220.149.251"
+   ],
+   "AAAA": [
+    "2a03:2880:18ff:fffc:face:b00c:0:686e"
+   ]
+  },
+  "linkedin.com": {
+   "TXT": [
+    "448e0dc03e935ecf66d81f1ce3c26b2f2fea13756c031ffc4be91749107f3a79",
+    "AFDVALIDATION=LinkedIn",
+    "_cthqqp5zj8g86qf3h97heqitg2zc32b",
+    "apple-domain-verification=Hp7LihDNsREwfHX9",
+    "atlassian-domain-verification=dDed2VFvlDajBX8X22w52Jx/W/YLHR81SxUuraa9zNdz4aLjDS/RpfN11w2bxpRc",
+    "atlassian-domain-verification=juKdSE4GGphSmzPkhmnRJUNIn0ALdb0vsP7VSPM8TmTP7WgbgUQPLFdNicP7bF58",
+    "atlassian-sending-domain-verification=3bdb0597-814d-4e10-a552-5cf78f92ab3c",
+    "bf5fl8sny79w4c70jxp6cp3crkqtr7qk",
+    "bluebeam-verification=02px6k8snlrzd6gx3b3oqkeatbzawd",
+    "docusign=11f01284-dffc-40f9-8d56-57e5261ede3f",
+    "elevenlabs=hRLt8nemUjAWJSL_xhBIsKFyK4yYV089AvwkOB0cxYY",
+    "google-site-verification=0Vs9yf1V6RGkuzow85OzIXKEnjpRswpDkI6RgDVspMg",
+    "google-site-verification=8LaIeBMwr6K8qWeaGa4CEmfPKiZDwaT38t5mIrtaroI",
+    "google-site-verification=VE9BWhjbPPNmbr3ZJcwn5hLTsz7c5KPt3zXdYyaSnSQ",
+    "google-site-verification=X0LoSQsAMzR-TK4o-ULrYAwLi_fyopfRLkm_C-4N4Ts",
+    "google-site-verification=anx3jpa6VKkTWRJKnglUIzm7UEn-ZCT2WqAfG7h-xOg",
+    "google-site-verification=mMV_EnYaB52OhMo-jbNowf8QVIKcXV3WpXreynLFFEo",
+    "google-site-verification=oJFWbtlKRblXs4smNibcoJkTJqwT6gd3XMI80VjBihE",
+    "google-site-verification=vfmYHwjzUIFPzxFcyuwEToh_1kG9wvcpGgJnB-MhQn8",
+    "google-site-verification=xAGz495k8RbGclhamQx1TkZSHDxOaEd95fOjc8xpbTA",
+    "liveramp-site-verification=yQ2nkwhqszpGRQg_J38S60KHInPVs-dclgyNRtRrlBA",
+    "miro-verification=260f00146b6d2ad1bb70d6dc07a077b672badd28",
+    "v=spf1 ip4:199.101.162.0/25 ip4:108.174.3.0/24 ip4:108.174.6.0/24 ip4:108.174.0.0/24 ip6:2620:109:c00d:104::/64 ip6:2620:109:c006:104::/64 ip6:2620:109:c003:104::/64 ip6:2620:119:50c0:207::/64 ip4:199.101.161.130 mx mx:docusign.net ~all",
+    "vmware-cloud-verification-f4d7c1c7-ad66-450f-82fa-c17b9ee79459"
+   ],
+   "MX": [
+    "10 mail-1.linkedin.com",
+    "10 mail-2.linkedin.com",
+    "10 mail-3.linkedin.com"
+   ]
+  },
+  "mail-1.linkedin.com": {
+   "A": [
+    "108.174.0.93"
+   ],
+   "AAAA": [
+    "2620:119:50c0:207::5d"
+   ],
+   "CNAME": null
+  },
+  "mail-2.linkedin.com": {
+   "A": [
+    "108.174.3.93"
+   ],
+   "AAAA": [
+    "2620:109:c006:104::5d"
+   ],
+   "CNAME": null
+  },
+  "mail-3.linkedin.com": {
+   "A": [
+    "108.174.6.93"
+   ],
+   "AAAA": [
+    "2620:109:c003:104::5d"
+   ],
+   "CNAME": null
+  },
+  "docusign.net": {
+   "MX": [
+    "5 mailcl.docusign.net",
+    "10 mailsea.docusign.net",
+    "30 mailch.docusign.net",
+    "40 mailda.docusign.net"
+   ]
+  },
+  "mailcl.docusign.net": {
+   "A": [
+    "64.207.219.10",
+    "64.207.219.11",
+    "64.207.219.12",
+    "64.207.219.13",
+    "64.207.219.14",
+    "64.207.219.15",
+    "64.207.219.74",
+    "64.207.219.75",
+    "64.207.219.76",
+    "64.207.219.77",
+    "64.207.219.78",
+    "64.207.219.79",
+    "64.207.219.138",
+    "64.207.219.139",
+    "64.207.219.140",
+    "64.207.219.141",
+    "64.207.219.142",
+    "64.207.219.143"
+   ],
+   "AAAA": [],
+   "CNAME": null
+  },
+  "mailsea.docusign.net": {
+   "A": [
+    "64.207.219.7",
+    "64.207.219.8",
+    "64.207.219.9"
+   ],
+   "AAAA": [],
+   "CNAME": null
+  },
+  "mailch.docusign.net": {
+   "A": [
+    "64.207.219.71",
+    "64.207.219.72",
+    "64.207.219.73"
+   ],
+   "AAAA": [],
+   "CNAME": null
+  },
+  "mailda.docusign.net": {
+   "A": [
+    "64.207.219.135",
+    "64.207.219.136",
+    "64.207.219.137"
+   ],
+   "AAAA": [],
+   "CNAME": null
+  },
+  "_dmarc.linkedin.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:d@rua.agari.com,mailto:yfy3q-9359@rua.dmarc.emailanalyst.com; ruf=mailto:d@ruf.agari.com"
+   ]
+  },
+  "linkedin.com._report._dmarc.rua.agari.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "linkedin.com._report._dmarc.rua.dmarc.emailanalyst.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "reddit.com": {
+   "TXT": [
+    "00DV90000052YKT=1TBV90000000AsD",
+    "00Dbf000005OCRl=1TBbf0000000MJt",
+    "00Dbf000005OCTN=1TBbf0000000Mer",
+    "00Do0000000I6Pa=1TBcv0000000HQh",
+    "614ac4be-8664-4cea-8e29-f84d08ad875c",
+    "MS=ms71041902",
+    "a5897185-49e1-4181-9065-51bd24737466",
+    "apple-domain-verification=qC3rSSKrh10DoMI7",
+    "atlassian-domain-verification=aGWDxGvt+oY3p7qTWt5v2uJDVJkoJAeHxwGqKmGQLMEsUXUJJe/Pm/k+GGNPpn6M",
+    "atlassian-domain-verification=vBaV6PXyyu4OAPLiQFbxFMCboSTjoR/qxKJ2OlpI46ZEpZL/FVTIfMlgoM5Hy9eY",
+    "box-domain-verification=95c33f4ee4b11d8827190dbc5371ca7df25b961019116e5565ce4aa36de9be3a",
+    "cursor-domain-verification-f9fw38=WVB8yAMGTZXO7Je9DLuj1DIZB",
+    "docusign=6ba0c5a9-5a5e-41f8-a7c8-8b4c6e35c10c",
+    "google-site-verification=0uv13-wxlHK8FFKaUpgzyrVmL1YdNYW6v3PupLdw3JI",
+    "google-site-verification=5Qzlkl8HJJSBKnMI7rQGDr9Sgiir4Ey6klx1rWQCJ2M",
+    "google-site-verification=QO4VY1PRzsG-MxiQn3j0kxd_ZaFjcTk6MWBfKru0_5I",
+    "google-site-verification=dm26pfisMGzunc05r4v-fuBIUTLWYevHjWgV3oBM_Ro",
+    "google-site-verification=elYiqliPMbuI54JsRDJvFHuA8dNjAeMBdBImylzCSVo",
+    "google-site-verification=oh_YJE560y0e6FHP1RT7NIjyTlBhACNMvD2EgSss0sc",
+    "google-site-verification=zZHozYbAJmSLOMG4OjQFoHiVqkxtdgvyBzsE7wUGFiw",
+    "jamf-site-verification=EGK11tNR4hezQg0jZaIDpA",
+    "jetbrains-domain-verification=bjn7o9fxbduga0omhaepeewtx",
+    "liveramp-site-verification=hNZ5ZAy1ufTpXrpCELrrtSzTlb4KU4h7UtDPpZdj9XA",
+    "onetrust-domain-verification=6b98ba3dd087405399bbf45b6cbdcd37",
+    "postman-domain-verification=ad4c89daaf83d06f70cb6e8737cb323b039aeaae9e0e288c75081b0a715812a2d30e7c31402da867c70287ad8216da42074ffe7b4fcfcbf86f9316301329308f",
+    "protonmail-verification=24cb91442caf54c8b820f4a0347292f143531210",
+    "stripe-verification=80aa7e2c9775fee2653f61b04b46da6fd227b56fecd9499e5f63cd0dcf563984",
+    "stripe-verification=9bd70dd1884421b47f596fea301e14838c9825cdba5b209990968fdc6f8010c7",
+    "twilio-domain-verification=5e37855d7c9445e967b31c5e0371ebb5",
+    "v=spf1 include:spf0.reddit.com -all",
+    "yahoo-verification-key=I0We5FayJi0Q8XdjDgE5oN0ujM08heSVe46o/FvsMkk="
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "spf0.reddit.com": {
+   "TXT": [
+    "v=spf1 exists:%{i}._spf.mta.salesforce.com ip4:103.151.192.0/23 ip4:108.179.144.0/20 ip4:129.148.135.0/25 ip4:129.148.148.0/25 ip4:129.148.164.0/25 ip4:129.148.180.0/25 ip4:129.148.215.0/25 ip4:129.149.100.0/25 ip4:129.149.118.0/25 ip4:129.149.126.0/25 ip4:129.149.22.0/25 ip4:129.149.38.0/25 ip4:129.149.52.0/25 ip4:129.149.6.0/25 ip4:129.149.68.0/25 ip4:129.149.84.0/25 ip4:130.35.116.0/25 ip4:131.186.12.0/25 ip4:134.98.248.128/25 ip4:136.248.224.128/25 ip4:136.248.232.128/25 ip4:137.23.160.128/25 ip4:138.1.108.0/25 ip4:138.1.170.0/24 ip4:139.177.108.0/25 ip4:139.180.17.0/24 ip4:141.193.184.128/25 ip4:141.193.184.32/27 ip4:141.193.184.64/26 ip4:141.193.185.128/25 ip4:141.193.185.32/27 ip4:141.193.185.64/26 ip4:143.244.80.0/20 ip4:147.154.126.0/24 ip4:147.154.191.0/24 ip4:147.154.32.0/25 ip4:147.154.63.0/24 ip4:148.116.32.128/25 ip4:149.118.160.128/25 ip4:149.72.234.184 ip4:149.72.248.236 ip4:155.248.135.128/25 ip4:155.248.140.0/25 ip4:155.248.148.0/25 ip4:157.137.32.128/25 ip4:157.137.96.128/25 ip4:158.247.100.0/25 ip4:158.247.16.0/20 ip4:159.13.4.0/25 ip4:159.183.121.182 ip4:159.183.129.172 ip4:159.183.14.233 ip4:159.183.68.71 ip4:159.183.79.38 ip4:162.88.24.0/23 ip4:162.88.36.0/24 ip4:162.88.4.0/23 ip4:162.88.8.0/24 ip4:165.1.100.0/25 ip4:167.89.54.103 ip4:168.107.248.128/25 ip4:168.110.160.128/25 ip4:168.110.248.128/25 ip4:168.129.184.128/25 ip4:168.129.248.128/25 ip4:168.245.12.252 ip4:168.245.127.231 ip4:168.245.46.9 ip4:18.208.124.128/25 ip4:185.12.80.0/22 ip4:188.172.128.0/20 ip4:192.161.144.0/20 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:192.22.160.128/25 ip4:192.22.224.128/25 ip4:192.22.32.128/25 ip4:192.22.96.128/25 ip4:192.29.103.128/25 ip4:192.29.134.0/25 ip4:192.29.151.128/25 ip4:192.29.172.0/25 ip4:192.29.178.0/25 ip4:192.29.200.0/25 ip4:192.29.216.0/25 ip4:192.29.232.0/25 ip4:192.29.24.0/25 ip4:192.29.248.0/25 ip4:192.29.44.0/25 ip4:192.29.72.0/25 ip4:192.29.88.0/25 ip4:199.127.232.0/22 ip4:199.255.192.0/22 ip4:206.55.144.0/20 include:spf1.reddit.com"
+   ]
+  },
+  "spf1.reddit.com": {
+   "TXT": [
+    "v=spf1 ip4:207.211.132.0/25 ip4:208.76.62.0/23 ip4:209.85.128.0/17 ip4:216.139.64.0/19 ip4:216.146.32.0/23 ip4:216.198.0.0/18 ip4:216.221.160.0/19 ip4:23.249.208.0/20 ip4:23.251.224.0/19 ip4:24.110.64.0/18 ip4:3.210.190.0/24 ip4:3.93.157.0/24 ip4:35.174.145.124 ip4:52.50.24.208 ip4:54.174.52.0/24 ip4:54.174.57.0/24 ip4:54.174.59.0/24 ip4:54.174.60.0/23 ip4:54.174.63.0/24 ip4:54.240.0.0/18 ip4:54.240.64.0/18 ip4:69.169.224.0/20 ip4:74.125.0.0/16 ip4:76.223.128.0/19 ip4:76.223.176.0/20 ip4:80.225.160.128/25 ip4:84.8.192.128/25 ip4:84.8.224.128/25 ip4:84.8.68.0/25 ip4:98.77.0.0/16 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 -all"
+   ]
+  },
+  "_dmarc.reddit.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; fo=1; ruf=mailto:reddit@us.cp-dmarc.com; rua=mailto:reddit@us.cp-dmarc.com"
+   ]
+  },
+  "reddit.com._report._dmarc.us.cp-dmarc.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "wikipedia.org": {
+   "TXT": [
+    "yandex-verification: 35c08d23099dc863",
+    "v=spf1 include:_cidrs.wikimedia.org ~all",
+    "google-site-verification=AMHkgs-4ViEvIJf5znZle-BSE2EPNFqM1nDJGRyn2qk"
+   ],
+   "MX": [
+    "10 mx-in1001.wikimedia.org",
+    "10 mx-in2001.wikimedia.org"
+   ]
+  },
+  "_cidrs.wikimedia.org": {
+   "TXT": [
+    "v=spf1 ip4:208.80.152.0/22 ip6:2620:0:860::/56 ip6:2620:0:861::/56 ~all"
+   ]
+  },
+  "_dmarc.wikipedia.org": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:dmarc-rua@wikimedia.org;"
+   ]
+  },
+  "wikipedia.org._report._dmarc.wikimedia.org": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx-in1001.wikimedia.org": {
+   "CNAME": null,
+   "A": [
+    "208.80.155.102"
+   ],
+   "AAAA": [
+    "2620:0:861:4:208:80:155:102"
+   ]
+  },
+  "mx-in2001.wikimedia.org": {
+   "CNAME": null,
+   "A": [
+    "208.80.153.75"
+   ],
+   "AAAA": [
+    "2620:0:860:3:208:80:153:75"
+   ]
+  },
+  "mozilla.org": {
+   "TXT": [
+    "google-site-verification=Brpe3hQpo9FlGIHMtK4ViKL60L0G8VM16nXopwVDoEU",
+    "_zojr3c56nq36tokzhnj9crit28tiqly",
+    "yandex-verification",
+    "google-site-verification=Ep3NdzNxaf8Vl48dniNneaqm7JcWUiy3GjKS0wx5zQw",
+    "zoom-domain-verification=ZOOM_verify_671ea7b9c47d4b7b8cc9441f40817e3e",
+    "google-site-verification=Lo_B34AJAe70BQVNF1Fo1zGGJudPmw9bLTnP2C8lV-s",
+    "bzbkzkxj2ws8gvtw6hpssfy7lv9kym88",
+    "openai-domain-verification=dv-J6NgbJamHFrHSyNqlhElIX5K",
+    "rz8t7zvjv5frpfbjs3y5n6g5tkw7gt2q",
+    "box-domain-verification=53cf92fab4a5cb1436c0c47d8068231220b391e137ce2643b819df5cf402bbdd",
+    "google-site-verification=mU3ta-ZJga-aCNg7IlaRaGYK9sDOMagHRNGVW1FSJGE",
+    "ZOOM_verify_lGxIzL49Id7PipUgDgTd9K",
+    "google-site-verification=z68pON7CWSaZu_sBqDQofmDL19OVp3krGEjaDl7cSaU",
+    "google-site-verification=S3M17z96OKfZJ2dq7mYqQDfRWsEVjy3hdxaSyB72YPc",
+    "MS=ms14343235",
+    "google-site-verification=E1vBHtOW-D9IlAj-pbRM-8PrOSiPDT48lrwRlW82ysw",
+    "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:_spf.mozilla.com include:_spf.google.com include:spf.fundraiseup.com ~all",
+    "anthropic-domain-verification-w5rph5=bZ2V4N0ps4oFSU6yrv4DfD6nA"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "_spf.mozilla.com": {
+   "TXT": [
+    "v=spf1 include:_netblocks.mozilla.com include:_netblocks3.mozilla.com ~all"
+   ]
+  },
+  "_netblocks.mozilla.com": {
+   "TXT": [
+    "v=spf1 ip4:63.245.208.0/20 ip4:203.192.141.162/32 ip4:64.213.97.194/32 ip4:64.213.68.131/32 ip4:60.234.66.18/32 ip4:89.202.203.51/32 ip4:146.82.185.165 ip4:206.15.76.125 ip6:2620:101:8000::/40 ~all"
+   ]
+  },
+  "_netblocks3.mozilla.com": {
+   "TXT": [
+    "v=spf1 ip4:173.247.198.38/32 ip4:207.126.102.129/32 ip4:206.169.237.184/32 ip4:207.218.72.65/32 ip4:118.163.10.190/32 ip4:60.234.54.74/32 ip4:206.169.237.178/32 ip4:54.240.58.224/32 ip4:54.240.58.225/32 ip4:54.240.58.226/32 ~all"
+   ]
+  },
+  "spf.fundraiseup.com": {
+   "TXT": [
+    "202309142210142gjgf5fwokyagxwm41zux4qqpsky7k3ybnkqsbic1mlkhki0he",
+    "google-site-verification=yCMV3z3BhBaINi0V033HnfTi9xkQjpIZ4DM4ywSlwUs",
+    "v=spf1 exists:%{i}._spf.sparkpostmail.com ~all",
+    "yahoo-verification-key=3FbuT+COxdPHeqY8GDS1MS5lZ+Y4R0w0MCU5RmkGdic="
+   ]
+  },
+  "_dmarc.mozilla.org": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; adkim=r; aspf=r; rua=mailto:dmarc_agg@vali.email,mailto:dmarc@mozilla.com"
+   ]
+  },
+  "mozilla.org._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mozilla.org._report._dmarc.mozilla.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "python.org": {
+   "TXT": [
+    "888acb5757da46ad83b7e341ec544c64",
+    "MS=73147F1EC0843C399CF17F586EC6B8EAF8C57961",
+    "_globalsign-domain-verification=B57sRQpmte4G4w-gavZbVNmmNsMxGp5kcL19UP2599",
+    "anthropic-domain-verification-x3xt87=cFLP3aL71pAYPZLQR7JKvRhcF",
+    "google-site-verification=9852CbTRhQ51-9gCUayPbGYqJeBle_MXLb6E4AL_qQk",
+    "google-site-verification=QALZObrGl2OVG8lWUE40uVSMCAka316yADn9ZfCU5OA",
+    "google-site-verification=dqhMiMzpbkSyEhgjGKyEOMlEg2tF0MSHD7UN-MYfD-M",
+    "google-site-verification=w3b8mU3wU6cZ8uSrj3E_5f1frPejJskDpSp_nMWJ99o",
+    "libera-1298aas",
+    "openai-domain-verification=dv-VgeNijVDgW7g56UZyGIVyKNr",
+    "status-page-domain-verification=9y2klhzbxsgk",
+    "twilio-domain-verification=1c295667813cc0aaae819ed7657818f8",
+    "v=spf1 mx ip4:188.166.95.178/32 ip6:2a03:b0c0:2:d0::71:1 include:stspg-customer.com include:_spf.google.com include:mailgun.org ~all"
+   ],
+   "MX": [
+    "50 mail.python.org"
+   ]
+  },
+  "mail.python.org": {
+   "A": [
+    "188.166.95.178"
+   ],
+   "AAAA": [
+    "2a03:b0c0:2:d0::71:1"
+   ],
+   "CNAME": null
+  },
+  "mailgun.org": {
+   "TXT": [
+    "8f7088gv5932jxw9lwwd1b6ttx2pw2ds",
+    "_8nu1z7buo055obs89jw55hkjzooc4nm",
+    "_zowlnczhs3ly3yr8wkbffswsqqbijle",
+    "bm875fk62qjqg22ls9c0hzvp69fg6v45",
+    "google-site-verification=FIGVOKZm6lQFDBJaiC2DdwvBy8TInunoGCt-1gnL4PA",
+    "v=spf1 include:_spf.mailgun.org include:_spf.eu.mailgun.org -all",
+    "yahoo-verification-key=6SqcA173NI/sqCJxeUdqWBdMhCYOvO3l8KcWWDpf0qY="
+   ]
+  },
+  "_spf.mailgun.org": {
+   "TXT": [
+    "v=spf1 include:_spf1.mailgun.org include:_spf2.mailgun.org ~all"
+   ]
+  },
+  "_spf1.mailgun.org": {
+   "TXT": [
+    "v=spf1 ip4:159.135.224.0/20 ip4:69.72.32.0/20 ip4:204.220.90.0/23 ip4:204.220.92.0/22 ip4:204.220.89.0/24 ~all"
+   ]
+  },
+  "_spf2.mailgun.org": {
+   "TXT": [
+    "v=spf1 ip4:161.38.192.0/20 ip4:143.55.224.0/21 ip4:143.55.232.0/22 ip4:159.112.240.0/20 ip4:198.244.48.0/20 ip4:204.220.168.0/21 ip4:204.220.176.0/20 ~all"
+   ]
+  },
+  "_spf.eu.mailgun.org": {
+   "TXT": [
+    "v=spf1 ip4:141.193.32.0/23 ip4:159.135.140.80/29 ip4:159.135.132.128/25 ip4:161.38.204.0/22 ip4:87.253.232.0/21 ip4:185.189.236.0/22 ip4:185.211.120.0/22 ip4:185.250.236.0/22 ip4:143.55.236.0/22 ip4:198.244.60.0/22 ip4:204.220.160.0/20 ~all"
+   ]
+  },
+  "_dmarc.python.org": {
+   "TXT": [
+    "v=DMARC1; p=none; pct=100; rua=mailto:re+shb8ybr70a3@dmarc.postmarkapp.com; sp=none; aspf=r;"
+   ]
+  },
+  "python.org._report._dmarc.dmarc.postmarkapp.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "nodejs.org": {
+   "TXT": [
+    "google-site-verification=v0MKccGKHVIlJbu0s9K45qnPGB7EBWnKzjpsd010r4E",
+    "v=spf1 include:aspmx.googlemail.com -all"
+   ],
+   "MX": [
+    "10 aspmx.l.google.com",
+    "20 alt1.aspmx.l.google.com",
+    "20 alt2.aspmx.l.google.com",
+    "30 aspmx2.googlemail.com",
+    "30 aspmx3.googlemail.com"
+   ]
+  },
+  "aspmx.googlemail.com": {
+   "TXT": [
+    "v=spf1 redirect=_spf.google.com"
+   ]
+  },
+  "_dmarc.nodejs.org": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:8034befc5d5d4365b2c2b7788459754b@dmarc-reports.cloudflare.net,mailto:build@iojs.org; ruf=mailto:build@iojs.org; sp=reject; ri=86400"
+   ]
+  },
+  "nodejs.org._report._dmarc.dmarc-reports.cloudflare.net": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "nodejs.org._report._dmarc.iojs.org": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "rust-lang.org": {
+   "TXT": [
+    "google-site-verification=5sPDiEWgNwz4LODZNThboXHYFK21EtH8gwRya6btfzM",
+    "google-site-verification=T5uHW-twUXv_Pw9S1B4i9M4U2JQJG1EbCpW2HI_sAc0",
+    "google-site-verification=V5PDGvKDI8k-vX-r3NZwMaxXmIinrv8-fPxMJleCOnE",
+    "google-site-verification=hg4qCsDEo49lKmvLXag1hk1l08hWNP9S_pmXb20BsV8",
+    "keybase-site-verification=kVWuosEqb5MkmFwpg-JvBTHmZNMPDGOVE1yWBNEBsmY",
+    "v=spf1 include:_spf.google.com include:mailgun.org include:servers.mcsv.net ~all"
+   ],
+   "MX": [
+    "10 mxa.mailgun.org",
+    "10 mxb.mailgun.org"
+   ]
+  },
+  "_dmarc.rust-lang.org": {
+   "TXT": [
+    "v=DMARC1;p=none;pct=100;rua=mailto:dmarc-rua@rust-lang.org;ruf=mailto:dmarc-rua@rust-lang.org"
+   ]
+  },
+  "mxa.mailgun.org": {
+   "CNAME": null,
+   "A": [
+    "34.36.182.139"
+   ],
+   "AAAA": []
+  },
+  "mxb.mailgun.org": {
+   "CNAME": null,
+   "A": [
+    "34.36.182.139"
+   ],
+   "AAAA": []
+  },
+  "go.dev": {
+   "TXT": [
+    "google-site-verification=eYE-BIP9BY8VZCUI_r8sJi7qjRVtxyRQSlbZmeVVlzE",
+    "google-site-verification=eqtrduRyMRS8TuoUEuYMF-u9_IDRMd1In6T6E1gTchU",
+    "google-site-verification=qvibgBDBD_1VeFXvgduqw1cmDeMpAS_qBCZCFauYduk",
+    "google-site-verification=mJdpiJi2GyNG9nz7sctCXgJnzDHzdFzfhOqTTDuMR0s",
+    "v=DMARC1; p=none; rua=mailto:golang-dmarc-reports@google.com;",
+    "google-site-verification=3oHHTSOKrjE9J8SIvyj3gUxEtDjmr5oNZ-DbB271vpM"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "_dmarc.go.dev": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "docker.com": {
+   "TXT": [
+    "MS=ms42223923",
+    "MS=ms98031138",
+    "adobe-idp-site-verification=a8d1a71d0cba44c2521bcb451d9dc708ee20d93c7b5b04791f699d128bbe6ec2",
+    "airtable-verification=7f122efe7db6b16848108e469042c39c",
+    "anthropic-domain-verification-p1ks1q=BmUzJzzDzqNXVWLXmZVoEvTr3",
+    "apple-domain-verification=S580UenDqcwy2I1X",
+    "astro-domain-verification=cljrj1fgz00hm01lvtaq65gnn",
+    "atlassian-domain-verification=I1f5bgOm9sPUEcK/2JTD6weNlWt+Wwsyo5dwvJe1fGjf9V+x3kyqxZRrl9z7ILEK",
+    "cursor-domain-verification-pkwbtp=KD6kIrkeudCadzeviiVJgEWnd",
+    "d0vcwvtyam",
+    "detectify-verification=87a64c3bf3301354588d90672bd1b74e",
+    "docker-verification=4b72827b-32c1-4fe6-a843-2256c0df8a31",
+    "docusign=aeb25cd4-f743-4efc-b6fb-b8bc5dd1d0e8",
+    "google-site-verification=4PyKLfy_lowkc_qcu-byUkmF1kxAUT7tfho7ZiP353s",
+    "google-site-verification=5e33xBJIwW1XU49IqmIYtN7yi2Iq0GNnWwN4ujn4G_M",
+    "google-site-verification=CFmV0geNs1hCxK0mBEpjWaDoNwBIiDxIRjTvt3YGRDM",
+    "google-site-verification=GjEZ_3KyjpDbmRzGdMUtqMeuXdh7HCSc8uRsPGYL-I0",
+    "google-site-verification=Nyiwo5q4kkaD5V-sEiXsW74HXyVRtKVyxYFfZuFLG7M",
+    "google-site-verification=VbuWA5NflxQMko2x9BJFIPVYrbuxHQll4UP4gZ4Fm08",
+    "google-site-verification=i6hYWAXRYCtHNnyiQAYXiy_4StkAMJQiNCfH-3olY-I",
+    "google-site-verification=rCKOZlVmB_xuu9DiT-urSmmXAEUGn5RI8PxdyCW5LJg",
+    "jamf-site-verification=jqNgc5MzMp4UnSANweyyEQ",
+    "miro-verification=116f0987438eb5a48c070e080a68e7d7b3087e5f",
+    "onetrust-domain-verification=fb12882ae6344670a7b91077bd57c0f1",
+    "openai-domain-verification=dv-tj9VEsgExQvdNl9SCOa2Awju",
+    "opine-verification=14d8ea53-d8ae-406f-93b0-76dc879d9b46",
+    "sinch-domain-verification=d8a66194-44cf-49c3-96ab-74325ad6e7be",
+    "sonatype-domain-verification=OSSRH-62474",
+    "stripe-verification=804359af3a919b4a46343227e384abdf33e10ad5bb81ea9f1d17ed4e74486ab4",
+    "v=spf1 include:_spf.google.com include:spf.tipalti.com include:_spf.salesforce.com include:mktomail.com include:mail.zendesk.com -all",
+    "zapier-domain-verification-challenge=c3e7ddaf-20bf-40ca-9374-1a917b16be06"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "spf.tipalti.com": {
+   "TXT": [
+    "v=spf1 ip4:52.73.203.75 ip4:44.193.121.189 ip4:76.223.136.223 ip4:76.223.136.224 -all"
+   ]
+  },
+  "_dmarc.docker.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; pct=100; rua=mailto:q1xwnepx@ag.dmarcian.com; ruf=mailto:q1xwnepx@fr.dmarcian.com;"
+   ]
+  },
+  "docker.com._report._dmarc.ag.dmarcian.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "kubernetes.io": {
+   "TXT": [
+    "google-site-verification=oPORCoq9XU6CmaR7G_bV00CLmEz-wLGOL7SXpeEuTt8",
+    "google-site-verification=qmfDqvHjWJBL78F9saApyW0VFRyymuSMpqMn8gtGmd0",
+    "1password-site-verification=SOZCTQ66DFFXVGPOWOHMVDIBVI",
+    "v=spf1 include:_spf.google.com mail.kubernetes.io ~all"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com"
+   ]
+  },
+  "_dmarc.kubernetes.io": {
+   "TXT": [],
+   "CNAME": null
+  },
+  "hashicorp.com": {
+   "TXT": [
+    "4q1llntlsyx25rr0ykqlrwt34bkljldd",
+    "_fubw7exs49fefknw2tzn3w71mwj2imh",
+    "_github-pages-challenge-BluBracket=ad3bf6eede348819ef0b382e7650b2",
+    "_github-pages-challenge-HashiCorp-Partner-Lab=4b50ed39283fa61288d1059dc19201",
+    "_github-pages-challenge-cdkt=5299fae16656b363747ab7741d31c5",
+    "_github-pages-challenge-hashicorp-cs=57c077863bdb5f28b3b214ed580042",
+    "_github-pages-challenge-hashicorp-customers=b82e448c16223b02faf508f6da8fc9",
+    "_github-pages-challenge-hashicorp-data-eng=4d5f8b1ca3bbe732aa2decb46c09d4",
+    "_github-pages-challenge-hashicorp-demoapp=364acf6aca7307f3d19659d1d799b3",
+    "_github-pages-challenge-hashicorp-education=8526f426d669537f33525c3a8f6604",
+    "_github-pages-challenge-hashicorp-forge=d44c8636084d0e6e695c58c1f79199",
+    "_github-pages-challenge-hashicorp-guides=5b7ecd1d03c4362179fb5cc3836bfc",
+    "_github-pages-challenge-hashicorp-interviews=13478107787ddb298c3ae3195ccc30",
+    "_github-pages-challenge-hashicorp-labs=dd2bae0e5f3d9fb98bfbd2dbd41b9e",
+    "_github-pages-challenge-hashicorp-modules=c9b4cdf893e3598e272c57f919c607",
+    "_github-pages-challenge-hashicorp-publicsector=1b76f9464a4f9c3387b20092bcea49",
+    "_github-pages-challenge-hashicorp-releng-dev=a3bbc02d9ed35dc79656d6044670db",
+    "_github-pages-challenge-hashicorp-rresearch=1fdb0c49106c84cf0045982e62dc3b",
+    "_github-pages-challenge-hashicorp-sa=f31347611ef2c23f6f56663c88c6e4",
+    "_github-pages-challenge-hashicorp-sandbox=edaf604a7b928ef4b87692007ff5f6",
+    "_github-pages-challenge-hashicorp-se=6acf06b4c41adb8f7324d2e5620ec3",
+    "_github-pages-challenge-hashicorp-services=f1d24093fea21960c1031174b1bfe6",
+    "_github-pages-challenge-hashicorp-solutions=76eca3788cfbe50d24b9b8f6fbfc8b",
+    "_github-pages-challenge-hashicorp-support=cb1c93b1b32f37e540ad361aa48097",
+    "_github-pages-challenge-hashicorp-validated-designs=313ac32e60617630e75ed3696449e4",
+    "_github-pages-challenge-hashicorp=fccc0760dd7b5d08d194ef2ba9aa63",
+    "_github-pages-challenge-hc-fto=62057690e0cd23c5a2722766f37739",
+    "_github-pages-challenge-terraform-providers=7a6f0c82f614b68c2a3190be25bc3d",
+    "_github-pages-challenge-tf-cloud-infra=2900747efc5700b9d96a89e66c83a5",
+    "_github-pages-challenge-waypoint-template-playground=a02e77454b02058b7f626d8b28e546",
+    "_globalsign-domain-verification=O81xyb7YxpdGeHWkniit_VBT4vTXz9__NFrNMoTwFg",
+    "_globalsign-domain-verification=UM4A05pwtb0SL126krWaUlMbDg-AMbT4De6eIvB882",
+    "_globalsign-domain-verification=xfkrv3yRwA5GGm0E4l5RlcNKTqVD8KAYsYdCYTBMF0",
+    "_posthog-challenge.hashicorp.com.=SxWE2SrAoxDUvWnNwBqXiVG4FdMOqIuvuv48KhfXQE0",
+    "adobe-idp-site-verification=6947fd55a08f95e30e6953ecf8cc38de52bd746b5cc3581918c912bd26a35acb",
+    "airtable-verification=13d115edbef6c60ccfc807a70ec6c1b4",
+    "apple-domain-verification=zz2Uje3b6rYgGQ3F",
+    "astro-domain-verification=cmacntjey1iuc01munnvj5bro",
+    "atlassian-domain-verification=a32Aj0uoXQRh6QseDFFrlufYlkbeSdok7az3sY0DQNVXpW1Iqj8zlsuXFZgHMojH",
+    "atlassian-domain-verification=aNjYmr3N4czVAtGaMUXXbf5Gu60KKTwRkbtqZhy8x57lP9yTn8DL1cNdTk0uaqTg",
+    "atlassian-domain-verification=hjZIzSTOdPGLnwaLg3CGthCkGBGgIoOygQs1L5c2mJgylh9TvD1ZJ6Dai4SucXA2",
+    "canva-site-verification=eBmginVdrQljvs5pOy53SQ",
+    "cisco-ci-domain-verification=8c681b52c103803ec4a49bda5674f0470fc3cf079c57dd6417956d7da310cfe",
+    "docker-verification=164acd83-55d4-4485-b80b-8a201fd71bef",
+    "docusign=ab075503-d729-494d-b358-dd5a103eeed8",
+    "dropbox-domain-verification=xour9bnld4z0",
+    "figma-domain-verification=0562ff821772712df8077f64532f2152a119a57bbe0509545580cf64b6701b31-1763158099",
+    "google-site-verification=OeBIhoacs3w7inQbhfmv0SvIs4BUx_7VfsFkLW0AHo0",
+    "google-site-verification=ebjJtOJAYa6-SSFPsOtGpOKabHFyP0egxwnOOwcn2O0",
+    "hcp-domain-verification=e2933d84d830febc8286128634e4e324de126af80acdeb2cf6c9c77912e46d15",
+    "keybase-site-verification=a-iv8bbkw3LgvmnT-p1jJ7Com9O-5GrOyFClq2-0iRQ",
+    "loom-site-verification=a17b3b05c4444705889b5c80d7ee65f3",
+    "next.whimsical=91ad5e891d7cc2aa5277f6eea3a4d2617b0478e1",
+    "parallels-domain-verification=036336c4fc2c48ff910c492058ea0e3d9b1ee95b98c74c5ea3b34e9c41a37eff",
+    "pendo-domain-verification=d8a64c2e-be64-40cd-b316-0471c5248d71",
+    "stripe-verification=0aae43341f46cf0e0d658cfb422cc86e1cf726e26a41dd556dbb2a3ccb05b9a1",
+    "stripe-verification=23f7a28e3bf62723cc5bc358d4727aed3a812563072f98b0b3a8f89e6b4d41b0",
+    "stripe-verification=31770d767d9a6be57dda32216de33975d3adbf1b61ee2a7ca9fd1ffe6c05e261",
+    "stripe-verification=5b89388370e6da5fe3bb2167181252d2a23c863baa507f9c2eed832a4581f416",
+    "stripe-verification=5f3dafbc3ff5d03e4bb75e592404cab8a90d0fb179f82879b7cc7de6d4ad24c4",
+    "stripe-verification=6A05C61E4FB31E13F89EC67BFA1E57DA84E244D5DAB02B03CA944FB37A1F9B84",
+    "stripe-verification=84fe8d309b7dd1df3d37aa7d465c532e42848e91cf508f5223fc0a5b6bca8de4",
+    "stripe-verification=c1d753adb45db69fefb7ee48fca18b54549f934d81f8df609f4d43860164e3a6",
+    "stripe-verification=cb04195f188cdb76dbd1505b3e785befe139807044ef4bc33bc27f35bbe15a6c",
+    "stripe-verification=e147ae293be5a537ce1d9513da2b45cd007a15fae5a465f2223dd02bb05a2e0f",
+    "stripe-verification=ead49779a29672c54c609862c564c324d97f6b025539d34cb3b7f8756dcd86e6",
+    "stripe-verification=f315ed792249176e62f6c95675dcb7fc1917b73f284302fa9773f8b3a7743872",
+    "stripe-verification=f4d5d6cf94842745bf9db34d2d8dcd6d62afe5ff9b3836c647adfdbea9aeb8ef",
+    "twilio-domain-verification=86bef7b88d139f95d2d4768794b343d2",
+    "v=spf1 include:hashicorp.com._nspf.vali.email include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email include:_spf.hashicorp.com ~all",
+    "zapier-domain-verification-challenge=8ff3c931-eec6-481f-b26e-0c3a11076a29"
+   ],
+   "MX": [
+    "5 mx0a-001b2d05.pphosted.com",
+    "5 mx0b-001b2d05.pphosted.com"
+   ]
+  },
+  "hashicorp.com._nspf.vali.email": {
+   "TXT": [
+    "v=spf1 -all"
+   ]
+  },
+  "_spf.hashicorp.com": {
+   "TXT": [
+    "v=spf1 -all"
+   ]
+  },
+  "_dmarc.hashicorp.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; ruf=mailto:team-corpsec@hashicorp.com"
+   ]
+  },
+  "hashicorp.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx0a-001b2d05.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.161.114"
+   ],
+   "AAAA": []
+  },
+  "mx0b-001b2d05.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.172.48"
+   ],
+   "AAAA": []
+  },
+  "mongodb.com": {
+   "TXT": [
+    "1password-site-verification=7LBJAFJGQVF67OTR3TS3VVIQ2I",
+    "1password-site-verification=VA2TUKKDPVDXBIFWIS2RTCJAGA",
+    "MS=4CA8CA205115A2802524B6229479E81155C7B144",
+    "_0ragxkttc77tc5hwslhv0lzbwf9sfe9",
+    "_3dtlxy8j56nnfg14urqzh84dqb8f8iv",
+    "_globalsign-domain-verification=BahbT-Pu-HaLP9bBimZ0MGe-4CPc4Z_MXqKNUajBmF",
+    "_globalsign-domain-verification=eoEm4eIVawgCAi8WJocwgs97Q4gCe0777TT7zqoOtu",
+    "adobe-idp-site-verification=7e49cd3f28a1fb6739adb46fc0d29c0f8f859b72d54064ef4149961c515b21ca",
+    "adobe-sign-verification=3f1248c7698bca493febd6f5a735253e",
+    "anthropic-domain-verification-tf2qg0=0NDSvXG7c27ZeroJKUM7BNTck",
+    "apple-domain-verification=tNOOw2iPl2LUfcMu",
+    "atlassian-domain-verification=5lWCtlSDbmHGBCWNRa0buLQdsVorZW1J7NFasVSNmaUN/yNKp9GJ/ZpIEoxyclot",
+    "atlassian-domain-verification=jjck5dvAj6VthEJajeDaIZJGREpgUciBajpzmCrOC2kX7O6eoeEoBX8ZkCdSATYY",
+    "box-domain-verification=55eb0bc00b129ed2970b4d3c5f755831c056e1b6b0740fa10c3528104285d18a",
+    "cisco-ci-domain-verification=1b3023202cc0b31aa5939adc27eae7212a7c7dfa42ecc98dfd0f381c384a503f",
+    "cursor-domain-verification-cfnbr3=0IapLrYkBUN6XM3QNT2vS4guB",
+    "docker-verification=83b08d26-b419-4ad2-bbf5-6642a9c58bd9",
+    "fastly-domain-delegation-B786i7h8o9786I78ho09786FDR7Cvgjhk-2024/09/04",
+    "fastly-domain-delegation-r6zgE6qXzBYA6fY4S0ku-336644-20210119",
+    "gc-ai-domain-verification-2qc1ya=1xaTzpixB76ktn9CN16zvYm5b",
+    "google-site-verification=0f3EXvJUvQ3H7ylgRB7X3nBSEntiwzVFKMfzcNsngUI",
+    "google-site-verification=562vGo4DqMUVmuvOAcCgqaFCY00wasgjDTLy4KB8vPA",
+    "google-site-verification=8nKw09t6kqtmo-syWEsejuM0xpNaowHAzIYt-z1x3tw",
+    "google-site-verification=ATOZv4ZhgEMEB4gvomWkM_EKbEnqsQz7hSVnjYm3W5I",
+    "google-site-verification=HrlMCZusdWpxviJtgBQgfALccbHyTu_m1t0OYxXfBDo",
+    "google-site-verification=SvmqGQerYRQUsIJxQw6p_cBN6oarDd5eb-yuYaifGxM",
+    "google-site-verification=Vsgbzf-MCnquFOd4oZBWtjHSzO3XY77ek5S7i3FMAMg",
+    "google-site-verification=YjY-vTvjk-58H0VwaHXUHrtr6gKgc0wIU1V61Qg2hYE",
+    "google-site-verification=rUNGIOiX1yMv9Pn9vZgn9vzLt_parHbOq9J7z7B9I9Y",
+    "h1-domain-verification=jJ5AyTFx2Rx8wFXachJe9WWNTThNHdwJag4rjzwa6qoCmJM8",
+    "hcp-domain-verification=eb05656015eeb95be17fce3f277f7ea23864e1f8bf1394a34c0744d49963c858",
+    "hfdd82dys1cxnrpmvkj5fbdqdnxtcd30",
+    "hj-ownership=7FLwwv83eh7TVJu",
+    "hj-ownership=FXi7nSi9V6pghnW",
+    "jamf-site-verification=Y54uJo10H5oL1Rrqe8em0Q",
+    "knowbe4-site-verification=9a9a209d4202465d4bf7d6ce836f106a",
+    "meltwater_sso_20210421_T3-5315",
+    "miro-verification=da61ff1c05dc48f901de87b0f36c23312aaf3f7f",
+    "mixpanel-domain-verify=daa04a63-bf99-4c43-986f-16723a114423",
+    "mongodb-site-verification=qWyknYU0UELSW9BRHsMDER32Jxko0J2L",
+    "netlify-domain-verification=310624",
+    "onetrust-domain-verification=3286c0d285224075a7ffbacad125e02a",
+    "openai-domain-verification=dv-coIzMUrqJjndZfF2eNVxDcTk",
+    "paloaltonetworks-site-verification=3e42e1a9e5f222476bfa7e2960beb2ac42285a9713b4d62446b61826de4faae0",
+    "smartsheet-site-validation=yeajQBNXMt9teGC8JYEGXTtS87UhbaB2",
+    "stripe-verification=35be7ed98dade87dc28b55fcdc21230c86399013d4c4098e6d95698b5cc07e5c",
+    "stripe-verification=5A69234D984D152B400480EFFE4C26FCC93F4AD666FDC9B1D36F960DE567192A",
+    "stripe-verification=6d2ac874436248aa663c1d44801f7f2c1d036bff74ec6c2756069651013cbae5",
+    "stripe-verification=7134b106ff8f884bf66f3b73862433bcbf35891599b2a3433f83e288ff542077",
+    "stripe-verification=7a201a06f242afc951e529da65b2780fdcc738010d75f835ce9dc1ea5074fb78",
+    "stripe-verification=83f31955cb78c08fd120241a0e5cd78804f8ab1948ed9c54bf089fa101e36160",
+    "stripe-verification=930a6043d62002295bc26665767006c55db27c4552a596d3ee5e3cd13de67d9c",
+    "stripe-verification=a01cdcb0cc84e6786d1bd68bad7ed6d54908a9888215b406fa9e20251ec28a2d",
+    "stripe-verification=c8842b6e2c46106c2194def809035717df5705c5fa9d204924a2f6f97b548f1f",
+    "stripe-verification=cba14c9dca9c8c6b9f0ace0d5bc98b7bf5dd65448b9d2ef73cf695a13b089ec3",
+    "stripe-verification=eae03c5b0c4d5950e779400cf7dd8ca8949b1bd1ea48192233bd0c1417af0fef",
+    "successfactors-site-verification=NDZlMDhkYzMzM2EzYTMxZjkzMGU1OGQzZTZjNjhjZmEwYjVmNWQzODBiOWFmYTgzYTQ1ZTE3NWYxZGE0NjU1OQ==",
+    "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email -all",
+    "vercel-domain-verification-a65ce8=utdxnLc9CaguzLudF4KfOlJnA",
+    "warpstream-verification=K3cowuStVHhJuQzcqKzW6Q==",
+    "wrike-verification=MzY5MjcwNTo5NDRjZGYxZjIwYjY3NjVhMmY0YWUxZmQxY2Q5Njg0M2Y5ZmEyZGFmYmYxOTU3YmI3OWNkYjMyNzAxOTdkYWMy"
+   ],
+   "MX": [
+    "10 aspmx.l.google.com",
+    "20 alt1.aspmx.l.google.com",
+    "20 alt2.aspmx.l.google.com",
+    "30 aspmx2.googlemail.com",
+    "30 aspmx3.googlemail.com"
+   ]
+  },
+  "_dmarc.mongodb.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email,mailto:dmarc_reports@mongodb.com; ruf=mailto:1eed4417@forensics.dmarc-report.com,mailto:dmarc_reports@mongodb.com"
+   ]
+  },
+  "mongodb.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "redis.io": {
+   "TXT": [
+    "google-site-verification=CqirQrRGkRr0jHO2CqJ1g3ZLKKfS79vSkGgoWQOpp-Q",
+    "v=spf1 include:_spf.google.com include:us._netblocks.mimecast.com include:mktomail.com -all"
+   ],
+   "MX": [
+    "10 us-smtp-inbound-1.mimecast.com",
+    "10 us-smtp-inbound-2.mimecast.com"
+   ]
+  },
+  "us._netblocks.mimecast.com": {
+   "TXT": [
+    "v=spf1 ip4:207.211.31.0/25 ip4:205.139.110.0/24 ip4:216.205.24.0/24 ip4:170.10.129.0/24 ip4:63.128.21.0/24 ip4:170.10.133.0/24 ip4:185.58.84.93/32 ip4:207.211.41.113/32 ip4:207.211.30.64/26 ip4:207.211.30.128/25 ip4:216.145.221.0/24 ip4:170.10.128.0/24 ip4:170.10.132.56/29 ip4:170.10.132.64/29 ~all"
+   ]
+  },
+  "_dmarc.redis.io": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:097fbda2@mxtoolbox.dmarc-report.com; ruf=mailto:097fbda2@forensics.dmarc-report.com; adkim=r; aspf=r; fo=1"
+   ]
+  },
+  "redis.io._report._dmarc.mxtoolbox.dmarc-report.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "us-smtp-inbound-1.mimecast.com": {
+   "CNAME": null,
+   "A": [
+    "170.10.128.242",
+    "170.10.132.141",
+    "170.10.132.242",
+    "170.10.132.221",
+    "170.10.128.221",
+    "170.10.128.141"
+   ],
+   "AAAA": []
+  },
+  "us-smtp-inbound-2.mimecast.com": {
+   "CNAME": null,
+   "A": [
+    "170.10.132.141",
+    "170.10.128.242",
+    "170.10.128.221",
+    "170.10.128.141",
+    "170.10.132.242",
+    "170.10.132.221"
+   ],
+   "AAAA": []
+  },
+  "postgresql.org": {
+   "TXT": [
+    "libera-BVY4G2rs94vmQBA94rNesqCh",
+    "v=spf1 include:_spf.postgresql.org ~all",
+    "google-site-verification=aJB1lOnlG5TA0HgpZU-iKIQD6qPMWqUnkzanzern8eU"
+   ],
+   "MX": [
+    "10 magus.postgresql.org",
+    "10 makus.postgresql.org"
+   ]
+  },
+  "_spf.postgresql.org": {
+   "TXT": [
+    "v=spf1 include:_v4_spf.postgresql.org include:_v6_spf.postgresql.org include:_v4_1_spf.postgresql.org include:_v6_1_spf.postgresql.org ip4:195.192.211.73 ip6:2a02:16a8:dc:b0c::73 ?all"
+   ]
+  },
+  "_v4_spf.postgresql.org": {
+   "TXT": [
+    "v=spf1 ip4:217.196.149.56 ip4:35.162.239.149 ip4:72.32.157.211 ip4:72.32.157.212 ip4:72.32.157.227 ip4:72.32.157.229 ip4:72.32.157.248 ip4:87.238.57.229 ?all"
+   ]
+  },
+  "_v6_spf.postgresql.org": {
+   "TXT": [
+    "v=spf1 ip6:2001:4800:3e1:1::211 ip6:2001:4800:3e1:1::212 ip6:2001:4800:3e1:1::227 ip6:2001:4800:3e1:1::229 ip6:2001:4800:3e1:1::248 ip6:2600:1f14:aa3:2401:72a5:4c9:e73d:b2f6 ip6:2a02:16a8:dc51::56 ip6:2a02:c0:301:0:ffff::29 ?all"
+   ]
+  },
+  "_v4_1_spf.postgresql.org": {
+   "TXT": [
+    "v=spf1 ip4:217.196.149.52 ip4:72.32.157.243 ip4:87.238.57.231 ?all"
+   ]
+  },
+  "_v6_1_spf.postgresql.org": {
+   "TXT": [
+    "v=spf1 ip6:2001:4800:3e1:1::243 ip6:2a02:16a8:dc51::52 ip6:2a02:c0:301:0:ffff::31 ?all"
+   ]
+  },
+  "_dmarc.postgresql.org": {
+   "TXT": [
+    "v=DMARC1; p=none; ruf=mailto:dmarc@postgresql.org; fo=1; adkim=r; aspf=r; rf=afrf; ri=86400"
+   ]
+  },
+  "magus.postgresql.org": {
+   "CNAME": null,
+   "A": [
+    "87.238.57.229"
+   ],
+   "AAAA": [
+    "2a02:c0:301:0:ffff::29"
+   ]
+  },
+  "makus.postgresql.org": {
+   "CNAME": null,
+   "A": [
+    "72.32.157.229"
+   ],
+   "AAAA": [
+    "2001:4800:3e1:1::229"
+   ]
+  },
+  "mysql.com": {
+   "TXT": [],
+   "CNAME": null,
+   "MX": [
+    "10 mxb-00069f01.gslb.pphosted.com",
+    "10 mxa-00069f01.gslb.pphosted.com"
+   ]
+  },
+  "_dmarc.mysql.com": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com; fo=1"
+   ]
+  },
+  "mysql.com._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mxb-00069f01.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.177.26"
+   ],
+   "AAAA": []
+  },
+  "mxa-00069f01.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "205.220.165.26"
+   ],
+   "AAAA": []
+  },
+  "oracle.com": {
+   "TXT": [
+    "webexdomainverification.JRGF=35895e43-87ca-4bdf-8feb-b7a0e22694f3",
+    "webexdomainverification.=1f146848-946a-45a1-b021-4b3d4ef924d6",
+    "MS=ms68450787",
+    "ciscocidomainverification=1864e14e0478e40197a9f4b07e52f6add508db236b82a10b6aa2df2eac6fe75b",
+    "zoom-domain-verification=31c4caad-f2b3-4ef8-8d92-26df2e836f3e",
+    "amazonses:WiyIwuGeeSNOIz7rqmlfP1MfDGCQFLMv4MgUsvcUTWE=",
+    " _4tbszkg4ufy8su1xuke2bq2zfmzx3mm",
+    "webexdomainverification.=bbd0294a-bc53-46f4-b21c-8dfab1cb7666",
+    "webexdomainverification.=04ce0c34-7d39-41dd-a3ba-627a30cd205c",
+    "webexdomainverification.=a3652afd-f531-4076-9a45-1e184df3a2d6",
+    "yandex-verification: 4f894a8e737184e9",
+    "paloaltonetworks-site-verification=8759980204930d68307e4387f6b7db958dec60048cc1053aa8f0a7396916c491",
+    "webexdomainverification.=e86664eb-38ad-46f7-aa1a-60203dfca9a0",
+    "webexdomainverification.=d3071182-7ce2-4cb6-b315-90e9b7f866dc",
+    "webexdomainverification.=6d066ca0-8f37-48c6-8a96-1909343f9c23",
+    "adobe-idp-site-verification=897d22d1-bca0-4449-90a4-1ac86c506dcd",
+    "zoom-domain-verification = 31c4caad-f2b3-4ef8-8d92-26df2e836f3e",
+    "webexdomainverification.JRJC=6ac35490-0c1a-4729-b3fc-78a568159417",
+    "webexdomainverification.=d729667e-36b8-4d4a-bbb7-0f3069025573",
+    "MS=ms56590334",
+    "webexdomainverification.=21e2aa9c-745f-4388-a31f-eac4f6c16444",
+    "amazonses:w4vl+NQAMony+agN9mt8H5MV4isrTCU3iFGSFSmgs7E=",
+    "webexdomainverification.=603d007e-3304-48a2-b9bc-c8d22b669304",
+    "webexdomainverification.JIOB=3bc19d00-8f37-45bd-9799-e8ffa9c77306",
+    "docusign=2be17354-8326-4a61-8700-8276a284f7f8",
+    "webexdomainverification.LSOJ=4b3a4ca8-7b0a-4bbc-8816-686e1bb4ddf7",
+    "v=spf1 include:spf_s.oracle.com include:spf_r.oracle.com include:spf_c.oraclecloud.com include:spf_x.oracle.com include:spf_z.oracle.com include:stspg-customer.com ~all",
+    "atlassian-domain-verification=/BVuJLUpPMRLrS06A3MaWfbvKaFBD8r5JgWPHttssbNrJG/u/DnJphaeAo7wT/M2",
+    "atlassian-domain-verification=dKssjBiaoCdxRMWHZE/bBDYu4Wh4oJ6P6tJ/jxDKM37grHev0Qa5eWhnuAi1lJfJ",
+    "webexdomainverification.HO6U=eeb397a4-2b0c-4475-ae07-56dfc4507757",
+    "webexdomainverification.F00R=81ccb499-274a-447d-a54a-934bb0dafec4",
+    "google-site-verification=Tpoo3Bhw4cI4JjPp4v2RZz3JzSNkYg98yPwOLanQ2gI",
+    "anthropic-domain-verification-f69hf4=EP3M2VJ8RvglBNY3ipKf1ChUb",
+    "webexdomainverification.=cfeaa219-cb2c-458e-baea-d24703ba2355",
+    "amazonses:bGS07pWw+FmfvUu4KgJNzF1GIZqr8BJrrqcw7NtMJlI=",
+    "5mqsjfm8mpy57x4xwfs8dbfrgx14vhs5",
+    "docusign=061e3d77-6c9b-4908-afd2-b2f02c39ecf2",
+    "webexdomainverification.JM3I=c1caad11-9eb5-4c76-877d-06dcfcb95db3",
+    "google-site-verification=IwkBNLXsgiyZ9wUuXa1-PynELZFJlYOduHp7uPcTfdo",
+    "atlassian-domain-verification=1Oromr6nviNhRSPQouu6eUUWlzUzqZt/84xNgWEunEkHEvAK1oY0i9GaHlO7MPi4",
+    "amazonses:rJLKgYvappkvPl76X7w/Eeq6Qdk9AorogfUGE0NB0G8=",
+    "webexdomainverification.=5c0fd5af-2fff-48d7-a138-10711dd460bb",
+    "webexdomainverification.LSOE=4e1c3c86-abf0-4902-8a84-b34420ef075c",
+    "google-site-verification=RzPlMxOfod0eiMchm-MP3BhdhPgDHzL2mE_mAD91IWg",
+    "webexdomainverification.=2f927290-1d5f-4df2-b1bb-bbb71bea85a9",
+    "cloudhealth=647661d7-af1e-4696-88b6-eed192d10e56",
+    "google-site-verification=wXL-gAW01OVDMhb-6YPCh4XxwPBIXfGhGDcQhLSzd-k",
+    "atlassian-domain-verification=xpCgyo81RlS8Nywge8zAU0pqo89fXgqXNsCp9VVSIxP2j0Z9sthcjZbygEUlocRy"
+   ],
+   "MX": [
+    "20 mxa-00069f01.gslb.pphosted.com",
+    "20 mxb-00069f01.gslb.pphosted.com"
+   ]
+  },
+  "spf_s.oracle.com": {
+   "TXT": [
+    "v=spf1 include:spf_p.oracle.com ip4:70.60.37.192/26 ip4:142.0.162.53 ip4:142.0.162.54 ip4:142.0.162.55 ip4:66.48.80.30 ip4:209.167.231.42 ip4:216.245.190.209 ip4:65.79.172.1 ip4:69.164.84.65 ip4:216.83.170.188 ip4:80.78.8.50 -all"
+   ]
+  },
+  "spf_p.oracle.com": {
+   "TXT": [
+    "v=spf1 ip4:205.220.161.197 ip4:205.220.173.197 ip4:205.220.177.32 ip4:205.220.165.32 -all"
+   ]
+  },
+  "spf_r.oracle.com": {
+   "TXT": [
+    "v=spf1 ip4:216.136.162.64/26 ip4:74.117.203.64/26 ip4:74.117.201.64/26 ip4:208.72.90.64/26 ip4:208.72.94.64/26 ip4:205.223.81.64/26 ip4:205.223.83.64/26 ip4:205.223.87.64/26 ip4:205.223.85.64/26 ip4:208.117.49.186/32 -all"
+   ]
+  },
+  "spf_x.oracle.com": {
+   "TXT": [
+    "v=spf1 ip4:192.44.184.16/29 ip4:201.59.137.240/29 ip4:142.47.133.144/30 ip4:195.238.4.0/22 include:spf.mandrillapp.com ip4:202.248.100.192/29 ip4:202.248.213.16/29 ip4:192.25.218.32/29 -all"
+   ]
+  },
+  "spf_z.oracle.com": {
+   "TXT": [
+    "v=spf1 ip4:168.97.122.30 ip4:168.97.122.31 ip4:195.200.255.124 ip4:202.3.8.210 ip4:202.218.127.252 ip4:210.225.90.253 ip4:193.191.216.82 ip4:66.45.118.65 -all"
+   ]
+  },
+  "_dmarc.oracle.com": {
+   "TXT": [
+    "v=DMARC1;p=reject;rua=mailto:dmarc_rua@emaildefense.proofpoint.com;ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;fo=1"
+   ]
+  },
+  "oracle.com._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "ibm.com": {
+   "TXT": [
+    "MS=ms61389031",
+    "00D3h000004YkeYEAS",
+    "00d00000000hedieay",
+    "00d50000000c9mweay",
+    "00df40000004784eaa",
+    "40a21f5affe343c6b37e0a5af80dcd93",
+    "yandex-verification: 5f458b477256c50c",
+    "_github-challenge-ibm.ibm.com=2613e984bc",
+    "apple-domain-verification=M3o953J0rN1B0P2a",
+    "google-gws-recovery-domain-verification=42135076",
+    "google-gws-recovery-domain-verification=48225137",
+    "amazonses:79ShwQazteb+WkCt8e297sAC2mwZVRditsrzaoxiHjU=",
+    "docker-verification=7c4d4e40-e7ee-4183-94c2-db97d0873269",
+    "docker-verification=846278f4-7e2c-4586-ae26-e1a9f0f0aecd",
+    "mongodb-site-verification=3d0wR0KvanH3yTbll0sXEJ0QGBQffOkv",
+    "mongodb-site-verification=gEevYaKFpagtLmrYxomtpE2QmYwnd29i",
+    "smartsheet-site-validation=I-lI3gCPdvKbKQ6KTki96Ream6Yjs1gU",
+    "onetrust-domain-verification=e7e09cedfb9b4ff386f1274e4c214d55",
+    "adobe-idp-site-verification=5f8adca7-512f-44e1-a5b2-b62c5e3763f2",
+    "google-site-verification=I-empodMpM7n5Px1doUgIaOKHKeIMXXf6k8Ea5ENyO4",
+    "google-site-verification=Jck8mLbYYfCnrmi_nRy4MG2fbUN3UGhC29KdspGLd9Y",
+    "google-site-verification=aH5jG_abrxRKeKZKOrX9CuXlXdFSCQxVkmAVoYwzNcc",
+    "google-site-verification=tzdngH5fWH-k8uQoDVovOFJQZTwaGtDOP6S2cQlOvCs",
+    "h1-domain-verification=m9jGKLYa5hDdU5AHUfK9jrBmWVhx3h9t9ztfDFMaxZfgChvk",
+    "intersight=cfe6f48b59e7428442b9aab04765ca0953e01c480a685ca5cf6939ef9e505532",
+    "Dynatrace-site-verification=76b6b299-fe43-4f31-889b-a8a467193478__8q74sg9dg5udjppn95utrb8bct",
+    "atlassian-domain-verification=WAjTH82C5Zx475WLKAA2nrdlsoA/kN0ej9igrLrED4h15KMHPOm+A5H3GndKAxDC",
+    "atlassian-domain-verification=a32Aj0uoXQRh6QseDFFrlufYlkbeSdok7az3sY0DQNVXpW1Iqj8zlsuXFZgHMojH",
+    "DomainVerification=CYICZMSWT62KDTQWZ1YCKKU763NN36BQJ4TD5BV606K3FLDUR3UOJE58E30FTIVL",
+    "mongodb-site-verification=Gcqpap80hVonXfV2VnYC6AlEr2Z9vvf3",
+    "ms-domain-verification=1adbc779-89ce-47cf-8167-c4e4a3b4a6aa",
+    "figma-domain-verification=6db9259c4472f3e5ba44c7ae284b4f4b8aa0268c0797659a5e1a28ccfe912ddf-1741206863",
+    "atlassian-domain-verification=79ZnqmRPyDwm6b99GAF3ymzBmjtRZU9oCfgMwVMAUGlrPPenDc6esgO62jafAXUI",
+    "intersight=1439768961d2f6d736c38b947d235947681cd817abea13eab3daee9ecbdc6c3d",
+    "asv=e8bb80eeac60e62a4dd07f03d1d36829",
+    "_analyst_ng_validation=f6702989-83f3-42b8-be39-19cf8f1c33f5",
+    "ms-domain-verification=bedcd06e-7e1c-4906-9b6a-b4a1095fa4ed",
+    "smartsheet-site-validation=TaCpXPZ-qFfOgfHXuMrfF8_d6GZjICNl",
+    "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com -all",
+    "jamf-site-verification=CN4bHigc1ZnD6ZQX_2c6XQ",
+    "anthropic-domain-verification-ym2t7s=RPDdVAMpzgbooX0kxhqstuM2D",
+    "atlassian-sending-domain-verification=79afa9af-6e0f-47e6-b636-2786f8772f66",
+    "00D10000000biEb=1TBQ80000000b2n",
+    "figma-domain-verification=b8b3862b529816383e0e7ec9ad2757f8f7b4a0f4da290136796f1aa36d558841-1785230801",
+    "wework-site-verification=hhWLSbG4qiaKhsXU",
+    "google-site-verification=ewe2QcP5aMj3DKuSfxscZME5wip4EpoTxCXPNvr0-J0",
+    "facebook-domain-verification=7w4exj2revwpv5u708s6bji5j6tswy",
+    "coursera-domain-verification=bz3rkMKt9OsiG09FQT5PlvATkPnm2HJINXArQXYjHweyVbQJXYe2rn0zSAd39gMi",
+    "figma-domain-verification=bd98b636892b35b24256b111b9ab2d2221541cb27c1f3d0e5435fdbf22fdcc6c-1790738651",
+    "verification_token=xVF82aSJI1ni919jo4Ill3F3o",
+    "5190e375-225b-42d1-9be8-1b16f1f3079a",
+    "censys-domain-verification=H4knJFzuLTu44UN2p0MyYUbqqF0CdUaUoVu9coXSnAvD"
+   ],
+   "MX": [
+    "5 mx0a-001b2d05.pphosted.com",
+    "5 mx0b-001b2d05.pphosted.com"
+   ]
+  },
+  "_dmarc.ibm.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; sp=none; fo=1; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com"
+   ]
+  },
+  "ibm.com._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "intel.com": {
+   "TXT": [
+    "google-site-verification=_BVjdlNMi517YkaWfQ8SOCUxjGyrK4X4tkMeCqieedQ",
+    "00D8c000006KOns=1TBWQ000000023R",
+    "00D2D000000E9ZK=1TBWA0000004VGX",
+    "I+FotdhF45rEb5bSOZyqcRNYMIuqDOEcWLtvZ8cb5RKf4p2v+6laazMU1bT8dq88ia98W9aUKYirlD7+tv0Z/A==",
+    "00D4B0000009zrY=1TBdh00000007JF",
+    "00D7h000000HD25=1TBWL00000005Az",
+    "00DC00000016oM2=1TBcw00000001wz",
+    "teamviewer-sso-verification=c0fca594575d4ae58cb4d02d7ede2b3e",
+    "docusign=ff4d259b-5b2b-4dc7-84e5-34dc2c13e83e",
+    "google-site-verification=pv06NhezCJEfqLpFMO8YKqC6Ye1q85TiFq_S5qUUdxE",
+    "00D8C0000008hms=1TBDZ0000000022",
+    "00DcV000002z2LV=1TBcV00000005XZ",
+    "00D2f0000008gWF=1TBgP0000000Ac5",
+    "00DWJ000008Mljd=1TBWJ0000000Di1",
+    "cursor-domain-verification-5h3fn5=uPEBnPX0FRt8elKd8xtpotTsg",
+    "onetrust-domain-verification=ee0aec8e25a047c185d8fff907e052c2",
+    "docker-verification=ce0bc02e-16dd-47c2-bb3e-7f6d680dcd47",
+    "00Dj0000001tZRR=1TBa6000000012X",
+    "apple-domain-verification=OAQrNBk5trF8X7H3",
+    "00DU0000000YT3c=1TBVz00000001CD",
+    "00D2i0000000pFZ=1TBdh000000079Z",
+    "Dynatrace-site-verification=03bc0e9d-4899-45bc-8fb6-963829cd5cf1__m1rmdc12bet67grogkur4kat1r",
+    "00DVB0000075KEz=1TBVB00000009Un",
+    "google-site-verification=HZCQBwMXW2bQcmIUCMcxovy1yMxkEcu1mGA2spyLARo",
+    "atlassian-domain-verification=ZOexs0awZv94sBIlIBoxjhW8lXHZ24atEWqaXZtHXJyUNyrJRFD2TUyajwtz1pL1",
+    "00D3F0000000Nmr=1TBRu0000000dEH",
+    "00DRL00000KHFn7=1TBRL0000000K1x",
+    "00D2f0000000uGy=1TBOt0000000T21",
+    "00D3k000000ub4r=1TBQQ00000001ov",
+    "00D830000008aVT=1TBcr00000000zJ",
+    "onetrust-domain-verification=da03b7174c53436587dd407887778160",
+    "00Ddi000004mJ65=1TBdi0000000FK1",
+    "docusign=46a68707-4a57-4782-bf77-1373777e73e8",
+    "google-site-verification=tCdhchtzK9L-sDZA5OazdRCeK5HrqgOJ9kZkzdbtmd8",
+    "00D1I000000nTd4=1TBQQ000000017N",
+    "openai-domain-verification=dv-lOXezFecTzWt8rrZT7dTGVFq",
+    "atlassian-domain-verification=dfPURS8tP5ncA5xHnEv8nyfRQZzwLH6RRKWNXRHLwny6EBpmC7pwMz1xFLmi/EWH",
+    "google-site-verification=pIbeNdxnfMeMUhiz7Ad6UlkU08jIlagr9h55GoQSw6I",
+    "00Dgy0000000YzN=1TBgy00000000WH",
+    "00Df40000004A8x=1TBVX00000001Tx",
+    "00D7j0000004Xkw=1TBdh00000006VF",
+    "00D36000000rSuA=1TBPe00000002zV",
+    "onetrust-domain-verification=09f55ff1baba439b9174d37afefcaf2d",
+    "00DQL00000NjvOH=1TBQL0000000pCD",
+    "chariot=chariot+intel@praetorian.com",
+    "google-site-verification=33gwj8vJs6_J5adGCJ3IWWAm5C4MeM-ZUy5uzNIEX4s",
+    "00D36000000K1su=1TBQQ00000001qX",
+    "adobe-idp-site-verification=12d5bea8-aab4-4b2e-9c77-8f69ad4734f0",
+    "e94b687f1bd60e6d49bee301361913c22b1aaf63beb963f10826f8472fced7f1",
+    "00DcV000002xNXJ=1TBcV00000000BJ",
+    "00Dco000004OBXu=1TBco00000000BJ",
+    "00Dbf000005BKtN=1TBbf0000000HDm",
+    "mongodb-site-verification=p6n0w6nnOPjCeuCnsW0Xc4UgAh4jfMHo",
+    "00D6w0000004eS8=1TBdh0000000EKj",
+    "00D2f0000008gWP=1TBgP00000003kH",
+    "00DE0000000Hxbi=1TBPY00000002OP",
+    "autodesk-domain-verification=EKQ8nv86UxiJDM9bI18R",
+    "slack-domain-verification=1Cz4MCZJuypQf1rh9T3qlqJDFCRYuqZkrOUh5kL4",
+    "cloudhealth=1659ead7-5c47-4817-a0d3-94b456169734",
+    "00D2E000001FGQm=1TBcx000000015l",
+    "00D15000000EnBl=1TB7y00000000uT",
+    "atlassian-domain-verification=qHOhH89J6Mh62tAEcDaX6swdU8wX1iJZUUlaDWdfkcma0KJ1qVgrfNrxbtBvAOqH",
+    "00D780000004Z0C=1TBVZ0000000M5N",
+    "google-site-verification=xQ71LIpBIRMAhe6YyAjaNEeqOHF6VOCCLJD-xBsnwtU",
+    "MS=B03F616C5688CE657CC2FA94EF4E72109431092B",
+    "00DKQ0000000ni0=1TBKQ000000KykT",
+    "uber-domain-verification=233c950b-1660-447a-a8bc-a0bb20559c05",
+    "00Do0000000aRcf=1TBcv000000029t",
+    "qqmail-site-verification=de1a8d707315b7e0442efe7a2812e10457a771ccdeb",
+    "00Dg0000006V1T1=1TBdh0000000CMA",
+    "00D2i0000008d6j=1TBTH00000006IL",
+    "00D23000000Fw7O=1TBWH0000000I6b",
+    "v=spf1 include:_spf.intel.com include:spf.protection.outlook.com -all",
+    "bluebeam-verification=ocvjzp7gd8fvt0qv85zgh1og5o3nl9",
+    "00DU0000000JvXT=1TBPb00000000cj",
+    "00D1I000003pf77=1TBVv00000000ZV",
+    "00Do0000000L7IX=1TBV40000000G8I",
+    "00DDn000003r4Pl=1TBQQ000000021p",
+    "09/10/2024",
+    "00Ddy000003k0uX=1TBdy00000009cn",
+    "00D8A0000005uU8=1TBWA0000004VV3",
+    "00D5C000000NdC1=1TBce00000001H3",
+    "",
+    "fastly-domain-delegation-RIA8ruNVQ8qqxgwlPyD3-485843-2022-27-04",
+    "anthropic-domain-verification-ygt3tf=Q9RHyPSxi5ES3lSyMrb5aJ3WV",
+    "00D52000000L89a=1TBVa00000000Uf",
+    "08428d8e-d6dd-4d4f-acca-42955adb18cf",
+    "canva-site-verification=Udnsc-EibCkG6QIOjQ53WQ",
+    "f076027a-8022-4cd7-9c52-373ef56f9848",
+    "00D8F0000004i7a=1TBW400000002kz",
+    "atlassian-domain-verification=ApWZ5iliIwA1g0Ka7JhMa7BP0qBkz/WIaMoGiJqvekBz2LJlc2QD7foiLd2h72Rv",
+    "verification_token=LVm6dcstIvygsUkTVKB52NA6B",
+    "verification_token=e7uAF8s5lSsqdybYeFaaIlSRw",
+    "ibmid=b4542555-fac2-4d7d-a8ad-f4d3ee20ba22",
+    "perplexity-ai-domain-verification-r24pxy=rliweb0yORQ8UxAD7URTfKgdu",
+    "00DDS000001gRdW=1TBOu0000000A2b",
+    "Dynatrace-site-verification=e1eb3fe5-f14a-4a0c-b8b6-1c5f380cb804__dfadqbk4o2ngu8n8bho3kom0t",
+    "00DBZ0000008j8l=1TBcn00000001Yn",
+    "ms-domain-verification=63e408c2-11b8-4d5f-939c-d71b7d7e3d91",
+    "00D6w0000004cRG=1TBVA0000000QTx",
+    "meltwater_sso_20240930",
+    "00D040000000QYW=1TBDc0000008OLs",
+    "00DO4000007MxTd=1TBO40000000KA2",
+    "00DDD000001fKur=1TBdh000000091h",
+    "bcd9860a-1369-4d5c-ae5e-e9320d79f083",
+    "00DHu000002tYyb=1TBcv00000004lB"
+   ],
+   "MX": [
+    "100 mgamail.eglb.intel.com"
+   ]
+  },
+  "_spf.intel.com": {
+   "TXT": [
+    "v=spf1 include:_spf1.intel.com include:_spf2.intel.com -all"
+   ]
+  },
+  "_spf1.intel.com": {
+   "TXT": [
+    "v=spf1 ip4:192.198.163.0/26 -all"
+   ]
+  },
+  "_spf2.intel.com": {
+   "TXT": [
+    "v=spf1 ip4:198.175.65.0/26 -all"
+   ]
+  },
+  "_dmarc.intel.com": {
+   "TXT": [
+    "v=DMARC1;p=none;sp=none;fo=1;rua=mailto:dmarc.notification@intel.com"
+   ]
+  },
+  "mgamail.eglb.intel.com": {
+   "CNAME": null,
+   "A": [
+    "192.198.163.9"
+   ],
+   "AAAA": []
+  },
+  "nvidia.com": {
+   "TXT": [
+    "_xcqf40cqfhy8igzqdkbjdyb4nys65u9",
+    "ciscocidomainverification=5fdcd1977e45fc341a83e8f8c0149146995952cd51fb04a9d1b950717f6e5647",
+    "mailigen-site-verification=58788cc4908d5697c6ea4801a7fea3f6",
+    "amazonses:tiDUkAUORs6LGjJXT0/6lf7qhM1Z/k+5ax6kvycH0KU=",
+    "MagCfj2QvpMlValiiUpfiQk20jX6TQiVe2kRGvpC9oO5ndpTc5Lg2Rp4EPVYKjvIb/8f4U5tRMD8uqIuaYRh8g==",
+    "rzp-site-verification=e96209bbed5b907c3f31ee1eb7007f52",
+    "xr3$HxkR2hjQBd6n8xLZeKkT2Weed2I&5t3srsv6yXqgeoGxwB#tZXM#e8JPGTJor^H#e1zRQO8@7fZmWeFrlhDhe4v01Ij%^c7",
+    "jxp4dypdbq8k2qfh3csbxqk3mhtt3bc2",
+    "xmind-domain-verification-fzhrb5=2CDgcQwEk3L1j2txLkWniBSnO",
+    "lptj19vv8ny9w6g7x730jr81fwjj5js1",
+    "stripe-verification=87E8E0C1E618E41698A141FFBEF22C7F77D5AC285CD7404907CFB4D131F7BFFF",
+    "7iv8kqoklj3k99ad2hm1i3rp5u",
+    "rbdnz94w8kspd08l35ddj10s25lzfsn3",
+    "_aruimzyfi76an2jxf1in2l105k6nz3b",
+    "0ed1fe018a86de5c28fed445dda5cec48fd7d5cc0f",
+    "bua5v23vah91dl7u8q18uqeqi2",
+    "webexdomainverification.4C675B8BC9F4B136E053AB06FC0A3F65=7bca8485-5ef5-41d8-9095-9faeb8267f22",
+    "4mq1tkhh4a1ah00o7fpl6l9e0g",
+    "openai-domain-verification=dv-n75OVQToqSuaVb8uhdA5Gm5S",
+    "MS=ms46230291",
+    "stripe-verification=99D9E45F72AD5546982F73E692E6BF04557C64DAB69C66E6200EE7B88D8BFF58",
+    "fern-domain-verification-tq9vd4=ZtQlGS4odLpLlCo4IyDHQYXol",
+    "docusign=a95fd649-319d-4f9d-b832-6925ebd520fd",
+    "00DWG000005SHvt=1TBWG0000000Ooj",
+    "8cm9gxpghxsp9574p1nz7qyvfnsp7j8p",
+    "webexdomainverification.4faf3ee01037479be053ad06fc0aecb4=d1b282f3-54e0-4575-9fac-cfd9a87b4d3b",
+    "google-site-verification=2-satGFR6KHGOFKHt9pAAhY4xpgq1pmusepMak2uuFw",
+    "_apmx74bb1j68dcnum1ooerr3537kt3f",
+    "_bsu0cnbbyliltohc5op1gjad09swnyb",
+    "_z66mbl00eie3gk8qvoeo0jn57peolxo",
+    "00Dam00001aB64r=1TBWj0000000NpR",
+    "_ta09m7iwsv1mha5ex6kiebva69g310k",
+    "_e97jw0iw78afuye7dwuhjyh3fpm0eua",
+    "596hdfxvpnrhgnb5h0rd9jmpy5dgnmxm",
+    "mtdg5mrgrnvpqfxgzd0cyl6281w2qd83",
+    "gkr1fe2hai0i5lpj2jqmatdp4t",
+    "v=DKIM1;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5pZXEi8/P4fDOafsJ88H48w2f8UQ6z98cELLNoNt2R9SU72Vub/ksg+MYGxGZRsV21FEDkPzd8JqIS95qKL6u+L/FGXdi1nknL9YowFcHZ04wR5+HEkIZ3W4Q7wzIyITul065bUB1/jN3GCf2Ab3JxKHvu2cffNwwjSwbCvvFi6Y7xtiKg7PUAmD3lJU7joS9MIwk8G35WbQjRU7F21/ryPkFmtWDEYQRAo7cJ3EORRDms06taHZN+Mx5KN2bBq/ULOdX7RURFFzzOy0xajWpOkfIyV0uk+arLr4dFthkHO0pwyBFaNAYFs141ZJFkUYhxA3G+4zljVQOMCVrMuGqwIDAQAB",
+    "37e5g68gjeqgjjc64hlihvgiim",
+    "mongodb-site-verification=ROIaNgdagjgVhIzbnNJrLtHAQerIZZ7G",
+    "teamviewer-sso-verification=2b7c86a77be24f7b8573b688a8e22e12",
+    "flexera-domain-verification-baxdjoqwriesfrkf",
+    "apple-domain-verification=AB3LxniJsUaLUcY5HvdpX1R8DTt0wK00TTlz9bLWYqA",
+    "cxqdvl1xsmlvpwd2xd11mbp6tk4b2fn9",
+    "mn7s1rhpyt62qychj30kwqglk6m0xbf7",
+    "yandex-verification:050a0e32621f5209",
+    "docusign=96779a1c-034b-4e45-b43d-d542d10e71ec",
+    "00DWJ000008WdOD=1TBWJ0000000ECf",
+    "perplexity-ai-domain-verification-q7nwx7=rsQck5ZDngPVcnFaBeEOnq8yy",
+    "slack-domain-verification=JdqDQf1IlTnyYj3bjoNb5vAAQNY43wTMTka9JV6L",
+    "airtable-verification=d6d9ca2bacc2c108daad98a586ea9ae7",
+    "facebook-domain-verification=8xnj9c1jc5elzjmp75cud9ty4ddqe1",
+    "00DWF00000CuVQQ=1TBWF0000000hub",
+    "atlassian-domain-verification=TkpNmmgTUPTLgab1/pTD1DQIwSM2wKR38idvHtF1/yzRlc7ajVBMnJ1PSdIwPYH+",
+    "2417050a-133b-4a53-8378-68e5c05da937",
+    "ek0aq24s0hi15hq4tqtkqjj1aj",
+    "xz3kx787d2v3sybkp648jh2xpb41w7ss",
+    "kp6v5hv1mb3vfdljx9tgwd4l937vd14y",
+    "duo_sso_verification=TzxwSiyiqBThbUymIdN9VVIm6xPyKGCFQZZX6Gt8DBsSqPlhDgAz8H4maEwMKEZo",
+    "sonatype-verification=OSSRH-58518",
+    "2bv8cxn82sdc4jf5k46r4yjymyq99kx5",
+    "_2e0v9clijhuv53e0z8ypnbin4pvcay5",
+    "docker-verification=c9680cb5-881b-4f8b-a803-42a918cdcf57",
+    "openai-domain-verification=dv-NFgbKpjTQ0ahyMXgoAHmOxJY",
+    "apple-domain-verification=BVP359YB3NqbMfZN",
+    "flexera-domain-verification-ydnstgqtaigggqtz",
+    "smartsheet-site-validation=GesD_luIWHnX8PgyzkdwkP4zgJbEnWFG",
+    "domain-verification-yrjjcd=ej6XWEu0ENbzDBfGT2ApwOA9u",
+    "amazonses:SJniAvY8SFy0o9cZGRDXV8eDcQ5oyo+QNtLHM37omUY=",
+    "b47c0mpmnsxbg005dw6b5jpft3smyxc0",
+    "onetrust-domain-verification=94a8e142562349faa2ba5529c6cbdc30",
+    "ZOOM_verify_8gBBD3UzStWKA3mt6lwsTA",
+    "anthropic-domain-verification-yrjjcd=ej6XWEu0ENbzDBfGT2ApwOA9u",
+    "openai-domain-verification=dv-NvYhgg87YsmEx1yhbZSJrBhQ",
+    "webexdomainverification.JUIU=a2070f62-2329-43d5-a745-0506cd1e0be8",
+    "v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email ~all",
+    "type-safe-ai-domain-verification-1md15r=FIWPcuM8LeR4QsLaoa21CwysZ",
+    "google-site-verification=E0JpDUEbAIl3vRi2qQd2jrKE-LhGI5O6OebHTywDLYQ",
+    "google-site-verification=Bgm4VneS70f1CGZKg-D3tGoEQYxxHm56CH1v8frb1OA",
+    "everyone-social-domain-verification-5pf3pb=fhLTGpu3YhwuRu8D5VweF5r2k",
+    "1pq0y02mf1v1m7k3lr86vyxmy4y2c68b",
+    "aliyun-site-verification=47b62ce6-8506-41f0-bb2f-07b3a645d506",
+    "705HTG3G6VA7V2IN61PSCVLMDC",
+    "autodesk-domain-verification=DsRz7uyZ60rHqKxi31y9",
+    "6pz5xms6zpn4mngxrgm8xj6v2btwff06",
+    "onetrust-domain-verification=a82a3dc15f9f4b5ba1ebebc75ee8880d",
+    "wrike-verification=MzkwOTExMDpiYjg3NmMwYTY1MjhjODk1NWY1MzZiZDQxMDljOGU5ZjMyYTIzYjNlZmYyNGQ4ZDViY2FlYjdhODkzNjMwMzBm",
+    "wrike-verification=MzQ5MDMzNjoxNGE4MDkxMDAyYzEyNGU5YWQxNGVhYWI4ZjkzNzhhMmIwZWY4MzViYWVkZTZjZjk3YjhhYWYxNTgzYTc0ZWVl"
+   ],
+   "MX": [
+    "10 nvidia-com.mail.protection.outlook.com"
+   ]
+  },
+  "_dmarc.nvidia.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; fo=1; ri=3600"
+   ]
+  },
+  "nvidia.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "nvidia-com.mail.protection.outlook.com": {
+   "CNAME": null,
+   "A": [
+    "52.101.40.26",
+    "52.101.41.198",
+    "52.101.42.84",
+    "52.101.60.71"
+   ],
+   "AAAA": []
+  },
+  "samsung.com": {
+   "TXT": [
+    "figma-domain-verification=74d791d52b49cbb05822c432d058f86bb47d2d97aa815d0ca470c6ef74a99003-1742422683 ",
+    "box-domain-verification=b82590942dde67b52e8c41dc0e492a02ade277c5aede0e6de0b3b8de28a0085a",
+    "asv=bbc7c9d6c4c6acdc2124368f94efe110",
+    "google-site-verification=Tb4utn-Cz0GYEzmsVzHfYhi6kv6XU--QYrYkfsVLwO0",
+    "apple-domain-verification=1f6od6-lOUHNPseuv2qlLXryA-4aMi97KboxR65PVb0",
+    "globalsign-domain-verification=BD8E0953267AFCAEF59AFBF5F00BEB67",
+    "figma-domain-verification=fff7a09ce23c2d8329d368316712f1dcb0a29cb4c71a406f8f41dce4ef671081-1767768682",
+    "samsung-domain-verification=9a471672-ab8b-442c-a646-b6fda8a9e698",
+    "google-site-verification=4pYi1ZoA5M9sNwJ39mlfRLPA5w_J2lqCVFEVUPyojp8",
+    "liveramp-site-verification=bLTcKGTyyCkVh8Zt5X8IYY9T4Uns9ZRoAEG6NPzTd-c",
+    "google-gws-recovery-domain-verification=69734317",
+    "pardot1005352=4bf1edcafe2d5f7ea48b1ab4c669194f7fb8492acec4617e4b3af673899d0f05",
+    "pardot880362=0579f4b1009200bd5629bc294b593112ab1438df4ebedf4de300d36b4a35e5bf",
+    "pardot1123213=e21329a1ef7ab24c2a6a00afb2c9cdf6409a12ea19fd8c37c70c53eb8cbd3176",
+    "atlassian-domain-verification=YJdK2oq4udj7wXxpQw52IsGEJue0ar/5JYtGr9lwcGNCffiKwPSGDZIQH0JlESij",
+    "globalsign-domain-verification=A931337188D2EF719A821F0016D8552E",
+    "google-site-verification=qKOICuq5bpeTBLMOeQs-pQ4fR4YdzZVLyFvahSDaRqc",
+    "globalsign-domain-verification=D4FBC243F3CA31BC63C84A1CE7856D69",
+    "8gv0n578hg7imelchsg2tesqq1",
+    "v=spf1 include:_spf.samsung.com ~all",
+    "asv=8c95d437a5f5281bf0b46412ea6410ff",
+    "globalsign-domain-verification=9382b64f06fad76d1ebac344380ab28b",
+    "cisco-ci-domain-verification=37f06378ba0e1526ad9a057438e3f2a1d0888e4e21d4ce75160ac7475679e080",
+    "miro-verification=16f39e2d161837f1d97cfb17ff7e81f243c68683",
+    " 7029addd-cf82-4d9e-9ac6-45cd3e47e467",
+    " globalsign-domain-verification=d7cac74e387872153b45a1cf21f819ee",
+    " docusign=022189ea-ba76-432a-abd7-19343970da7e",
+    " globalsign-domain-verification=BF9A67D3968C1D5FEC1440B12347B6AF",
+    " amazonses:GabQpmRJN86a4HQqoLu1IEu/b6hqbMTlQSHol1cVzhA=",
+    "globalsign-domain-verification=E636433F4A5B2209D29402CE4AE96D29",
+    "dtm-domain-verification=sj6QpVm4qndJLuG0vmv2lv2WLlZ3g1EGLq9OItKaBQI",
+    "google-site-verification=XioIPzfjKziFDv7svS2vFxobJ1j6ApORgnD43-La5jc",
+    "pardot848313=56b423327c6bbcc73c4888f1e7a74aa35be107baa0d8dbc0d60d3078016cdedb",
+    "pardot1061362=d72ade8848a288815d8cd7fcdedf8e2ea1ffdf37f2e6199b9c6d2b118b260b11",
+    "pardot1061372=cd7a8dc7dac11576e3160df3645c3be60beb48d38262fe75e1b83b6ed4547e2f",
+    "pardot1061382=ee554f6d1abf83530c2b3bd50be47bc5e417bb833dc9b2686e5c5c384d2e174c",
+    "pardot1061392=f1c7431aa41d5e18d6f425faa7ee4bef2cc82af55471991546af317ad4988f6f",
+    "pardot848313=94e68189fc6e698e53ab66f68f9fa66f68b14ab1837bac98f0a5b5b4dd57503d",
+    "google-site-verification=If15ip-WHY67QHEaM6ka9WKCcxgFHbS1oaXJswpUbHQ",
+    "smartsheet-site-validation=E2jBYaDqtbMgG1u9Jzz2eQBNGVL2eea-",
+    "canva-site-verification=Lz0E97jjjyiBnq4nGgrBzg",
+    "mongodb-site-verification=OK5ChSTjOEnRssN4ZNjB6y7xoqWBSraL",
+    "google-site-verification=gVlQpmwAi4l7c9YZ6vgGKB",
+    "google-site-verification=gVlQpmwAi4l7c9YZ6vgGKBrqIjduXkSx7ekuOPsOAlg",
+    "docker-verification=a98547c5-d702-4b4b-9516-4331ed5171c8",
+    "google-site-verification=2Qn3FwdHxOdx-U2EBlX2Aq6OPFHM-JGRpo5fN2vEr88",
+    "globalsign-domain-verification=142A59A6E9D02E64F922A9C6893534A2",
+    "pardot1061372=4fedddc5665b4f323efd74d4970852e6a46f8df316987974967da26bef35bf24",
+    "pardot1061372=7f77a7e9d20bced708628f16f6245665a0b5d0ab840f492e5b8b9d0616ff8bff",
+    "openai-domain-verification=dv-geyHaAZ2x2iRSG5mPLgCehBU",
+    "google-gws-recovery-domain-verification=57248779",
+    "dtm-domain-verification=5gAZbUOV4mzm7FcNMxN3Z_8Og_vvyqJh5FxCE_rh0zE",
+    "cisco-ci-domain-verification=4d1fed540ceae17bd020e5d248bb657c382c66454d32a5984edd4871be659cea",
+    "MS=ms51591264"
+   ],
+   "MX": [
+    "10 mailin.samsung.com"
+   ]
+  },
+  "_spf.samsung.com": {
+   "TXT": [
+    "v=spf1 ip4:203.254.224.0/24 ip4:210.118.77.0/24 ip4:211.189.100.0/24 ~all"
+   ]
+  },
+  "_dmarc.samsung.com": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:postmaster@samsung.com; ruf=mailto:postmaster@samsung.com"
+   ]
+  },
+  "mailin.samsung.com": {
+   "CNAME": null,
+   "A": [
+    "203.254.224.12"
+   ],
+   "AAAA": []
+  },
+  "coupang.com": {
+   "TXT": [
+    "Dynatrace-site-verification=31b1f705-5069-47c9-9d50-3b3457cbd38e__mljkkd8lfj67lu18jdbsgqif20",
+    "_dvf4lc1uq5ces55a1g3jcn86q40vf49",
+    "adobe-idp-site-verification=7a86585203ca54b79504376d9d4e00cec1d2b2b6f9cbef8b9622740a9a6346bf",
+    "amazonses:Lr76IxiwljC13/Jw5Ekjkzeygv9ChZXSs+3IxImsYXc=",
+    "anthropic-domain-verification-9hx2a0=BxIFgt3abt98Mv7vO9326ExA9",
+    "apple-domain-verification=f397ynick1uaLdMQ",
+    "asv=83b3545fbbdb155c2a32bf440c15b28d",
+    "atlassian-domain-verification=H/idItj9WdgZKvBGG4AFfllQVYAWg7oBaLukevAsX913z4MqNDxxKzBalbH7VpwG",
+    "atlassian-domain-verification=WPrOaonSTFsNG4Oq33nyVHUhsawbVlueIKajsu2G3UwoasDBGCfJyZQvNszQRlxq",
+    "atlassian-domain-verification=jql10Fd1eesSvfQzltucpHSuEeNy1Mm/MSrPmjgV/rlhuNKKE7mEg3CMUSFoo5Rf",
+    "autodesk-domain-verification=spfhQurOJHfsAnimBmO9",
+    "canva-site-verification=fB7WSDT4yT2Yc_d1XIC-2w",
+    "censys-domain-verification=3jhgm-_5jP9t92cOT0z2KquugPQ1oo8NQ1W4ZGqBe5s_",
+    "dell-technologies-domain-verification=coupang.com_4d308877-6ac5-4a4f-805c-162313771661_1783149742",
+    "docker-verification=1600fa67-7c71-4028-8147-1cf8585ef0e8",
+    "docusign=aec34b01-7732-4ba2-a153-d461fccdb582",
+    "dtm-domain-verification=i0uU42zVr01EvtoB31JpuPZpsty2afcvmALhUXjhWbU",
+    "facebook-domain-verification=79d9o9znq3ngkcagojck8tr1bfuzca",
+    "figma-domain-verification=a019a233ffa9bf524301a3b011441f6aa2f1261b5080adcaf684e71bf2ee0565-1758848930",
+    "google-site-verification=1r2cFJqMHz5DnnPTMpURsYbwfO78GCoQUoD2UDnl5Og",
+    "google-site-verification=9oit7noZiIdrS8LwJzYnzc9oz4Gfz1CFg-K3CN3fsDE",
+    "infoblox-domain-mastery=e0f70c830b3c1e5cd070f888ee55e64940b2b6b4293275d7a2aff52e386dce2aa1",
+    "jamf-site-verification=IOhvMGXuqBqkbMHkh3z23w",
+    "kiro-site-verification=7486cbdc-932c-44b7-bf4d-95b6bb9bab71",
+    "neat-pulse-domain-verification-9vKrknN=61b17468-8f7c-478d-8c90-cf590a7e44fb",
+    "openai-domain-verification=dv-Z2EaKPhcydkYRCcJwJG0lR4K",
+    "tiktok-developers-site-verification=hD7UfbmXKGbKUBeutBswtSUKRX3upS7N",
+    "twilio-domain-verification=b70289aa04a139317ef40b0221200b7d",
+    "v=DMARC1; coupang.net._report._dmarc.coupang.com",
+    "v=DMARC1; coupanginc.com._report._dmarc.coupang.com",
+    "v=DMARC1; cpent.com._report._dmarc.coupang.com",
+    "v=spf1 include:spf.protection.outlook.com include:_spfblockq.coupang.com include:_spfblocka.toast.com include:_spf-external.coupang.com include:_spfblockw.coupang.com include:%{ir}.%{v}.%{d}.spf.has.pphosted.com -all"
+   ],
+   "MX": [
+    "10 mxa-007ab803.gslb.pphosted.com",
+    "10 mxb-007ab803.gslb.pphosted.com"
+   ]
+  },
+  "_spfblockq.coupang.com": {
+   "TXT": [
+    "v=spf1 ip4:3.34.16.132 ip4:3.34.85.71 ip4:3.225.37.73 ip4:13.124.115.158 ip4:13.125.97.47 ip4:15.165.119.152 ip4:52.78.47.143 ip4:52.78.81.49 ip4:52.79.35.177 ip4:54.180.42.68 ip4:110.45.224.0/25 ip4:37.0.0.0/21 ip4:3.37.177.173 ip4:15.164.60.32 ip4:211.42.153.143 -all"
+   ]
+  },
+  "_spfblocka.toast.com": {
+   "TXT": [
+    "v=spf1 ip4:103.132.32.0/22 ip4:103.243.203.0/25 ip4:106.249.24.0/24 ip4:106.249.30.0/24 ip4:103.79.134.0/25 ip4:211.56.0.0/24 ip4:210.124.216.0/24 ip4:114.110.177.0/24 ~all"
+   ]
+  },
+  "_spf-external.coupang.com": {
+   "TXT": [
+    "v=spf1 include:mail.zendesk.com include:amazonses.com include:sogosurveys.com include:mg-spf.greenhouse.io -all"
+   ]
+  },
+  "sogosurveys.com": {
+   "TXT": [
+    "v=spf1 ip4:52.226.152.64/28 ip4:20.62.181.248/29 ip4:72.28.124.128/28 ip4:192.196.163.80/28 ip4:192.196.182.160/28 ip4:192.196.163.72/29 ip4:38.73.236.0/24 ip4:38.88.248.184/29 ip4:38.90.140.8/29 ip4:38.90.140.24/29 ip4:20.185.226.76 ip4:20.121.230.0/29 ip4:20.85.181.240/29 ip4:52.226.149.176/29 -all",
+    "google-site-verification=Ny0m0gIiDgWYlq4jJS2Ke_cGcbYBuhzWYckg1hjyVSw"
+   ]
+  },
+  "_spfblockw.coupang.com": {
+   "TXT": [
+    "v=spf1 ip4:211.37.149.183 ip4:211.37.149.198 ip4:66.159.249.0 ip4:66.159.250.227 -all"
+   ]
+  },
+  "_dmarc.coupang.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; fo=1; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;"
+   ]
+  },
+  "coupang.com._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mxa-007ab803.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "66.159.250.196"
+   ],
+   "AAAA": []
+  },
+  "mxb-007ab803.gslb.pphosted.com": {
+   "CNAME": null,
+   "A": [
+    "66.159.250.196"
+   ],
+   "AAAA": []
+  },
+  "toss.im": {
+   "TXT": [
+    "MS=ms29915247",
+    "ZOOM_verify_1Tu2L3FwhQtzct3h1yFFJl",
+    "_4wyc7ah37axbrrdhyp9cw9ztgh4pfhy",
+    "apple-domain-verification=8PhDJeQAeKTqh7M8",
+    "atlassian-domain-verification=HwsU3zXicQgakNa8xQrSw7iW10wlQxIftGknMwRYQxYwKIKafLAfqCXKUawp6fNp",
+    "atlassian-domain-verification=x1s5uJPaczS3c2aHT6kvo9cE6gQnGJ4NHl8ylgA6NX4lA7KbDWNnQypqHhYUYvyd",
+    "dtm-domain-verification=p3nhdC4bB-mEKbe4iBlw29y9glEyLKoOvP7aWajWYpI",
+    "facebook-domain-verification=dvb3lqdln4ody3gpqy44sd5y93rqxu",
+    "figma-domain-verification=6631ba5431c3985d1d2296df94aed3f4e5d9e5b32bb98d7ff2ecc7bde5a7069c-1761268783",
+    "gitbook-verification=5ad588c55c447bd74713cc597c8f3badecbe0e743f2852fb88c14affdf4bc14b",
+    "gitkraken-domain-verification=b9689e3aad36ce819e50c0d075ef58f0b0e44703906e92a8e99f3a74c698a00f",
+    "google-site-verification=-b3mvYhz4Y9qUa-BxDw6RuUAYkyl8rqeioIiiBu4ZO4",
+    "google-site-verification=KQtlAZR8l5LDDzeIuGKs_gP_j6AyQeUnNTZihzrVH4s",
+    "google-site-verification=yQYAYycRcYPGgZfJ6eHPYdPKLI25GYw4qidxcvHCHRs",
+    "linear-domain-verification=7fgkb74uv3y5",
+    "miro-verification=62661f669cc67389b7dbc593ba1778da3438f9e7",
+    "notion-domain-verification=XdcBUwVAog5HxqfwimV20n9YuMx1xGnykWxe8TORjAc",
+    "openai-domain-verification=dv-38pROQsbv1c3yhbEtLx7WOVJ",
+    "pardot1082073=5d3302bd9a428bba4338f51dab011f7090cb97c235180159fe8264f581d32fcb",
+    "pardot1082073=c6a68665953e8c2e2c394d8b34055ff55534569be9e005e1b97ddc2c7e378d42",
+    "pardot1082073=ccc4b47d7492bb04e740751783a102d55abf343df8320c8011b1f7758a4f3fad",
+    "pardot1082073=f9c1590609f3681025dda5cfabeae849cef25476dc7e9f024f2235e22827f516",
+    "slack-domain-verification=MnjQU8CTOtfyBvi5AZzXKYHnyFZcvN4npASOYLBh",
+    "teamviewer-sso-verification=db17df10ce0f4eba8bae9a53d2667c9c",
+    "tiktok-developers-site-verification=RtHrKYgzZAA7kN86L375ipiZ2pjdHheB",
+    "v=spf1 ip4:182.162.116.25 ip4:220.87.92.25 ip4:117.52.3.11 ip4:117.52.3.41 ip4:175.126.38.29 ip4:211.60.118.55 ip4:222.106.92.113 ip4:211.106.116.65 ip4:222.106.92.114 ip4:182.162.119.58 ip4:117.52.3.91/29 ip4:211.115.96.91/29 include:spf.protection.outlook.com include:_spf.google.com include:_spf.fireeyecloud.com ip4:167.89.0.0/17 ip4:168.245.0.0/17 include:amazonses.com include:_spf1.mailgun.org include:_spf2.mailgun.org include:_spf.eu.mailgun.org ip4:37.0.1.0/24 include:mail.stibee.com -all",
+    "worksmobile.certification.lcpqifohdpxbzs8jlr.5kusyif4mwpraq.ix6elaupp",
+    "zapier-domain-verification-challenge=54cabc1a-69a8-46bd-8cc8-0b8026453a51"
+   ],
+   "MX": [
+    "10 primary.us.email.fireeyecloud.com",
+    "20 alt1.us.email.fireeyecloud.com",
+    "30 alt2.us.email.fireeyecloud.com",
+    "40 alt3.us.email.fireeyecloud.com"
+   ]
+  },
+  "_spf.fireeyecloud.com": {
+   "TXT": [
+    "v=spf1 ip4:34.223.9.0/24 ip4:34.223.11.128/25 ip4:34.223.12.0/25 ip4:38.27.116.128/27 ip4:38.27.116.96/27 ip4:100.25.99.0/25 ip4:100.24.127.128/25 ip4:3.122.63.0/24 ip4:52.215.218.128/25 ip4:63.34.31.0/25 ip4:63.34.218.0/24 ip4:3.123.5.0/24 ip4:34.223.36.0/24 ip4:3.93.93.0/24 ip4:3.112.99.0/24 ip4:3.112.100.0/24 ip4:3.97.207.0/24 ip4:3.97.208.0/24 -all"
+   ]
+  },
+  "mail.stibee.com": {
+   "TXT": [
+    "v=spf1 include:spf1.stibee.com ip4:101.101.219.35 ip4:49.247.136.100 ip4:3.35.150.152 ip4:203.191.134.0/24 ip4:203.191.135.0/24 ~all"
+   ]
+  },
+  "spf1.stibee.com": {
+   "TXT": [
+    "v=spf1 ip4:13.125.13.211 ip4:3.36.178.220 ip4:52.79.159.54 ip4:52.78.28.74 ip4:54.180.28.193 ip4:52.79.137.211 ip4:52.79.252.20 ip4:3.37.7.144 ip4:3.36.197.132 ip4:52.79.150.24 ~all"
+   ]
+  },
+  "_dmarc.toss.im": {
+   "TXT": [
+    "v=DMARC1; p=none; rua=mailto:dmarc-reports@toss.im"
+   ]
+  },
+  "primary.us.email.fireeyecloud.com": {
+   "CNAME": null,
+   "A": [
+    "3.93.93.43",
+    "3.93.93.44",
+    "34.223.36.124",
+    "34.223.36.126",
+    "3.93.93.45",
+    "34.223.36.125"
+   ],
+   "AAAA": []
+  },
+  "alt1.us.email.fireeyecloud.com": {
+   "CNAME": null,
+   "A": [
+    "34.223.36.125",
+    "3.93.93.45",
+    "34.223.36.126",
+    "34.223.36.124",
+    "3.93.93.43",
+    "3.93.93.44"
+   ],
+   "AAAA": []
+  },
+  "alt2.us.email.fireeyecloud.com": {
+   "CNAME": null,
+   "A": [
+    "34.223.36.125",
+    "3.93.93.45",
+    "3.93.93.44",
+    "3.93.93.43",
+    "34.223.36.124",
+    "34.223.36.126"
+   ],
+   "AAAA": []
+  },
+  "alt3.us.email.fireeyecloud.com": {
+   "CNAME": null,
+   "A": [
+    "34.223.36.125",
+    "3.93.93.43",
+    "3.93.93.44",
+    "34.223.36.124",
+    "34.223.36.126",
+    "3.93.93.45"
+   ],
+   "AAAA": []
+  },
+  "line.me": {
+   "TXT": [
+    "v=spf1 include:naver.com include:spf.naver.jp ip4:203.104.136.0/24 ip4:147.92.128.0/17 include:_spfblock_ext.line.me include:bulk-spf.yahoo.co.jp ~all",
+    "facebook-domain-verification=35wnsqkba1tqtxca6q5xlxrxcul4qd",
+    "google-site-verification=Ri-G6bf49-iTkhhxR6TAWnk0_yfslPvcvsQrPa8Usvc",
+    "google-site-verification=kDjLGWYEqgyUHZkDLChphSp4Iu9ZPnHA1m4n8GSzGKk"
+   ],
+   "MX": [
+    "10 mx-common.line-apps.com",
+    "100 mx2-common.line-apps.com",
+    "100 mx3-common.line-apps.com"
+   ]
+  },
+  "spf.naver.jp": {
+   "TXT": [
+    "v=spf1 ip4:119.235.232.0/24 ip4:119.235.236.0/24 ip4:103.2.28.0/24 ip4:103.2.30.0/23 ip4:203.104.128.0/20 ip4:203.104.152.0/24 ip4:203.104.157.0/24 ip4:203.104.156.0/24 ~all"
+   ]
+  },
+  "_spfblock_ext.line.me": {
+   "TXT": [
+    "v=spf1 include:rnmk.com ~all"
+   ]
+  },
+  "rnmk.com": {
+   "TXT": [
+    "google-site-verification=qB9ZHrPwk2aHwhz3UtciAY_tQtxop-MtiaTcA-qOD0w",
+    "v=spf1 include:spf-a.rnmk.com exists:%{i}.spf.rnmk.com -all"
+   ]
+  },
+  "spf-a.rnmk.com": {
+   "TXT": [
+    "v=spf1 ip4:129.148.164.0/25 ip4:129.148.215.0/25 ip4:129.149.6.0/25 ip4:129.149.38.0/25 ip4:138.1.170.0/24 ip4:147.154.32.0/25 ip4:147.154.63.0/24 ip4:147.154.126.0/24 ip4:147.154.191.0/24 ip4:162.88.24.0/23 ip4:192.29.72.0/25 ip4:192.29.88.0/25 ip4:192.29.103.128/25 ip4:192.29.134.0/25 ip4:155.248.148.0/25 ip4:131.186.12.0/25 ip4:139.177.108.0/25 ip4:162.88.4.0/23 ip4:162.88.8.0/24 ip4:162.88.36.0/24 ip4:208.76.62.0/23 ip4:216.146.32.0/23 ip4:207.211.132.0/25 ip4:165.1.100.0/25 ip4:158.247.100.0/25 ip4:192.29.172.0/25 ip4:192.29.24.0/25 ip4:192.29.232.0/25 ip4:192.29.248.0/25 ip4:192.29.216.0/25 ip4:192.29.44.0/25 ip4:192.29.151.128/25 ip4:129.148.135.0/25 ip4:129.148.148.0/25 ip4:129.149.126.0/25 ip4:129.148.180.0/25 ip4:129.149.52.0/25 ip4:159.13.4.0/25 ip4:84.8.68.0/25 ip4:192.29.200.0/25 ip4:138.1.108.0/25 ip4:130.35.116.0/25 ip4:192.29.178.0/25 ip4:129.149.22.0/25 ip4:129.149.118.0/25 ip4:129.149.100.0/25 ip4:129.149.84.0/25 ip4:129.149.68.0/25 ip4:155.248.135.128/25 ip4:155.248.140.0/25 -all"
+   ]
+  },
+  "bulk-spf.yahoo.co.jp": {
+   "TXT": [
+    "v=spf1 ip4:203.216.234.0/24 ip4:203.216.240.0/24 ip4:118.151.232.188/30 ip4:203.216.249.0/26 ip4:118.151.229.192/26 ip4:118.151.229.109 ip4:118.151.229.110 ip4:182.22.32.0/19 ip4:118.151.224.0/19 ip4:182.22.20.0/26 ip4:124.83.128.0/17 ip4:114.111.64.0/18 ip4:114.110.48.0/20 ip4:183.79.0.0/16 ip4:43.223.90.0/26 ~all"
+   ]
+  },
+  "_dmarc.line.me": {
+   "TXT": [
+    "v=DMARC1; p=none; fo=s; rua=mailto:dl_dmarc@linecorp.com; pct=100"
+   ]
+  },
+  "line.me._report._dmarc.linecorp.com": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "mx-common.line-apps.com": {
+   "CNAME": null,
+   "A": [
+    "147.92.191.159"
+   ],
+   "AAAA": []
+  },
+  "mx2-common.line-apps.com": {
+   "CNAME": null,
+   "A": [
+    "147.92.151.17"
+   ],
+   "AAAA": []
+  },
+  "mx3-common.line-apps.com": {
+   "CNAME": null,
+   "A": [
+    "147.92.151.16"
+   ],
+   "AAAA": []
+  },
+  "yahoo.com": {
+   "TXT": [
+    "google-site-verification=Z3-Vh6zqUMgybVH4wQl1GxKSKN7JE13kyCyeZ3TZZ-I",
+    "google-site-verification=xoBvU6aKxP0gYgNL0iXqF0EccAg6nFrO7XxsHnc3iNQ",
+    "edb3bff2c0d64622a9b2250438277a59",
+    "google-site-verification=GLp01gkFNopm_JItbLxml4iuVbTgJa3rKu0-eq1RvsE",
+    "google-site-verification=GU8WAl0zPqaxdcZqDjuN7pqdfPCpR9Amz9rwxMG91qw",
+    "v=spf1 redirect=_spf.mail.yahoo.com",
+    "Zoom=13284637",
+    "google-site-verification=2b8irRvU5a2h4Mb-H_fdqNrqWjS00qmPfPcWqm8BhxI",
+    "_globalsign-domain-verification=3rQPnwMFlx5UmUzSMV-JeDoNEMeG8BYFKvKDsHEzr9",
+    "google-site-verification=2b0Glh8l2icXIAgAcjOcFx16Jt26yWDgEyrk5hPD-ZY",
+    "google-site-verification=w4N2bNopAWw1xYrdXKORILxx-WW3_LIiyX6dIMIidgk",
+    "_globalsign-domain-verification=zueFvDHyvT-P3wD7UwOPuZmnjGigp4hXphMl8cDIEO",
+    "facebook-domain-verification=gysqrcd69g0ej34f4jfn0huivkym1p"
+   ],
+   "MX": [
+    "1 mta7.am0.yahoodns.net",
+    "1 mta5.am0.yahoodns.net",
+    "1 mta6.am0.yahoodns.net"
+   ]
+  },
+  "_spf.mail.yahoo.com": {
+   "TXT": [
+    "v=spf1 ip4:34.2.64.0/19 ptr:yahoo.com ptr:yahoo.net ?all"
+   ]
+  },
+  "_dmarc.yahoo.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:d@rua.agari.com; ruf=mailto:d@ruf.agari.com;"
+   ]
+  },
+  "yahoo.com._report._dmarc.rua.agari.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mta7.am0.yahoodns.net": {
+   "CNAME": null,
+   "A": [
+    "67.195.228.94",
+    "67.195.204.72",
+    "67.195.228.106",
+    "67.195.204.79",
+    "67.195.228.110",
+    "67.195.204.77",
+    "98.136.96.74",
+    "67.195.204.74"
+   ],
+   "AAAA": []
+  },
+  "mta5.am0.yahoodns.net": {
+   "CNAME": null,
+   "A": [
+    "98.136.96.76",
+    "67.195.204.72",
+    "67.195.204.73",
+    "67.195.204.77",
+    "67.195.204.79",
+    "67.195.228.110",
+    "67.195.228.109",
+    "98.136.96.74"
+   ],
+   "AAAA": []
+  },
+  "mta6.am0.yahoodns.net": {
+   "CNAME": null,
+   "A": [
+    "98.136.96.75",
+    "98.136.96.77",
+    "67.195.228.109",
+    "98.136.96.91",
+    "67.195.228.94",
+    "67.195.228.106",
+    "67.195.204.74",
+    "98.136.96.76"
+   ],
+   "AAAA": []
+  },
+  "outlook.com": {
+   "TXT": [
+    "_ofl74f250a84g188pro5arwqa23zle2",
+    "v=spf1 include:spf2.outlook.com -all",
+    "google-site-verification=0iLWhIMhXEkeWwWfFU4ursTn-_OvoOjaA0Lr7Pg1sEM",
+    "google-site-verification=DC2uC-T8kD33lINhNzfo0bNBrw-vrCXs5BPF5BXY56g",
+    "google-site-verification=u61khn2j2qt8IdrjskRMSZ0p_HaFURXKrSsu-uXKyNA"
+   ],
+   "MX": [
+    "5 outlook-com.olc.protection.outlook.com"
+   ]
+  },
+  "spf2.outlook.com": {
+   "TXT": [
+    "v=spf1 ip4:40.92.0.0/16 ip4:52.103.0.0/17 ip6:2a01:111:f403:2800::/53 ip6:2a01:111:f403:d000::/53 -all"
+   ]
+  },
+  "_dmarc.outlook.com": {
+   "TXT": [
+    "v=DMARC1; p=none; sp=quarantine; pct=100; rua=mailto:rua@dmarc.microsoft; ruf=mailto:ruf@dmarc.microsoft; fo=1"
+   ]
+  },
+  "outlook.com._report._dmarc.dmarc.microsoft": {
+   "TXT": [
+    "v=DMARC1"
+   ]
+  },
+  "outlook-com.olc.protection.outlook.com": {
+   "CNAME": null,
+   "A": [
+    "52.101.60.64",
+    "52.101.42.163",
+    "52.101.9.88",
+    "52.101.60.153"
+   ],
+   "AAAA": []
+  },
+  "protonmail.com": {
+   "TXT": [
+    "mailru-verification: 14505c6eb222c847",
+    "yandex-verification: 6059b187e78de544",
+    "v=spf1 include:_spf.protonmail.ch ~all",
+    "google-site-verification=RVUCKIFDkg-Spau8kEohQRsgyHEBUQcVehZqF6PAQcQ",
+    "google-site-verification=aq9zJnp3H3bNE0Y4D4rH5I5Dhj8VMaLYx0uQ7Rozfgg",
+    "google-site-verification=uXVNQLivTppnZssXHtMY7QVn70Mpd0x2U8pKj324Krk",
+    "ahrefs-site-verification_4bdac6bbaa81e0d591d7c0f3ef238905c0521b69bf3d74e64d3775bcb2743afd",
+    "brave-ledger-verification=66a7f27fb99949cc0c564ab98efcc58ea1bac3e97eb557c782ab2d44b49aefd7"
+   ],
+   "MX": [
+    "5 mail.protonmail.ch",
+    "10 mailsec.protonmail.ch"
+   ]
+  },
+  "_spf.protonmail.ch": {
+   "TXT": [
+    "v=spf1 ip4:185.70.40.0/24 ip4:185.70.41.0/24 ip4:185.70.43.0/24 ip4:79.135.106.0/24 ip4:79.135.107.0/24 ip4:109.224.244.0/24 include:_spf2.protonmail.ch ~all"
+   ]
+  },
+  "_spf2.protonmail.ch": {
+   "TXT": [
+    "v=spf1 ip4:85.9.206.169 ip4:85.9.210.45 ip4:37.187.220.204 ip4:51.83.17.38 ip4:57.129.93.249 ~all"
+   ]
+  },
+  "_dmarc.protonmail.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; fo=1; aspf=s; adkim=s;"
+   ]
+  },
+  "mail.protonmail.ch": {
+   "CNAME": null,
+   "A": [
+    "185.205.70.128",
+    "176.119.200.128",
+    "185.70.42.128"
+   ],
+   "AAAA": []
+  },
+  "mailsec.protonmail.ch": {
+   "CNAME": null,
+   "A": [
+    "185.205.70.129",
+    "176.119.200.129",
+    "185.70.42.129"
+   ],
+   "AAAA": []
+  },
+  "_dmarc.sendgrid.net": {
+   "TXT": [
+    "v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc_agg@vali.email; rf=afrf; pct=100"
+   ]
+  },
+  "sendgrid.net._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx.sendgrid.net": {
+   "CNAME": null,
+   "A": [
+    "44.245.249.202",
+    "52.25.213.239",
+    "3.17.120.38",
+    "16.52.61.209",
+    "44.216.124.122",
+    "52.37.49.26",
+    "15.222.160.229",
+    "3.136.245.72"
+   ],
+   "AAAA": []
+  },
+  "mx2.sendgrid.net": {
+   "CNAME": null,
+   "A": [
+    "52.37.49.26",
+    "18.224.101.244",
+    "52.25.213.239",
+    "3.17.120.38",
+    "3.136.245.72",
+    "34.198.67.24",
+    "44.216.124.122",
+    "44.245.249.202",
+    "13.216.54.185"
+   ],
+   "AAAA": []
+  },
+  "mailchimp.com": {
+   "TXT": [
+    "onetrust-domain-verification=c77e00667a61495a933ef5219a1f71db",
+    "zapier-domain-verification-challenge=7f0c4720-f8f2-4f40-b264-cb21fe731403",
+    "atlassian-domain-verification=rOuxrbpoM8X0dyjve2lLYnnHEXBtmxbGzk17YgboFB62K3dXo2gnekijahD5DdOg",
+    "digicert-domain-verification-api=_l7n57xjtvdexvstchmg2p9g0647df5j",
+    "mandrill_verify.5xzlEj2UVG87cZHpVJCi1A",
+    "google-site-verification=ruul5w2E3u_oxPm-3xBtwAPFtTus0sysqVmIxy5frlg",
+    "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ip4:148.105.0.0/16 ip4:129.145.74.12 include:_spf.google.com include:mailsenders.netsuite.com include:_spf2.intuit.com include:_spf.qualtrics.com ip4:199.33.145.1 ip4:199.33.145.32 ip4:35.176.132.251 ip4:52.60.115.116 ~all",
+    "google-site-verification=iBzo6FrDJ3rlsGoEUXL_YNHKVreLxzetIZRuCUlnBeQ",
+    "google-site-verification=6dAIWpnctxIKj5r1bLhn2iGED8AGy8W_17S6scTDbbw",
+    "apple-domain-verification=rtX1pAADNqH2UyA1vjbkylBSL92ZkTBvvFt54v3z5ck",
+    "digicert-verification=zp2grw3qhjdfrzqpyybxtfbpzrk266g7",
+    "_4u0mlvjxxxpqyv676anx8wkajzdzk0q",
+    "onetrust-domain-verification=39a9942af0b642f1b6d2129f2aeaa1cc",
+    "smartsheet-site-validation=iJlsJdcpCMM9BUovg1yWWyqVYfZZWDdx",
+    "google-gws-recovery-domain-verification=48989807",
+    "google-site-verification=kjsRysndjNMMbqiWeLDEWuFKQifOKoBTpHJWZhFwr6E",
+    "MS=ms64719398",
+    "_72ru7fr8c0ncfmjg71hyedfisw40m4h",
+    "google-site-verification=gYGKtLPycLOsWo5xUlOOGWsvENDmTYIt1X9iE1PZEP8",
+    "facebook-domain-verification=hmwpoaxoffl9lyv7a1jag656uo66wb",
+    "o0m1nz3r7t",
+    "google-site-verification=FCp4CIH0-oOMadlYtNFvxRTI9_2zW1WDkXFR7pV8kPg",
+    "google-site-verification=HceFICpk7mLeoOmNAIxQyKx6NMEEjRlNgU_GC7UmaZI",
+    "adobe-idp-site-verification=b462bb17fbdf88e847859454079da73265c27a30a38d2c83f4a6e21a085a6d72",
+    "MS=5D41393E1B1E2A326C6154F96B8D4EEBDC58A667",
+    "onetrust-domain-verification=a014c8e6937e453f8448babef5311dfd",
+    "digicert-domain-verification=_6g0u9nlv0mrvwb42upf06tgvu9gfum0",
+    "apple-domain-verification=VyVmVW02Ds1n6FQa",
+    "google-site-verification=qSv3r3tfEN8dtGaL1jVStrokm_jKImsl4cvgUG_6q5g",
+    "zscaler-verification-42108621-10312025-7GNw9T",
+    "_5ztv7l82u6qsfemlfu89jyhrhyho2z1",
+    "_hzhrvm90xu668iuj6wb6s6swrxpa130",
+    "google-site-verification=WW0kxheERt2YHAEclRL_5DCFawde0CCdmJtXyNXS_7I",
+    "docusign=a0dc4d7a-5002-4653-bb4f-959c68aa9074"
+   ],
+   "MX": [
+    "5 mx1.intuit.iphmx.com",
+    "5 mx2.intuit.iphmx.com"
+   ]
+  },
+  "mailsenders.netsuite.com": {
+   "TXT": [
+    "v=spf1 a:outboundips.netsuite.com -all"
+   ]
+  },
+  "outboundips.netsuite.com": {
+   "A": [
+    "129.80.67.121",
+    "144.24.6.140",
+    "152.67.105.195",
+    "64.181.213.254",
+    "164.152.25.241",
+    "64.181.136.241",
+    "158.101.211.207",
+    "129.153.194.228",
+    "129.146.88.28",
+    "129.80.5.164",
+    "129.153.62.216",
+    "141.148.159.229",
+    "193.122.128.100",
+    "155.248.208.51",
+    "204.216.164.202",
+    "132.226.26.225",
+    "64.181.194.190",
+    "129.213.195.191",
+    "164.152.23.32",
+    "129.153.104.71",
+    "130.61.9.72",
+    "152.70.155.126",
+    "129.153.190.200",
+    "163.192.116.87",
+    "129.153.168.146",
+    "129.154.255.129",
+    "132.145.13.209",
+    "130.162.39.83",
+    "152.69.200.236",
+    "129.159.22.159",
+    "132.226.56.24",
+    "168.138.237.153",
+    "129.159.87.137",
+    "192.18.139.154",
+    "150.230.98.160",
+    "193.123.56.63",
+    "168.138.73.51",
+    "129.151.67.221",
+    "132.226.49.32",
+    "129.146.236.58",
+    "168.138.5.36",
+    "129.146.147.105"
+   ],
+   "AAAA": [],
+   "CNAME": null
+  },
+  "_spf2.intuit.com": {
+   "TXT": [
+    "v=spf1 include:stspg-customer.com include:mail.zendesk.com ip4:139.138.35.44 ip4:139.138.46.121 ip4:139.138.46.176 ip4:139.138.46.219 ip4:139.138.57.55 ip4:139.138.58.119 ip4:216.71.138.33 ip4:68.232.140.138 ip4:107.20.210.250 ip4:52.1.14.157 ~all"
+   ]
+  },
+  "_dmarc.mailchimp.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:19ezfriw@ag.dmarcian.com,mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:19ezfriw@fr.dmarcian.com,mailto:dmarc_ruf@emaildefense.proofpoint.com;"
+   ]
+  },
+  "mailchimp.com._report._dmarc.ag.dmarcian.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mailchimp.com._report._dmarc.emaildefense.proofpoint.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "mx1.intuit.iphmx.com": {
+   "CNAME": null,
+   "A": [
+    "207.54.92.93",
+    "216.71.141.216",
+    "68.232.135.147",
+    "68.232.146.251",
+    "216.71.141.217",
+    "207.54.92.90",
+    "68.232.146.61",
+    "216.71.138.62",
+    "216.71.138.61",
+    "68.232.135.250",
+    "68.232.148.142",
+    "68.232.143.160"
+   ],
+   "AAAA": []
+  },
+  "mx2.intuit.iphmx.com": {
+   "CNAME": null,
+   "A": [
+    "207.54.92.93",
+    "216.71.141.217",
+    "68.232.146.251",
+    "216.71.141.216",
+    "68.232.135.147",
+    "216.71.138.62",
+    "68.232.143.160",
+    "216.71.138.61",
+    "207.54.92.90",
+    "68.232.146.61",
+    "68.232.135.250",
+    "68.232.148.142"
+   ],
+   "AAAA": []
+  },
+  "substack.com": {
+   "TXT": [
+    "facebook-domain-verification=8vbxp2ntmkudc6is3h5r840c9fwo7f",
+    "google-site-verification=4V_X38Yf0J4VJcWFwtG38bOS1nkOWeIWJhticlMgNQE",
+    "google-site-verification=DAkdykID6WqQM6tT7IfSu9_uB7-qIdB039MA_C3T3eA",
+    "google-site-verification=FfNIQIxsRHpj3Y7E_d3N6GFqGgWDZ-sfYojqCilwtqE",
+    "google-site-verification=SXEl7_p4SBszcanSWwVc_3-RFky80c0-94janbeeWI4",
+    "google-site-verification=vQEKLOUDfKNOQAv9W3EUMiRD6e5ibAEPhc2yCzP7big",
+    "tiktok-developers-site-verification=7PgqCAJ52ILLOqf2KELd8uaRfJpuzaLQ",
+    "tiktok-developers-site-verification=A9XRSo8lWy5CPFJ0bqI04KCpUZGAAq7p",
+    "v=spf1 include:_spf.google.com include:mailgun.org include:mail.zendesk.com ~all"
+   ],
+   "MX": [
+    "10 mxa.mailgun.org",
+    "10 mxb.mailgun.org"
+   ]
+  },
+  "_dmarc.substack.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:re+kvnosxqvppz@dmarc.postmarkapp.com; sp=reject; aspf=r;"
+   ]
+  },
+  "substack.com._report._dmarc.dmarc.postmarkapp.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "medium.com": {
+   "TXT": [
+    "07ecf60c9da442a9b3bcce99190ff60a",
+    "Domain Verification for Digicert (10/05/2022)y7ncgbyk39tw482zsbwcnfx0t775d85j",
+    "anthropic-domain-verification-p32bnn=TlzaDtedEYyM5ccLdU8NsQIPP",
+    "apple-domain-verification=Ls6JkesM8aOd8xyQ",
+    "cursor-domain-verification-54pwxn=8yHL5J3FELu0JwETv8iGeZt4A",
+    "dropbox-domain-verification=d7wsnlvbz6l3",
+    "facebook-domain-verification=eqviiajbkkhum35vciytgngt69oan0",
+    "google-site-verification=QuRrrbvTtvFC0uq2BLr_CcuuuDEiNGDJjI7XkPV3s60",
+    "google-site-verification=TUaeSBwTARWW1ntR_TLK0FwD5WKnFCpB5gYVuXkBmlg",
+    "google-site-verification=jUulFqySbosf7Fvi1pvOm1KL3AeQ5L5s18CDIU30xek",
+    "google-site-verification=nlPBDLGxOufYa5DdXnQ8d28h5dJjwy0bSakZq-tSios",
+    "google-site-verification=qmNSvk4iAfYY_fZYv821myqWI4vaInKsGaBTkg4wNRw",
+    "jamf-site-verification=_EozbGvBds-ENo1IHN8Z2A",
+    "linear-domain-verification=tyjcyfd4thj2",
+    "notion-domain-verification=FPUVTTLhldYnVqE4496kGbBhDpf54Y4O7eA8SxkbAHk",
+    "openai-domain-verification=dv-G8sPcKCsIq9tKkWTNFJZh3RE",
+    "tollbit-domain-verification=ad88649c05afef85ddba3e3910778960d3d7bf85193e167281d4e0767d855153",
+    "v=spf1 include:amazonses.com include:_spf.google.com include:mail.zendesk.com include:sendgrid.net include:spf.tipalti.com include:_spf.psm.knowbe4.com ~all",
+    "yahoo-verification-key=nOxcdTfSy6txWr8ZAJ8EevOZHdrxuX4qFKljmgTLsu8="
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "_spf.psm.knowbe4.com": {
+   "TXT": [
+    "v=spf1 ip4:23.21.109.197 ip4:23.21.109.212 ip4:147.160.167.14 ip4:147.160.167.15 ip4:52.49.235.189 ip4:52.49.201.246 -all"
+   ]
+  },
+  "_dmarc.medium.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; sp=reject; pct=100; fo=1; ri=3600; rua=mailto:dmarc.rua@medium.com,mailto:dmarc_agg@vali.email; ruf=mailto:dmarc.rua@medium.com,mailto:ruf@dmarc.medium.com,mailto:dmarc_agg@vali.email;"
+   ]
+  },
+  "medium.com._report._dmarc.vali.email": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "vercel.com": {
+   "TXT": [
+    "google-site-verification=J9NjkBE_oybWpa-OHAkV0VjSjIvIBMfp83tdsQCzxK8",
+    "v=spf1 include:_netblocks.google.com include:_netblocks2.google.com include:_netblocks3.google.com include:mktomail.com include:amazonses.com include:sendgrid.net include:_spf.salesforce.com include:spf.mtasv.net ~all",
+    "doordash-verification=kA2ozHfLLU2lEpqQVmJO7DRKwZArKO",
+    "ahrefs-site-verification_774361e47cac589ba5ff743f90399b1e5792980bd22f0f4c56bfb1eaf571a7e0",
+    "stripe-verification=8ff198a026ba2920fd8f4e45bcc499573d1a342596c6f0f18f3eae226bb8173a",
+    "apple-domain-verification=80dYVZTf3bf7C8H5",
+    "ZOOM_verify_iAqiiWW1TdK-GwbJI7qn1g",
+    "stripe-verification=923c7c6074dc94f4b22136b4236a1dc5433a3276b5fc981799771f781d7a6058",
+    "stripe-verification=69ef655819f74eb6f93f9f7388273112ee8c2439b35502785239d3bf076af574",
+    "MS=ms81951275",
+    "mixpanel-domain-verify=3069307c-7d73-4581-880a-1b61267d06cb",
+    "C575019D1B",
+    "SFMC-JchuOOQGseLonwnFdKq2xDV5UnqnvJRjMKyh7rwz",
+    "loom-verification=5698251381",
+    "notion_verify_82^tYP%}6Q65dbszXu>V?@~stLe]Cm3Dmn8rqe7DZgT1m3o!+PyEbv+Jx04rb%v67BtbG>",
+    "docusign=589bb007-2665-4084-b839-9874df0da0cf",
+    "docusign=8a27eabb-2ba5-4820-a148-36b0ac9f592b",
+    "h1-domain-verification=DmNbUeH65JZUKDLixLxWCEfvFiJcCP6sSR3ymQ3MamqmMN2K",
+    "_saml-domain-challenge=1b4981f2-76a2-401f-8f09-a261a97099af",
+    "whimsical=34ebc92242a47d7e9a6ae5f42f60ad80fccbf094",
+    "_visual-studio-marketplace-vercel.vercel.com:4fe5630e-b256-4d57-9e03-88abeab96b37",
+    "openai-domain-verification=dv-RrobMXwsu06yBo22YAOsZdxP",
+    "stripe-verification=e6c56a2c1de7a8a001d69362c33e8ee39536606dae859f9e5fef982ecd102696",
+    "stripe-verification=D353787AECFE3E8DF14A07DF171A7A0529DB83B8D7CD0C5FD89A9C42A255E38E",
+    "cursor-domain-verification-f3eygw=YMP9VK0KY2xhJrRKFMpkkyhv1",
+    "_k57cawuboit4hp2k6rv5bjbxuvkznwp",
+    "anthropic-domain-verification-08hmep=rIoWryrKgeXgTzXsASQqNA99q",
+    "remote-domain-verification=8be9341d-2ab7-4de7-a26f-68c6af2b30ac",
+    "box-domain-verification=968b9e475ce3f9a3bf3a2436eed2cd67082d8312f5e6559eaa7e1d1514fe03aa",
+    "v=MCPv1; k=ed25519; p=53H31Wxaf08fBk8IOIjlWrxy4pK9KGrLRVSB8WSu8rY=",
+    "serval-domain-verification-40ct5x=VbdjZnWHkRJwpBE0IwXuriy03",
+    "amp-by-sourcegraph-domain-verification-st5f9e=172nCAgVw3POSEMQGXOv24XWO",
+    "plain-domain-verification-vkhaan=eY1PYorYjiTuIxRpcsIDKi19X",
+    "carta-domain-verification-wnnawd=jFGjeToDS0JE6iRBOq79AjxaD",
+    "gather-domain-verification=911fa583-4323-4bc7-9a43-a29ae4a6003e",
+    "planet-scale-domain-verification-hx2k58=gjkMML1gwBAfWtiNyHI4qMBL1"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 aspmx2.googlemail.com",
+    "10 aspmx3.googlemail.com"
+   ]
+  },
+  "_netblocks3.google.com": {
+   "TXT": [
+    "v=spf1 ~all"
+   ]
+  },
+  "spf.mtasv.net": {
+   "TXT": [
+    "v=spf1 ip4:50.31.156.96/27 ip4:104.245.209.192/26 ip4:50.31.205.0/24 ip4:147.160.158.0/24 -all"
+   ]
+  },
+  "_dmarc.vercel.com": {
+   "TXT": [
+    "v=DMARC1; p=quarantine; rua=mailto:df9481016e14030@rep.dmarcanalyzer.com; ruf=mailto:df9481016e14030@for.dmarcanalyzer.com; pct=100; fo=1;"
+   ]
+  },
+  "vercel.com._report._dmarc.rep.dmarcanalyzer.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "supabase.com": {
+   "TXT": [
+    "ZOOM_verify_LkQKLCEOSZMkt2ZfWZsQoF",
+    "google-site-verification=LvTSpLp-EquMSIYv-4caP8Rln0kqiVgXMfZT5jOA_Ro",
+    "google-site-verification=iZqSVmPnujGxdyqGRFI5cKMrdHUL8zIR_GcLd8D2XiA",
+    "google-site-verification=ouqZams1dXBRlKsMoYhfaKk02ciAP_LnSrDLXznbasc",
+    "v=spf1 include:_spf.google.com include:19953346.spf06.hubspotemail.net ~all"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com",
+    "10 alt4.aspmx.l.google.com"
+   ]
+  },
+  "19953346.spf06.hubspotemail.net": {
+   "TXT": [
+    "v=spf1 ip4:3.93.157.0/24 ip4:3.210.190.0/24 ip4:18.208.124.128/25 ip4:54.174.52.0/24 ip4:54.174.57.0/24 ip4:54.174.59.0/24 ip4:54.174.60.0/23 ip4:54.174.63.0/24 ip4:108.179.144.0/20 ip4:139.180.17.0/24 ip4:141.193.184.32/27 ip4:141.193.184.64/26 ip4:141.193.184.128/25 ip4:141.193.185.32/27 ip4:141.193.185.64/26 ip4:141.193.185.128/25 ip4:143.244.80.0/20 ip4:158.247.16.0/20 ip4:216.139.64.0/19 -all"
+   ]
+  },
+  "_dmarc.supabase.com": {
+   "TXT": [
+    "v=DMARC1; p=reject; pct=100; rua=mailto:re+dgebavkwb5w@inbound.dmarcdigests.com; ruf=mailto:team-growth-eng@supabase.com; fo=1; sp=quarantine; aspf=r;"
+   ]
+  },
+  "supabase.com._report._dmarc.inbound.dmarcdigests.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  },
+  "linear.app": {
+   "TXT": [
+    "MS=ms43041516",
+    "ZOOM_verify_rSExBwd4QT2vT9dfq9-UrA",
+    "_i7s7yyc94vavl3yj5txa1bthil5443y",
+    "_qcd9zztuukbep051izx2pjssdl6yae2",
+    "anthropic-domain-verification-7emk8z=c8SuvlXPqgxzVcvjsiQ00cLfO",
+    "apple-domain-verification=zVdJnsxkD6nX5XCL",
+    "cursor-domain-verification-jkgerh=fYGswH2He0dJj0DekVjoNvFKi",
+    "docusign=9bc6c7a7-fde1-48af-bcc3-11f14e980549",
+    "domain-verification=0b7a143e64a100eeb18d7e29c53d3bcf83746f87607ac1f1b6aef8802ad5439d",
+    "google-site-verification=-TwiLtawzz8QlL_LZlkuGibc6klzAuD0DfgytD0TM0g",
+    "google-site-verification=4am7F1KUGPoMFePO3xuz4Eek80WH7im3c9UeedE10pA",
+    "google-site-verification=mFdMlamOogHV4U7WGNYRd55OvljoEx7M_wgpb7zHzfo",
+    "launchdarkly-domain-verification=f702791b-ddb9-496f-80f1-df7499632973",
+    "linear-domain-verification=391958",
+    "mongodb-site-verification=DkQRVTZWWUX0i14d4YZddicK0SF4Qc1L",
+    "notion-domain-verification=WyZnKX70mlPP1r1HchqL7re1MjaYo5c2F2Cy2R2z3XD",
+    "notion-domain-verification=YflTDyf5nncjFK4D85Nsh38ufawi0ExsoOTUzXu9NpT",
+    "openai-domain-verification=dv-cF94uxiJMGTKa374p6jJD0zU",
+    "rippling-domain-verification=806196fd264819a7",
+    "slack-domain-verification=n9BI0EJf0vSJO9ugqYmWNJ5xbOOVQnnTirCGbRZK",
+    "stripe-verification=6EC2FC42DC487CF290EEEE12F5DEE9914E0186EF7BF33C1B6AEB7DD8B643CE80",
+    "v=MCPv1; k=ed25519; p=TmBygOsNYdlqFf+OGFJk7imFQYLPFAmi3a/vklZ6Jqk=",
+    "v=spf1 include:_spf.google.com include:spf.mtasv.net include:44092442.spf10.hubspotemail.net include:amazonses.com ~all",
+    "zoom-domain-verification=ZOOM_verify_228704ccef81496484bd5bd4359389cc"
+   ],
+   "MX": [
+    "1 aspmx.l.google.com",
+    "5 alt1.aspmx.l.google.com",
+    "5 alt2.aspmx.l.google.com",
+    "10 alt3.aspmx.l.google.com"
+   ]
+  },
+  "44092442.spf10.hubspotemail.net": {
+   "TXT": [
+    "v=spf1 ip4:3.93.157.0/24 ip4:3.210.190.0/24 ip4:18.208.124.128/25 ip4:54.174.52.0/24 ip4:54.174.57.0/24 ip4:54.174.59.0/24 ip4:54.174.60.0/23 ip4:54.174.63.0/24 ip4:108.179.144.0/20 ip4:139.180.17.0/24 ip4:141.193.184.32/27 ip4:141.193.184.64/26 ip4:141.193.184.128/25 ip4:141.193.185.32/27 ip4:141.193.185.64/26 ip4:141.193.185.128/25 ip4:143.244.80.0/20 ip4:158.247.16.0/20 ip4:216.139.64.0/19 -all"
+   ]
+  },
+  "_dmarc.linear.app": {
+   "TXT": [
+    "v=DMARC1; p=reject; rua=mailto:re+1790296a475d@inbound.dmarcdigests.com; aspf=r; pct=100"
+   ]
+  },
+  "linear.app._report._dmarc.inbound.dmarcdigests.com": {
+   "TXT": [
+    "v=DMARC1;"
+   ]
+  }
+ }
+}

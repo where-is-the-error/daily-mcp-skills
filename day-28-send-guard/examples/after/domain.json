@@ -1,0 +1,106 @@
+{
+  "domain": "mochidental.kr",
+  "dkim_selectors": [
+    "google"
+  ],
+  "fetched_at": "2026-12-14T03:00:00Z",
+  "resolver": "fixture: 예제용으로 손으로 적은 레코드(실제 존 아님)",
+  "bulk": true,
+  "messages": [
+    "emails/reminder.eml",
+    "emails/notice.eml"
+  ],
+  "recipients": [
+    "minsu.kim@example.com",
+    "jiwoo@hanmail.net"
+  ],
+  "lookalike": {
+    "enabled": true,
+    "max_probe": 40,
+    "fuzzers": [
+      "omission",
+      "tld"
+    ]
+  },
+  "records": {
+    "mochidental.kr": {
+      "TXT": [
+        "google-site-verification=abc123",
+        "v=spf1 include:_spf.google.com include:_spf.mochidental.kr -all"
+      ],
+      "A": [
+        "203.0.113.10"
+      ],
+      "MX": [
+        "10 aspmx.l.google.com",
+        "20 alt1.aspmx.l.google.com"
+      ]
+    },
+    "_spf.google.com": {
+      "TXT": [
+        "v=spf1 ip4:35.190.0.0/17 ip4:74.125.0.0/16 ~all"
+      ]
+    },
+    "_spf.mochidental.kr": {
+      "TXT": [
+        "v=spf1 ip4:203.0.113.0/24 -all"
+      ]
+    },
+    "aspmx.l.google.com": {
+      "A": [
+        "142.250.196.27"
+      ]
+    },
+    "alt1.aspmx.l.google.com": {
+      "A": [
+        "142.250.196.59"
+      ]
+    },
+    "_dmarc.mochidental.kr": {
+      "TXT": [
+        "v=DMARC1; p=reject; sp=reject; adkim=s; aspf=r; rua=mailto:dmarc@mochidental.kr"
+      ]
+    },
+    "google._domainkey.mochidental.kr": {
+      "TXT": [
+        "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArYA/r3XRusCzZS+H3OJUQ2Nw6xE4sganJAV5xNNsrE7e5uuB1+V/FfLXZ6HEwnXuBeo4EJOEeFzIpOd52R2dXQDOmXedtxQ7hfWpcEd8H6iKb6nI9s4MHpLHd2sDf/3MIttS7CtVPAnDlogN3PcoAUEp0sLfJKGsAQW9bD8Eid4J+ahQHPgzWHCQVUHULMw35CW1FI1jqKOg+ObVwrV2NkTcTTS76yh3+nANp9nm9kGDqtwadWcjtoUwJ0Hp8DB38E+vkZLTGmZGD+Ub4Cc7LFYpzDRoKdezN9oaBhkj5I9Bb3qrrZZUXX5rP70Cjh50iGGM3cuZSztF73KtFd5qQQIDAQAB"
+      ]
+    },
+    "send.mochidental.kr": {
+      "A": [
+        "203.0.113.25"
+      ]
+    },
+    "mochidental.com": {
+      "A": [
+        "198.51.100.7"
+      ],
+      "MX": [
+        "10 mx.mochidental.com"
+      ]
+    },
+    "mx.mochidental.com": {
+      "A": [
+        "198.51.100.8"
+      ]
+    },
+    "_dmarc.mochidental.com": {
+      "TXT": [
+        "v=DMARC1; p=reject"
+      ]
+    },
+    "mochidenta.kr": {
+      "A": [
+        "198.51.100.21"
+      ],
+      "MX": [
+        "10 mx.mochidental.com"
+      ]
+    },
+    "_dmarc.mochidenta.kr": {
+      "TXT": [
+        "v=DMARC1; p=reject"
+      ]
+    }
+  }
+}

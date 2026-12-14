@@ -1,0 +1,89 @@
+{
+  "domain": "mochidental.kr",
+  "dkim_selectors": [
+    "default"
+  ],
+  "fetched_at": "2026-12-14T03:00:00Z",
+  "resolver": "fixture: 예제용으로 손으로 적은 레코드(실제 존 아님)",
+  "bulk": true,
+  "messages": [
+    "emails/reminder.eml",
+    "emails/notice.eml"
+  ],
+  "recipients": [
+    "minsu.kim@gmial.com",
+    "info@mochidental.kr"
+  ],
+  "lookalike": {
+    "enabled": true,
+    "max_probe": 40,
+    "fuzzers": [
+      "omission",
+      "tld"
+    ]
+  },
+  "records": {
+    "mochidental.kr": {
+      "TXT": [
+        "google-site-verification=abc123",
+        "v=spf1 include:_spf.google.com include:mail.mochidental.kr ~all",
+        "v=spf1 a mx ?all"
+      ],
+      "A": [
+        "203.0.113.10"
+      ],
+      "MX": [
+        "10 mail.mochidental.kr"
+      ]
+    },
+    "_spf.google.com": {
+      "TXT": [
+        "v=spf1 ip4:35.190.0.0/17 ip4:74.125.0.0/16 ~all"
+      ]
+    },
+    "mail.mochidental.kr": {
+      "CNAME": "ghs.googlehosted.com",
+      "TXT": [
+        "google-site-verification=zzz"
+      ]
+    },
+    "ghs.googlehosted.com": {
+      "A": [
+        "142.250.196.83"
+      ]
+    },
+    "_dmarc.mochidental.kr": {
+      "TXT": [
+        "v=DMARC1; p=none; rua=mailto:dmarc@mochidental.kr"
+      ]
+    },
+    "default._domainkey.mochidental.kr": {
+      "TXT": [
+        "v=DKIM1; k=rsa; t=y; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCn5etqcRblHs+ZSfRwPfvU9C+Sbw7TCKwL4hem0DVVc0sW85OlmlKygDEnumqbdjZ8AuQ5KMNz0jYmhvGL/Cpa8uczKMPH5bdmn1S9T0gRhKWLrUKlge42N6YctxhSpeoIJWI+2hoibaOB7fFkb4lUEvJiRCzQwUGXadTB+TtHBwIDAQAB"
+      ]
+    },
+    "send.mochidental.kr": {
+      "A": [
+        "203.0.113.25"
+      ]
+    },
+    "mochidental.com": {
+      "A": [
+        "198.51.100.7"
+      ],
+      "MX": [
+        "10 mx.mochidental.com"
+      ]
+    },
+    "mx.mochidental.com": {
+      "A": [
+        "198.51.100.8"
+      ]
+    },
+    "mochidenta.kr": {
+      "A": [
+        "198.51.100.21"
+      ]
+    }
+  }
+}
