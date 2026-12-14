@@ -352,7 +352,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--domains", type=int, default=len(DOMAINS))
     parser.add_argument("--messages", type=int, default=120)
     parser.add_argument("--lookalike", default="naver.com,github.com")
-    parser.add_argument("--lookalike-live", action="store_true")
+    parser.add_argument("--lookalike-offline", action="store_true",
+                        help="저장된 레코드로 계산(변형 도메인은 대개 0으로 나온다)")
     parser.add_argument("--out", default=str(WORK / "measure-report.json"))
     args = parser.parse_args(argv)
 
@@ -393,7 +394,7 @@ def main(argv: list[str] | None = None) -> int:
 
     lookalike_domains = [item.strip() for item in args.lookalike.split(",") if item.strip()]
     report["lookalike"] = measure_lookalike(corpus, lookalike_domains,
-                                            live=args.lookalike_live)
+                                            live=not args.lookalike_offline)
     print("변형:", report["lookalike"])
 
     Path(args.out).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",

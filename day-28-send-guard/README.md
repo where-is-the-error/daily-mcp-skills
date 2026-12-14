@@ -146,7 +146,7 @@ $ send-guard compare examples/before examples/after
 ```bash
 python tools/measure.py --fetch     # 공개 도메인 62개 레코드를 실제 DNS 로 수집(tools/corpus)
 python tools/measure.py             # 저장된 코퍼스로 대조 재현(네트워크 없음)
-python tools/measure.py --messages 120 --lookalike-live
+python tools/measure.py --messages 120
 ```
 
 ## 실측 (2026-12-14)
