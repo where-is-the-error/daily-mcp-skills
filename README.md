@@ -44,7 +44,7 @@
 | 25 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) + [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | [`k8s-guard`](day-25-k8s-guard/) — apply 전에 **문법이 아니라 결과**: selector가 안 맞으면 Endpoints 0 · `maxUnavailable`이 전부 내리는지 · PDB가 드레인을 막는지 · CRD보다 CR이 앞인지 · 공개 181문서(6.63MB) 실측, kubernetes-validate 대조 0, 변이 13/13 | 2 → 17 | 270 passed | 20.5s |
 | 26 | [PatzEdi/MCPGex](https://github.com/PatzEdi/MCPGex) + [makenowjust-labs/recheck](https://github.com/makenowjust-labs/recheck) | [`regex-guard`](day-26-regex-guard/) — 붙이기 전에 **통과 범위와 시간**: `$`가 끝 개행을 통과 · `re.match`가 접두사만 봄 · `\d`가 아라비아 숫자 · `(a+)+$`가 1,408ms → `(a+)++$` 0.008ms · 공개 413패턴 + 라벨 23패턴 실측(정적 4/7, 측정 7/7) · regexploit 대조 | 1+1 → 18 | 369 passed | 20.5s |
 | 27 | [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) + [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) | [`query-guard`](day-27-query-guard/) — 붙이기 전에 **이 쿼리가 무엇을 읽는지**: LIKE 'A%'는 SCAN·GLOB 'A*'는 SEARCH(대소문자) · `date(col)`·`col+0`은 인덱스 사망 · `LEFT JOIN`+WHERE는 INNER · 30만 행 전/후 2.7×(LIKE 1.2× vs GLOB 3.7×, ORDER BY 2,124×) · 공개 Chinook 41쿼리 예측 일치 43/52(놓친 경로 0) · 인덱스 쓰기 4.16× | 2 → 17 | 316 passed | 20.5s |
-| 28 | [Wh1isper/mcp-email-server](https://github.com/Wh1isper/mcp-email-server) + [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) | [`send-guard`](day-28-send-guard/) — 보내기 전에 **이 메일이 도착하는지**: `~all` 은 스팸함 · include 조회 합 10 넘으면 PermError · `p=none` 은 아무것도 안 막음 · 원클릭 수신거부 · 공개 62도메인 대조(레코드 30/30 · SPF 57/57 · 구조 52/52 · DMARC 60/60) · 실제 ham 120통 파싱 480/480 · naver 변형 40개 중 8개 무인증 | 18+1 → 18 | 238 passed | 20.5s |
+| 29 | [UseJunior/safe-docx](https://github.com/UseJunior/safe-docx) + [knorq-ai/docx-mcp-server](https://github.com/knorq-ai/docx-mcp-server) | [`docx-guard`](day-29-docx-guard/) — 제출 전에 **지운 줄이 남아 있는지**: 변경 기록·메모·숨은 글자·회사명·서식 경로·주민번호, 지울 수 있는 것은 지운 새 파일 + 다시 재기 · 공개 70개(막음 41 · 작성자 42 · 회사명 14 · 메모 5) · python-docx 대조 문단 63/69 · 24개 고쳐 막음 38→2 | 18 | 693 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -56,6 +56,38 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 29 미리보기
+
+```bash
+cd day-29-docx-guard
+pip install -e ".[dev]"
+docx-guard check examples/before          # 0/100 · 보류 (exit 2)
+docx-guard check examples/after           # 100/100 · 통과 (exit 0)
+docx-guard check examples/before --area rev
+docx-guard clean examples/before out.docx # 기록·메모·속성·바깥 참조를 지운 새 파일 + 다시 재기
+docx-guard compare examples/before examples/after
+python tools/corpus_probe.py              # 공개 70개
+python tools/crosscheck.py                # python-docx 대조
+python tools/clean_probe.py               # 실제로 24개 고쳐 보기
+```
+
+```text
+점수 0/100 · 판정 보류 (막음 12 · 주의 25 · 참고 10)
+■ [rev-deleted-text] 지운 글자 1덩이 — 증거 게으르지만
+■ [rev-view-markup-off] w:revisionView markup=false — 표시만 꺼져 있다
+■ [cmt-present] 메모 2개 · [cmt-sensitive] 개인정보가 든 메모 1개
+■ [hid-vanish] 숨은 텍스트 3곳 — 주민등록번호 900101-1234567
+■ [ext-attached-template] 서식 파일을 밖에서 불러온다 — C:\Users\kbg\…\이력서.dotx
+■ [ext-dde-field] DDEAUTO Excel Sheet1 · [pii-rrn] 주민등록번호 900***
+▲ [meta-company] 회사명 한빛소프트 · [media-orphan] 쓰지 않는 그림 1개(김병권_증명사진.jpg)
+```
+
+- 18개 툴: `open_document` · `document_report` · `check_file` · `revision_report` · `comment_report` · `hidden_report` · `metadata_report` · `external_report` · `media_report` · `access_report` · `pii_report` · `structure_report` · `find_text` · `clean_document` · `compare_documents` · `rule_catalog` · `explain_rule` · `overview`
+- 규칙 **87종**(막음 20 · 주의 38 · 참고 29) — 영역 열 개: 변경 기록·메모·숨은 글자·문서 속성·바깥 참조·매크로/OLE·개인정보·사진·패키지·접근성
+- 실측: **공개 DOCX 70개**(Tika 66 + python-docx 4) 8.9ms/문서 — 막음 41 · 작성자 42개 문서 · 회사명 14 · OLE 11 · 메모 5 · 변경 기록 6 / **python-docx 대조** 문단 63/69(467개) · 표 68/69 · 속성 67/69(보정) · 어긋난 6건은 python-docx 가 `w:ins`·필드 결과·텍스트 상자를 건너뛴 것 / **실제로 24개 고침** 막음 38→2 · 24/24 다시 열림 · 숨은 글자 63곳 제거
+- 읽기 전용: 원본을 고치지 않고, 매크로·OLE 안쪽을 열지 않으며, 읽지 못한 것은 통과로 바꾸지 않는다. 개인정보 값은 가려서만 남긴다
+- 자세한 설명: [day-29-docx-guard/README.md](day-29-docx-guard/README.md)
 
 ## Day 28 미리보기
 
