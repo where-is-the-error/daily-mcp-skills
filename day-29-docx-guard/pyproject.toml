@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docx-guard-mcp"
+version = "0.1.0"
+description = "safe-docx 의 '깨끗한 사본 + 다시 재기' × docx-mcp-server 의 '메모를 1급으로' — 제출 전에 DOCX 안을 읽고, 지운 기록·메모·속성을 지운 새 파일을 만들어 스스로 다시 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "docx", "ooxml", "metadata", "privacy", "redaction"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "python-docx>=1.1"]
+
+[project.scripts]
+docx-guard = "docx_guard.cli:main"
+docx-guard-mcp = "docx_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["docx_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
