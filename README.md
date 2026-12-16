@@ -45,6 +45,7 @@
 | 26 | [PatzEdi/MCPGex](https://github.com/PatzEdi/MCPGex) + [makenowjust-labs/recheck](https://github.com/makenowjust-labs/recheck) | [`regex-guard`](day-26-regex-guard/) — 붙이기 전에 **통과 범위와 시간**: `$`가 끝 개행을 통과 · `re.match`가 접두사만 봄 · `\d`가 아라비아 숫자 · `(a+)+$`가 1,408ms → `(a+)++$` 0.008ms · 공개 413패턴 + 라벨 23패턴 실측(정적 4/7, 측정 7/7) · regexploit 대조 | 1+1 → 18 | 369 passed | 20.5s |
 | 27 | [call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) + [jparkerweb/mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite) | [`query-guard`](day-27-query-guard/) — 붙이기 전에 **이 쿼리가 무엇을 읽는지**: LIKE 'A%'는 SCAN·GLOB 'A*'는 SEARCH(대소문자) · `date(col)`·`col+0`은 인덱스 사망 · `LEFT JOIN`+WHERE는 INNER · 30만 행 전/후 2.7×(LIKE 1.2× vs GLOB 3.7×, ORDER BY 2,124×) · 공개 Chinook 41쿼리 예측 일치 43/52(놓친 경로 0) · 인덱스 쓰기 4.16× | 2 → 17 | 316 passed | 20.5s |
 | 29 | [UseJunior/safe-docx](https://github.com/UseJunior/safe-docx) + [knorq-ai/docx-mcp-server](https://github.com/knorq-ai/docx-mcp-server) | [`docx-guard`](day-29-docx-guard/) — 제출 전에 **지운 줄이 남아 있는지**: 변경 기록·메모·숨은 글자·회사명·서식 경로·주민번호, 지울 수 있는 것은 지운 새 파일 + 다시 재기 · 공개 70개(막음 41 · 작성자 42 · 회사명 14 · 메모 5) · python-docx 대조 문단 63/69 · 24개 고쳐 막음 38→2 | 18 | 693 passed | 20.5s |
+| 30 | [dullroar/gpx_mcp](https://github.com/dullroar/gpx_mcp) + [gps-track-toolkit](https://github.com/Din-es/agent-skills-marketplace/tree/main/plugins/gps-track-toolkit/skills/gps-track-toolkit) | [`gpx-guard`](day-30-gpx-guard/) — 올리기 전에 **시작한 자리가 남았는지**: 왕복·출발 머묾·재방문·작성자·기기·심박·경유지·속도 튐·여러 파일의 공통 시작 칸, 위치를 지운 새 파일 + 다시 재기 · 공개 75개(통과 0 · 앱 이름 74 · 시작 시각 35 · 왕복 3) · gpxpy 대조 점 75/75·거리 0.112% · 9개 다시 재서 4,095→1,873점 | 18 | 500 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -56,6 +57,27 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 30 미리보기
+
+```bash
+cd day-30-gpx-guard
+pip install -e ".[dev]"
+gpx-guard check examples/before            # 0/100 · 보류 (왕복·출발 머묾·작성자 이메일·기기 일련번호)
+gpx-guard scrub examples/before out.gpx --radius 500 --strip-time
+gpx-guard scan ~/tracks --tz Asia/Seoul    # 같은 100m 칸에서 시작하는 파일 찾기
+```
+
+```
+전 0/100 보류 → 후 100/100 통과
+점 922 → 671 (지운 251 · 남긴 비율 73%)
+시작점 504m · 끝점 503m 옮겨짐 (가장 가까운 남은 점 501m / 반경 500m)
+```
+
+- 18개 툴: `open_track` · `track_report` · `privacy_report` · `routine_report` · `scan_folder` ·
+  `home_candidates` · `scrub_track` · `verify_scrub` …
+- 안전: 원본 덮어쓰기 거부, DOCTYPE 거부, 읽지 못한 파일은 보류, 좌표를 주소로 바꾸지 않음
+- 자세한 설명: [day-30-gpx-guard/README.md](day-30-gpx-guard/README.md)
 
 ## Day 29 미리보기
 
