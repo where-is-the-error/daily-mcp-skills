@@ -155,3 +155,27 @@ def test_catalog_area(capsys):
 def test_no_command_is_error(capsys):
     with pytest.raises(SystemExit):
         cli.main([])
+
+
+def test_check_folder_with_one_file(tmp_path, capsys):
+    folder = tmp_path / "one"
+    folder.mkdir()
+    (folder / "a.gpx").write_text(gpx_text(straight(10)), encoding="utf-8")
+    assert cli.main(["check", str(folder)]) in (0, 1, 2)
+    assert "판정" in capsys.readouterr().out
+
+
+def test_check_folder_with_many_files(tmp_path, capsys):
+    folder = tmp_path / "many"
+    folder.mkdir()
+    for i in range(2):
+        (folder / f"{i}.gpx").write_text(gpx_text(straight(5)), encoding="utf-8")
+    assert cli.main(["check", str(folder)]) == 2
+    assert "scan" in capsys.readouterr().err
+
+
+def test_scrub_writes_into_output_folder(track, tmp_path, capsys):
+    out_dir = tmp_path / "public"
+    out_dir.mkdir()
+    cli.main(["scrub", str(track), str(out_dir), "--radius", "300"])
+    assert (out_dir / "ride-public.gpx").exists()

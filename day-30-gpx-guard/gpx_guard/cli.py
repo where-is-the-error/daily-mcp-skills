@@ -31,8 +31,27 @@ def _home(value: str | None) -> tuple[float, float] | None:
     return lat, lon
 
 
+def _single_gpx(path: str) -> str:
+    """폴더를 주면 그 안의 gpx 하나를 쓴다 — 예제 폴더를 그대로 넘길 수 있게."""
+    target = Path(path)
+    if not target.is_dir():
+        return path
+    found = sorted(target.glob("*.gpx"))
+    if len(found) == 1:
+        return str(found[0])
+    raise ValueError(f"{path} 안의 gpx 가 {len(found)}개입니다 — 파일을 지정하거나 `scan` 을 쓰세요")
+
+
+def _output_path(output: str, source: str) -> str:
+    """출력이 폴더면 그 안에 `<원본이름>-public.gpx` 로 쓴다."""
+    target = Path(output)
+    if output.endswith(("/", "\\")) or target.is_dir():
+        return str(target / f"{Path(source).stem}-public.gpx")
+    return output
+
+
 def cmd_check(args: argparse.Namespace) -> int:
-    audit = bundle.audit_file(args.path, home=_home(args.home), tz=args.tz)
+    audit = bundle.audit_file(_single_gpx(args.path), home=_home(args.home), tz=args.tz)
     if args.json:
         print(report.render_json(audit.to_dict()))
     elif args.area:
@@ -59,15 +78,17 @@ def cmd_scan(args: argparse.Namespace) -> int:
 
 
 def cmd_scrub(args: argparse.Namespace) -> int:
+    source = _single_gpx(args.source)
+    output = _output_path(args.output, source)
     cleaned = scrub.clean_and_verify(
-        args.source, args.output, radius=args.radius, home=_home(args.home),
+        source, output, radius=args.radius, home=_home(args.home),
         strip_time=args.strip_time, strip_ele=args.strip_ele,
         simplify_tolerance=args.simplify, tz=args.tz)
     if args.json:
         print(report.render_json(cleaned.to_dict()))
     else:
         print(report.render_clean(cleaned))
-        print(f"→ {Path(args.output).resolve()}")
+        print(f"→ {Path(output).resolve()}")
     return EXIT[cleaned.after.verdict]
 
 
