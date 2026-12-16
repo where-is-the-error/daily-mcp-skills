@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpx-guard-mcp"
+version = "0.1.0"
+description = "gps-track-toolkit 의 '집을 숨긴 새 파일' × gpx_mcp 의 '단위·규칙을 밝히는 측정' — GPX 를 올리기 전에 무엇이 드러나는지 재고, 지운 사본을 스스로 다시 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "gpx", "gps", "privacy", "location", "fitness"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "gpxpy>=1.6"]
+
+[project.scripts]
+gpx-guard = "gpx_guard.cli:main"
+gpx-guard-mcp = "gpx_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["gpx_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
