@@ -111,8 +111,8 @@ $ gpx-guard scan ~/tracks --tz Asia/Seoul
 
 ## 실측 (2026-12-16)
 
-**① 공개 GPX 75개** — [GPSBabel/gpsbabel](https://github.com/GPSBabel/gpsbabel) `reference/` 48개 +
-[tkrajina/gpxpy](https://github.com/tkrajina/gpxpy) `test_files/` 27개를 내려받아 읽기만 했습니다
+**① 공개 GPX 75개** — [GPSBabel/gpsbabel](https://github.com/GPSBabel/gpsbabel) `reference/` 49개 +
+[tkrajina/gpxpy](https://github.com/tkrajina/gpxpy) `test_files/` 26개를 내려받아 읽기만 했습니다
 (파일은 저장소에 넣지 않음, `tools/fetch_corpus.py`).
 
 | 항목 | 값 |
