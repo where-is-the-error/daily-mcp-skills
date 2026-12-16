@@ -183,7 +183,7 @@ MCP 로 붙이기(툴 18개):
 ## 개발
 
 ```bash
-pytest                       # 500 passed (in-memory MCP · stdio 서브프로세스 포함)
+pytest                       # 503 passed (in-memory MCP · stdio 서브프로세스 포함)
 python3 tools/fetch_corpus.py && python3 tools/corpus_probe.py
 python3 tools/crosscheck.py && python3 tools/scrub_probe.py
 python3 reels/build_audio.py && python3 reels/build_reels.py && python3 reels/verify.py

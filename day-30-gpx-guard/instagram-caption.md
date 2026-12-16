@@ -40,7 +40,7 @@ Strava·Garmin·Coros 어디서 내보내도, 앱에서 켜 둔 '숨김 구역'�
 
 올리기 전 2초면 확인할 수 있는 것들입니다.
 
-규칙 77종 · MCP 툴 18개 · 테스트 500개 통과 · 공개 스킬 2개(MIT)를 섞어 만든 도구입니다.
+규칙 77종 · MCP 툴 18개 · 테스트 503개 통과 · 공개 스킬 2개(MIT)를 섞어 만든 도구입니다.
 코드는 GitHub where-is-the-error/daily-mcp-skills 의 day-30-gpx-guard 에 있습니다.
 
 #GPX #프라이버시 #러닝기록 #Strava #개인정보
