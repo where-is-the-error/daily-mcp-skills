@@ -415,30 +415,12 @@ def scene_limits(u: float) -> Image.Image:
         y = 560 + index * 84
         paste_text(img, "·", 72, y, 30, "black", RED, alpha=a)
         paste_text(img, line, 104, y + 3, 21, "bold", (216, 224, 234), alpha=a)
-    paste_text(img, "모르는 것은 통과로 바꾸지 않는다", 72, 1060, 24, "black", VIOLET,
-               alpha=fade(u, 0.82))
-    footer()(img)
-    return img
-
-
-def scene_tools(u: float) -> Image.Image:
-    img = DARK.copy()
-    brand(img)
-    paste_text(img, "gpx-guard", 72, 448, 26, "semibold", CYAN)
-    paste_text(img, f"규칙 {RULES} · 툴 {TOOLS}", 66, 486, 50, "black", FG)
-    paste_text(img, f"테스트 {TESTS} 통과", 66, 552, 34, "black", GREEN, alpha=fade(u, 0.22))
-    paste_text(img, "형식 · 측정 · 품질 · 위치 · 작성정보 · 글자", 72, 618, 20,
-               "semibold", MUTED, alpha=fade(u, 0.4))
-    a = fade(u, 0.12)
-    rounded(img, (66, 690, 846, 1010), CARD, radius=22, width=2, alpha=int(235 * a))
-    rows = ["open_track → track_report", "privacy_report · routine_report",
-            "scan_folder → home_candidates", "scrub_track → verify_scrub"]
-    for index, line in enumerate(rows):
-        aa = fade(u, 0.16 + index * 0.06)
-        paste_text(img, line, 92, 718 + index * 58, 21, "semibold",
-                   (186, 202, 220) if index < 3 else GREEN, alpha=aa)
-    paste_text(img, "GPX 파일 하나 — 읽기만, 고친 것은 새 파일", 92, 956, 19, "semibold",
-               (140, 156, 174), alpha=fade(u, 0.45))
+    a = fade(u, 0.78)
+    rounded(img, (66, 984, 846, 1074), CARD, radius=22, width=2, alpha=int(225 * a))
+    paste_text(img, "gpx-guard · 규칙 77 · 툴 18 · 테스트 503", 92, 1004, 21, "bold",
+               (198, 230, 212), alpha=a)
+    paste_text(img, "모르는 것은 통과로 바꾸지 않는다", 92, 1040, 20, "semibold", VIOLET,
+               alpha=fade(u, 0.88))
     footer()(img)
     return img
 
