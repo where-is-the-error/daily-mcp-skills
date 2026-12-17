@@ -1,0 +1,28 @@
+/* 한울 상점 — 웹폰트. (고친 뒤)
+   before 와 같은 글·같은 화면인데, 폰트와 CSS 가 서로 같은 말을 하도록 맞췄다. */
+@font-face {
+  font-family: 'Hanul Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/hanul-sans-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Hanul Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/hanul-sans-700.woff2') format('woff2');
+}
+
+body {
+  font-family: 'Hanul Sans', system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 32px;
+}

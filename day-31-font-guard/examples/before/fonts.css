@@ -1,0 +1,37 @@
+/* 한울 상점 — 웹폰트. (고치기 전) */
+@font-face {
+  font-family: 'Hanul Sans';
+  src: url('fonts/hanul-sans-500.ttf');
+  font-weight: 500;
+  unicode-range: U+AC00-D7A3;
+}
+
+@font-face {
+  font-family: 'Hanul Sans';
+  src: url('fonts/hanul-sans-500.ttf');
+  font-weight: 500;
+  unicode-range: U+AC00-D7A3;
+}
+
+@font-face {
+  font-family: 'Hanul Sans';
+  src: url('fonts/hanul-sans-700.eot') format('embedded-opentype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Legacy Display';
+  src: url('fonts/legacy-display.ttf');
+  font-weight: 700;
+}
+
+body {
+  font-family: 'Hanul Sans';
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 32px;
+}
