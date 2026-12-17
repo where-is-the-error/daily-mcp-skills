@@ -254,19 +254,20 @@ def score_ring(img, cx, cy, radius, value, color, label="덮음"):
 def scene_hook(u: float) -> Image.Image:
     img = dust(BASE.copy())
     brand(img)
-    paste_text(img, "웹폰트", 72, 452, 40, "bold", MUTED, alpha=fade(u, 0.0))
-    paste_text(img, "파일만 바꾸면 끝?", 70, 496, 62, "black", FG, alpha=fade(u, 0.06))
-    paste_text(img, "아니다 — 글자 3개가 없다", 72, 580, 34, "bold", RED, alpha=fade(u, 0.2))
+    paste_text(img, "웹폰트", 72, 452, 40, "bold", MUTED, alpha=1.0)
+    paste_text(img, "파일만 바꾸면 끝?", 70, 496, 62, "black", FG, alpha=1.0)
+    paste_text(img, "아니다 — 글자 3개가 없다", 72, 580, 34, "bold", RED, alpha=1.0)
     glyph_grid(img, 72, 640, 96, 5,
                [("원", "empty"), ("가", "ok"), ("0", "empty"), ("1", "ok"), ("₩", "missing")])
+    # 첫 프레임부터 문장이 보이고, 막대만 0 → 92.3% 로 차오른다(루프가 자연스럽게 이어진다)
     pct = 92.3 * ease_out(u / 0.85)
-    bar(img, 72, 810, 700, 22, pct / 100, RED, alpha=fade(u, 0.1))
-    paste_text(img, f"덮음 {pct:.1f}%", 72, 846, 30, "bold", FG, alpha=fade(u, 0.1))
+    bar(img, 72, 810, 700, 22, pct / 100, RED, alpha=1.0)
+    paste_text(img, f"덮음 {pct:.1f}%", 72, 846, 30, "bold", FG, alpha=1.0)
     paste_text(img, f"빠짐 {MISSING_CHARS}자 · ·—₩", 300, 852, 26, "semibold", MUTED,
-               alpha=fade(u, 0.25))
+               alpha=1.0)
     badge(img, 72, 906, "판정 보류 · 막음 8", RED)
     paste_text(img, "폰트는 파일 + CSS + 라이선스가 같이 맞아야 한다", 72, 990, 26, "semibold", DIM,
-               alpha=fade(u, 0.45))
+               alpha=1.0)
     footer()(img)
     return img
 
