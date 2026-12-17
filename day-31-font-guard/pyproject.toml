@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "font-guard-mcp"
+version = "0.1.0"
+description = "font-mcp-server 의 '폰트를 CSS 와 짝지어 읽기' × fontlab-mcp-server 의 '글리프 단위' — 웹폰트를 올리기 전에 이 글자가 나오는지, 이 라이선스로 되는지 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "font", "webfont", "typography", "woff2", "license"]
+dependencies = ["mcp>=2.3,<3", "brotli>=1.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "fontTools>=4.50", "Pillow>=10"]
+
+[project.scripts]
+font-guard = "font_guard.cli:main"
+font-guard-mcp = "font_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["font_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
