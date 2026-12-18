@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shell-guard-mcp"
+version = "0.1.0"
+description = "mcp-shell-server 의 'argv 로 본다·허용 목록은 안전 보장이 아니다' × bash-best-practices 의 '스크립트의 모양 하나·이식성 바닥 선언' — 실행하기 전에 셸 스크립트가 실제로 무엇을 하는지 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "shell", "bash", "shellcheck", "posix", "safety"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "shellcheck-py>=0.10"]
+
+[project.scripts]
+shell-guard = "shell_guard.cli:main"
+shell-guard-mcp = "shell_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["shell_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
