@@ -47,6 +47,7 @@
 | 29 | [UseJunior/safe-docx](https://github.com/UseJunior/safe-docx) + [knorq-ai/docx-mcp-server](https://github.com/knorq-ai/docx-mcp-server) | [`docx-guard`](day-29-docx-guard/) — 제출 전에 **지운 줄이 남아 있는지**: 변경 기록·메모·숨은 글자·회사명·서식 경로·주민번호, 지울 수 있는 것은 지운 새 파일 + 다시 재기 · 공개 70개(막음 41 · 작성자 42 · 회사명 14 · 메모 5) · python-docx 대조 문단 63/69 · 24개 고쳐 막음 38→2 | 18 | 693 passed | 20.5s |
 | 30 | [dullroar/gpx_mcp](https://github.com/dullroar/gpx_mcp) + [gps-track-toolkit](https://github.com/Din-es/agent-skills-marketplace/tree/main/plugins/gps-track-toolkit/skills/gps-track-toolkit) | [`gpx-guard`](day-30-gpx-guard/) — 올리기 전에 **시작한 자리가 남았는지**: 왕복·출발 머묾·재방문·작성자·기기·심박·경유지·속도 튐·여러 파일의 공통 시작 칸, 위치를 지운 새 파일 + 다시 재기 · 공개 75개(통과 0 · 앱 이름 74 · 시작 시각 35 · 왕복 3) · gpxpy 대조 점 75/75·거리 0.112% · 9개 다시 재서 4,095→1,873점 | 18 | 503 passed | 20.5s |
 | 31 | [font-mcp-server](https://github.com/miruna23-08/font-mcp-server) + [FontLab MCP](https://github.com/Dithilli/fontlab-mcp-server) | [`font-guard`](day-31-font-guard/) — 올리기 전에 **이 글자가 나오는지, 이 라이선스로 되는지**: cmap 글자 하나·빈 윤곽·무게 합성·fsType·unicode-range, 고친 CSS 로 다시 재기 · 공개 폰트 15개(라이선스 문장 0/15 · 한글 전체 4/15 · 빈 글리프 116 · subset 청구 12,388자 중 112자 없음) · fontTools 95/95 · 렌더 7,272회 · 예제 0→100 | 11+38 → 18 | 256 passed | 20.5s |
+| 32 | [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) + [bash-best-practices-skill](https://github.com/rokokol/bash-best-practices-skill) | [`shell-guard`](day-32-shell-guard/) — 실행하기 전에 **이 줄이 무엇을 실행하는지**: argv 로 본 인자 개수·`set -e` 가 꺼지는 세 자리·`rm -rf "$D"/*` 가 루트가 되는 순간·`local x=$(…)`·`sed -i`·`--help` 가 자기 파일을 읽는 문제, 고칠 수 있는 것만 고쳐 다시 재기 · 공개 100개(18,282줄·보류 67 · 중앙 36점) · shellcheck 동등 쌍 86.2% · bash 필드 387/387 · 예제 0→100 | 19 | 436 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -58,6 +59,32 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 32 미리보기
+
+```bash
+cd day-32-shell-guard
+pip install -e ".[dev]"
+shell-guard check examples/before/deploy.sh          # 0/100 · 보류 (막음 11)
+shell-guard argv examples/before/deploy.sh --set 'DIR=/tmp/my build'
+shell-guard fix examples/before/deploy.sh --out /tmp/fixed.sh
+shell-guard check examples/after/deploy.sh           # 100/100 · 통과
+python tools/bash_crosscheck.py                      # bash 와 인자 나누기 대조
+python tools/shellcheck_crosscheck.py                # shellcheck 와 같은 줄 대조
+```
+
+```
+cp -r $DIR/out/* $BUILD   DIR="/tmp/my build" 일 때
+  → cp -r /tmp/my 'build/out/*' <값>     (인자 다섯 개, 의도한 경로가 아니다)
+
+before 0/100 보류 (막음 11) → after 34/100 (자동으로 고친 것만) → 사람이 고친 파일 100/100
+사라진 줄 0 · 규칙 99종 · 툴 19개
+```
+
+- 19개 툴: `open_script` · `list_commands` · `argv_preview` · `audit_script` ·
+  `danger_report` · `fix_plan` · `write_fixed_script` …
+- 안전: 원본 덮어쓰기 거부, 실행하지 않음, 값이 없으면 개수를 '모른다'로 남김
+- 자세한 설명: [day-32-shell-guard/README.md](day-32-shell-guard/README.md)
 
 ## Day 30 미리보기
 
