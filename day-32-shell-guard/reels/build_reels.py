@@ -7,7 +7,7 @@
 
 0.0 ~ 1.6   훅     "셸 스크립트는 / 읽어도 모른다" + 판정 0 → 100 (첫 프레임부터)
 1.6 ~ 5.6   원리   한 줄은 명령 하나가 아니다 — $DIR/out/* 가 두 인자로 갈라진다
-5.6 ~ 9.6   실측   공개 100개 · 18,282줄 · 보류 67 · 중앙 36점 · shellcheck 86.2% · bash 387/387
+5.6 ~ 9.6   실측   공개 100개 · 18,282줄 · 보류 67 · 중앙 36점 · shellcheck 83.8% · bash 387/387
 9.6 ~ 13.6  위험   rm -rf "$D"/* · local x=$(cmd) · sed -i
 13.6 ~ 16.4 고치기 before 0/100 → after 100/100 · 자동 고쳐도 34 · 사라진 줄 0
 16.4 ~ 18.2 한계   실행하지 않는다 · 값 모르면 모른다 · 규칙 99 · 툴 19 · 테스트 436
@@ -63,9 +63,9 @@ HOLD, WARN_C, PASS = 67, 32, 1
 MEDIAN_SCORE, MEAN_SCORE = 36, 38.5
 BLOCK_HITS, WARN_HITS = 137, 745
 MS_MEDIAN, MS_P95 = 4.1, 36.2
-SC_PAIRS, SC_BOTH, SC_UNION = 4, 25, 29
-SC_AGREEMENT = 86.2
-SC_PRECISION, SC_RECALL = 46.2, 79.7
+SC_PAIRS, SC_BOTH, SC_UNION = 4, 31, 37
+SC_AGREEMENT = 83.8
+SC_PRECISION, SC_RECALL = 44.7, 80.2
 BASH_CASES, BASH_AGREE, BASH_UNKNOWN = 396, 387, 9
 BEFORE_SCORE, AFTER_SCORE, AUTO_SCORE = 0, 100, 34
 BEFORE_BLOCK, AFTER_BLOCK = 11, 0

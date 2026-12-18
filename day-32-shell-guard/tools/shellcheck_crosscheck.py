@@ -118,7 +118,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     binary = find_shellcheck()
-    files = sorted(Path(args.dir).glob("*.sh"))
+    files = sorted([*Path(args.dir).glob("*.sh"), *Path(args.dir).glob("*.bash")])
     if args.limit:
         files = files[:args.limit]
     equivalent = {rule: Stats() for rule in EQUIVALENT}
