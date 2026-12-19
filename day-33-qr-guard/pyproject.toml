@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qr-guard-mcp"
+version = "0.1.0"
+description = "qrzap 의 '구조화된 QR 내용(wifi·vcard·url)' × barcode-scanner-mcp 의 '찍어서 읽기' — 인쇄·게시하기 전에 이 QR 코드가 실제로 찍히는지, 무엇이 보이는지 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "qr", "qrcode", "reed-solomon", "print", "safe-zone"]
+dependencies = ["mcp>=2.3,<3", "pillow>=10", "numpy>=1.26"]
+
+[project.optional-dependencies]
+probe = ["opencv-python-headless>=4.8", "zxing-cpp>=2.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+qr-guard = "qr_guard.cli:main"
+qr-guard-mcp = "qr_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["qr_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
