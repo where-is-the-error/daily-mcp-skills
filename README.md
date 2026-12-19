@@ -48,6 +48,7 @@
 | 30 | [dullroar/gpx_mcp](https://github.com/dullroar/gpx_mcp) + [gps-track-toolkit](https://github.com/Din-es/agent-skills-marketplace/tree/main/plugins/gps-track-toolkit/skills/gps-track-toolkit) | [`gpx-guard`](day-30-gpx-guard/) — 올리기 전에 **시작한 자리가 남았는지**: 왕복·출발 머묾·재방문·작성자·기기·심박·경유지·속도 튐·여러 파일의 공통 시작 칸, 위치를 지운 새 파일 + 다시 재기 · 공개 75개(통과 0 · 앱 이름 74 · 시작 시각 35 · 왕복 3) · gpxpy 대조 점 75/75·거리 0.112% · 9개 다시 재서 4,095→1,873점 | 18 | 503 passed | 20.5s |
 | 31 | [font-mcp-server](https://github.com/miruna23-08/font-mcp-server) + [FontLab MCP](https://github.com/Dithilli/fontlab-mcp-server) | [`font-guard`](day-31-font-guard/) — 올리기 전에 **이 글자가 나오는지, 이 라이선스로 되는지**: cmap 글자 하나·빈 윤곽·무게 합성·fsType·unicode-range, 고친 CSS 로 다시 재기 · 공개 폰트 15개(라이선스 문장 0/15 · 한글 전체 4/15 · 빈 글리프 116 · subset 청구 12,388자 중 112자 없음) · fontTools 95/95 · 렌더 7,272회 · 예제 0→100 | 11+38 → 18 | 256 passed | 20.5s |
 | 32 | [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) + [bash-best-practices-skill](https://github.com/rokokol/bash-best-practices-skill) | [`shell-guard`](day-32-shell-guard/) — 실행하기 전에 **이 줄이 무엇을 실행하는지**: argv 로 본 인자 개수·`set -e` 가 꺼지는 세 자리·`rm -rf "$D"/*` 가 루트가 되는 순간·`local x=$(…)`·`sed -i`·`--help` 가 자기 파일을 읽는 문제, 고칠 수 있는 것만 고쳐 다시 재기 · 공개 100개(18,282줄·보류 67 · 중앙 36점) · shellcheck 동등 쌍 83.8% · bash 필드 387/387 · 예제 0→100 | 19 | 436 passed | 20.5s |
+| 33 | [pranav-bhatkar/qrzap](https://github.com/pranav-bhatkar/qrzap) + [domdomegg/barcode-scanner-mcp](https://github.com/domdomegg/barcode-scanner-mcp) | [`qr-guard`](day-33-qr-guard/) — 인쇄·게시하기 전에 **이 QR 코드가 실제로 찍히는지**: 격자·여백(4모듈)·정정 수준·명암비·반전·URL 위험·WiFi 비밀번호 노출, 카메라 열화(축소·흐림·JPEG40·기울기 12°·대비 45%) 시험 × 디코더 셋(자체 격자 디코더·OpenCV·zxing), 읽은 내용 그대로 새 PNG 로 다시 인코딩·재감사 · 공개 QR 사진 180장(격자 판독 138·자체 vs zxing 99/99 일치·명암비 중앙 3.58) · Segno 226쌍 대조 불일치 0 · 왕복 131/131 · 정정 t 24/24 · 예제 0→100 | 64 | 677 passed | 20.5s |
 
 ## 다음 화 만드는 법 (Day 02~)
 
@@ -59,6 +60,42 @@
 6. **목록 표에 한 줄 추가**하고 커밋. 커밋은 `feat(day-NN)` / `test(day-NN)` / `docs(day-NN)` / `content(day-NN)`으로 나눈다.
 
 > 릴스 제작에는 `ffmpeg`가 필요하다. 없으면 `pip install imageio-ffmpeg`로 받은 바이너리 경로를 `ffmpeg`로 심볼릭 링크해 쓴다.
+
+## Day 33 미리보기
+
+```bash
+cd day-33-qr-guard
+pip install -e ".[probe,dev]"     # probe: opencv-python-headless · zxing-cpp (선택)
+qr-guard check examples/before/poster-bad.png        # 0/100 · 보류 (막음 3)
+qr-guard fix examples/before/poster-bad.png --out /tmp/poster.png   # → 100/100 · 통과
+qr-guard check examples/after/poster-good.png --width-mm 60
+qr-guard probe examples/after/poster-good.png --width-mm 60
+qr-guard build --type wifi --params '{"ssid":"guest","password":"12345678"}' --out /tmp/wifi.png --verbose
+python tools/corpus_probe.py --fetch               # zxing blackbox 180장 실측
+python tools/segno_crosscheck.py                   # Segno 와 행렬 대조 (pip install segno)
+python tools/roundtrip_probe.py                    # 자체 왕복 131 · 정정 한도 실험
+```
+
+```
+poster-bad.png · 50×50 · 415B · 25×25 모듈 (버전 2) · L/3 · 모듈 2.00px
+점수 0/100 · 판정 보류 (막음 3 · 주의 4 · 참고 1)
+
+■ [cropped-symbol] 기호가 이미지 가장자리에 잘려 붙어 있다
+■ [module-under-3px] 모듈이 3픽셀 미만이다
+■ [quiet-zone-missing] 조용한 칸(여백)이 없다
+▲ [ecc-l] · ▲ [inverted-code] · ▲ [colored-modules] · ▲ [colored-background]
+
+before 0/100 보류 → after 100/100 통과 · 정정 L→Q · 모듈 2→8px · 여백 0→4모듈 · 내용 보존 O · 해결 7종
+```
+
+- 20개 툴: `open_image` · `open_payload` · `audit_image` · `geometry_report` · `format_report` ·
+  `contrast_report` · `payload_report` · `decode_report` · `exposure_report` · `probe_report` ·
+  `print_plan` · `fix_plan` · `write_fixed_image` · `build_payload_tool` · `make_qr` ·
+  `compare_images` · `rule_catalog` · `explain_rule` · `overview` …
+- 규칙 **64종**(막음 14 · 주의 42 · 참고 8) — QR 인코더·디코더·Reed–Solomon 을 ISO/IEC 18004 표에서 직접 구현
+- 실측: 공개 QR 사진 180장 → 격자 판독 138(76.7%) · 자체 vs zxing 99/99 · 명암비 중앙 3.58 / Segno 226쌍 불일치 0 / 왕복 131/131 · 정정 t 24/24
+- 안전: 원본 덮어쓰기 거부 · 내용 보존 확인 · 비밀번호는 보고서에 안 실음 · **읽지 못한 것은 통과가 아니다**
+- 자세한 설명: [day-33-qr-guard/README.md](day-33-qr-guard/README.md)
 
 ## Day 32 미리보기
 
