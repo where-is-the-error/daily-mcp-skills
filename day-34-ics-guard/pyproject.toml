@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ics-guard-mcp"
+version = "0.1.0"
+description = "icskit-mcp 의 '직접 만든 RFC 5545 파서·DST 정확한 반복' × icalendar-recurrence-audit 스킬의 '읽기 전용 오프라인 반복 감사' — 캘린더 초대(.ics)를 보내기·가져오기 전에 이 반복이 실제로 언제인지 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "icalendar", "ics", "rfc5545", "rrule", "dst", "timezone", "calendar"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+crosscheck = ["icalendar>=7", "recurring-ical-events>=3", "python-dateutil>=2.9"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ics-guard = "ics_guard.cli:main"
+ics-guard-mcp = "ics_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["ics_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

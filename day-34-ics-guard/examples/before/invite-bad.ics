@@ -1,0 +1,15 @@
+﻿BEGIN:VCALENDAR
+BEGIN:VEVENT
+UID:design-review-2026q4@example.com
+DTSTAMP:20261201T010203Z
+DTSTART;TZID=Asia/Seoul:20261214T060000Z
+DTEND;TZID=Asia/Seoul:20261214T070000Z
+DURATION:PT1H
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=6
+SUMMARY:디자인 리뷰 — 4분기 랜딩 페이지 시안 검토와 다음 주 액션 아이템 정리, 그리고 참석자 모두 사전에 링크 확인
+organizer;CN=김병권:mailto:kim@example.com
+attendee;CN=김병권:mailto:kim@example.com
+attendee;CN=박서연:mailto:park@example.com
+END:VEVENT
+
+END:VCALENDAR
