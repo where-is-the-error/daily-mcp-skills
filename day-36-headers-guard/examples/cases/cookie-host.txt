@@ -1,0 +1,4 @@
+HTTP/1.1 200 OK
+Set-Cookie: __Host-sid=abc; Domain=.example.com; SameSite=None
+Set-Cookie: __Secure-token=def; Path=/
+Set-Cookie: tracking=1; Domain=.com; Max-Age=99999999; SameSite=Lax

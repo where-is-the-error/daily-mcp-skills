@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headers-guard-mcp"
+version = "0.1.0"
+description = "GaProgMan/OwaspHeaders.Core 의 헤더 지침 스킬 × pipeworx-io/mcp-owasp 의 통제 인용 — HTTP 응답 헤더를 배포 전에, 브라우저가 실제로 적용할 정책으로 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "http-headers", "security-headers", "csp", "hsts", "cookies", "cors", "owasp"]
+dependencies = ["mcp>=2.3,<3", "httpx>=0.27"]
+
+[project.optional-dependencies]
+crosscheck = ["content-security-policy>=0.2"]
+dev = ["pytest>=8", "content-security-policy>=0.2"]
+
+[project.scripts]
+headers-guard = "headers_guard.cli:main"
+headers-guard-mcp = "headers_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["headers_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

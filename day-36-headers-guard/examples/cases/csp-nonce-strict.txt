@@ -1,0 +1,2 @@
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'none'; script-src 'nonce-abc123' 'strict-dynamic' 'unsafe-inline' https:; style-src 'nonce-abc123'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests; report-uri /csp-report
