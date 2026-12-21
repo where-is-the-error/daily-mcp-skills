@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cert-guard-mcp"
+version = "0.1.0"
+description = "GitHub30/ssl-mcp-server 의 '원격 체인을 받아 파싱' × ssl-tls-management 스킬의 '신뢰 사슬·갱신 전 점검' — TLS 인증서 체인을 붙이기 전에 브라우저가 정말 받아들이는지 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "tls", "ssl", "x509", "certificate", "asn1", "pki", "https"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+crosscheck = ["cryptography>=42", "certifi>=2024"]
+dev = ["pytest>=8", "cryptography>=42", "certifi>=2024"]
+
+[project.scripts]
+cert-guard = "cert_guard.cli:main"
+cert-guard-mcp = "cert_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["cert_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
