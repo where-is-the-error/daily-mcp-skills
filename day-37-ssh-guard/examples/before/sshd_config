@@ -1,0 +1,35 @@
+# 예제용 — 일부러 위험한 sshd_config (ssh-guard before)
+Port 22
+ListenAddress 0.0.0.0
+PermitRootLogin yes
+PasswordAuthentication yes
+KbdInteractiveAuthentication yes
+ChallengeResponseAuthentication yes
+PermitEmptyPasswords yes
+PubkeyAuthentication yes
+HostbasedAuthentication yes
+GSSAPIAuthentication yes
+MaxAuthTries 6
+LoginGraceTime 2m
+PermitUserEnvironment yes
+IgnoreRhosts no
+StrictModes no
+UsePAM yes
+AuthorizedKeysFile /srv/keys/authorized_keys
+X11Forwarding yes
+AllowTcpForwarding yes
+GatewayPorts yes
+PermitTunnel yes
+AllowAgentForwarding yes
+UseDNS yes
+ClientAliveInterval 0
+LogLevel ERROR
+Banner none
+KexAlgorithms diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha1,curve25519-sha256
+Ciphers 3des-cbc,aes128-cbc,aes256-ctr
+MACs hmac-md5-96,hmac-sha1,hmac-sha2-256-etm@openssh.com
+PubkeyAcceptedAlgorithms ssh-rsa,ssh-ed25519
+HostbasedAcceptedAlgorithms ssh-rsa
+CASignatureAlgorithms ssh-rsa,ssh-ed25519
+HostKey /etc/ssh/ssh_host_dsa_key
+Subsystem sftp /usr/lib/openssh/sftp-server

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-guard-mcp"
+version = "0.1.0"
+description = "DeerYang/server-security-init-skill 의 잠금 없는 SSH 하드닝 스킬 × tufantunc/ssh-mcp 의 호스트 키·설정 해석 — SSH 설정을 sshd·ssh 처럼 읽고 잠금 없이 조이는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "ssh", "sshd_config", "ssh_config", "authorized_keys", "known_hosts", "openssh", "hardening"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+crosscheck = ["cryptography>=43", "paramiko>=3", "httpx>=0.27"]
+dev = ["pytest>=8", "cryptography>=43"]
+
+[project.scripts]
+ssh-guard = "ssh_guard.cli:main"
+ssh-guard-mcp = "ssh_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["ssh_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

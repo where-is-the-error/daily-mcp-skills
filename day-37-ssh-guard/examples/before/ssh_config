@@ -1,0 +1,17 @@
+# 예제용 — 일부러 위험한 ssh_config (ssh-guard before)
+Host *
+  ForwardAgent yes
+  ForwardX11 yes
+  ServerAliveInterval 0
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+
+Host web1
+  HostName web1.example.com
+  User root
+  IdentityFile id_ed25519_before
+  KexAlgorithms diffie-hellman-group14-sha1,curve25519-sha256
+  Ciphers aes128-cbc,aes256-ctr
+  MACs hmac-sha1,hmac-sha2-256-etm@openssh.com
+  HostKeyAlgorithms ssh-rsa,ssh-ed25519
+  PubkeyAcceptedAlgorithms ssh-rsa,rsa-sha2-256
