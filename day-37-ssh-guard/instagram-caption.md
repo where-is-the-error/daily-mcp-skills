@@ -17,21 +17,17 @@ SSH 설정은 "적어 둔 줄"이 아니라 "sshd가 읽는 규칙"이 전부입
 · 알고리즘 — SHA-1 KEX, CBC·3DES, MD5 MAC, DSA HostKey, ssh-rsa 서명, curve25519/AEAD/-etm 없음
 · ssh 클라이언트 — StrictHostKeyChecking no, UserKnownHostsFile /dev/null, 암호 없는 IdentityFile, 키 권한 0644, ForwardAgent, Host * 먼저
 · authorized_keys — 옵션 없는 키, from="*", permitopen="any", DSA, RSA<2048, 중복, 만료
-· known_hosts — DSA·RSA<2048, 와일드카드 호스트, 같은 호스트에 다른 키 둘(중간자 확인)
-· 키 — DSA, RSA<2048, 인증서 만료/무기한/와일드카드 주체, 개인키 암호 없음/약한 cipher/라운드/권한
+· known_hosts·키 — DSA·RSA<2048, 와일드카드 호스트, 같은 호스트에 다른 키 둘(중간자 확인), 인증서 만료, 개인키 암호 없음/약한 cipher/권한
 · 잠금 — 비밀번호를 껐는데 키가 확인되지 않으면 통과가 아니라 '보류'. AllowUsers가 그 사용자를 막으면 막음
 
 실측 (2026-12-23 · GitHub 코드 검색, 원문은 저장소에 안 넣음)
-공개 sshd_config 34개(622줄, 파싱 문제 7건, 0.12ms/파일) → 통과 0 · 주의 12 · 보류 22 · 점수 중앙 28 · 최고 84
-Banner 없음 31 · ClientAlive 0 30 · LoginGraceTime>60 30 · PermitRootLogin yes 7 · DSA HostKey 7 · PasswordAuthentication yes 17
-ssh_config 24개 → 통과 4 · 주의 13 · 보류 7 · StrictHostKeyChecking no 7 · UserKnownHostsFile /dev/null 3 · IdentityFile 없음 11
-authorized_keys 35개 144키 → 옵션이 붙은 키 2개(1.4%) · restrict 있는 키 0 · DSA 3파일 · RSA<2048 4파일
-독립 대조 — GitHub 57명 공개키 102개 파싱 102/102 · cryptography 101/101 · paramiko 101/101 일치(둘 다 sk- 1개 제외), 개인키 5/5
+sshd_config 34개(622줄·0.12ms/파일) → 통과 0 · 주의 12 · 보류 22 · 중앙 28 · PermitRootLogin yes 7 · DSA HostKey 7 · PasswordAuth yes 17 · Banner 없음 31 · ClientAlive 0 30
+ssh_config 24개 → 통과 4 · 주의 13 · 보류 7 · StrictHostKeyChecking no 7 · IdentityFile 없음 11
+authorized_keys 35개 144키 → 옵션 붙은 키 2개(1.4%) · restrict 0 · DSA 3파일 · RSA<2048 4파일
+독립 대조 — GitHub 57명 공개키 102개 → cryptography 101/101 · paramiko 101/101 일치(sk- 1개 제외), 개인키 5/5
 
 고치는 건 새 파일에만
-before 0/100 보류 → after 100/100 통과 · 해결 60개.
-하드닝 블록을 원본 앞에 붙인 새 sshd 설정을 쓰고 다시 읽어 채점합니다. HostKey는 쌓이는 지시어라 DSA 줄만 지웁니다.
-AllowUsers·ListenAddress·HostKey 교체처럼 서버 사정을 아는 값은 사람 몫으로 남깁니다. 원본 덮어쓰기 거부.
+before 0/100 보류 → after 100/100 통과 · 해결 60개. 하드닝 블록을 원본 앞에 붙인 새 sshd 설정을 쓰고 다시 읽어 채점합니다. HostKey는 쌓이는 지시어라 DSA 줄만 지웁니다. AllowUsers·ListenAddress·HostKey 교체는 사람 몫. 원본 덮어쓰기 거부.
 
 판정하지 않는 것도 적어 둡니다. 실제 서버 상태(sshd -T·ssh.socket·방화벽·fail2ban), 비밀번호 강도, 키 소유자(uid), 접속 성공 여부는 보증하지 않습니다. 모르는 것은 통과로 바꾸지 않습니다.
 비밀번호를 끄기 전에, 키부터 보세요. README에 CLI·MCP 붙이는 법·실측 표 다 있습니다.
