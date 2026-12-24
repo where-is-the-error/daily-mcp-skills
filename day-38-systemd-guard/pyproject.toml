@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "systemd-guard-mcp"
+version = "0.1.0"
+description = "openSUSE/systemd-mcp 의 유닛·유닛파일 구분/권한 경계 × systemd-services 스킬의 하드닝 지시어 — systemd 유닛 파일을 systemd 처럼 읽고 systemd-analyze security 처럼 노출도를 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "systemd", "unit-file", "hardening", "systemd-analyze", "linux", "sandbox"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+systemd-guard = "systemd_guard.cli:main"
+systemd-guard-mcp = "systemd_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["systemd_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

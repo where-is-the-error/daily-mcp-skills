@@ -1,0 +1,20 @@
+[Unit]
+Description=Shop webhook relay
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/webhook-relay --port 8080
+Environment=API_KEY=sk-live-EXAMPLE-not-a-real-key
+Environment=PORT=8080
+CapabilityBoundingSet=CAP_SYS_ADMIN
+Restart=always
+RestartSec=0.2
+TimeoutStopSec=0
+KillMode=none
+UMask=0000
+StandardOutput=null
+
+[Install]
+WantedBy=multi-user.target
