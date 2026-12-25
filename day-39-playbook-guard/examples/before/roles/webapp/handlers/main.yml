@@ -1,0 +1,5 @@
+---
+- name: restart webapp
+  ansible.builtin.systemd:
+    name: webapp
+    state: restarted

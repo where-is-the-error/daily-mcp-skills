@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playbook-guard-mcp"
+version = "0.1.0"
+description = "YawLabs/ansible-mcp 의 YAML 1.1·읽기 전용 checkout 진실 × ansible-verification-loop 스킬의 검증 루프 — Ansible 플레이북을 실행하기 전에 읽고 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "ansible", "playbook", "yaml-1.1", "become", "verification", "devops"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+playbook-guard = "playbook_guard.cli:main"
+playbook-guard-mcp = "playbook_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["playbook_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

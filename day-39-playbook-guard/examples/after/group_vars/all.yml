@@ -1,0 +1,4 @@
+---
+# 실제 값은 ansible-vault 로 암호화하거나 실행 환경 변수에서 읽는다
+app_db_password: "{{ lookup('env', 'APP_DB_PASSWORD') }}"
+app_api_token: "{{ lookup('env', 'APP_API_TOKEN') }}"

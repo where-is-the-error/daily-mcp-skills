@@ -1,0 +1,7 @@
+---
+webapp_packages:
+  - python3
+  - nginx
+webapp_user: webapp
+webapp_ports:
+  - "8080"

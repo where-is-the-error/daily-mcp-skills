@@ -1,0 +1,37 @@
+---
+- name: deploy webapp
+  hosts: web
+  serial: 1
+  vars:
+    app_env: production
+  roles:
+    - webapp
+  tasks:
+    - name: 배포 시작 기록
+      ansible.builtin.debug:
+        msg: "webapp deploy — env={{ app_env }}"
+
+    - name: 웹앱 응답 대기
+      ansible.builtin.uri:
+        url: https://127.0.0.1:8443/health
+        validate_certs: true
+        return_content: false
+      register: health
+      until: health.status == 200
+      retries: 5
+      delay: 3
+
+    - name: 상태 기록
+      ansible.builtin.debug:
+        var: health.status
+
+    - name: 모드 파일 배치
+      ansible.builtin.copy:
+        content: "mode=prod\n"
+        dest: /etc/webapp/mode.ini
+        mode: "0644"
+      become: true
+
+    - name: 요청 라이브러리 설치
+      ansible.builtin.pip:
+        name: requests==2.32.3

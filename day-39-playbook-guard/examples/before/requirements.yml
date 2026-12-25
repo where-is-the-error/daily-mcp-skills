@@ -1,0 +1,5 @@
+---
+roles:
+  - geerlingguy.nginx
+collections:
+  - name: community.general

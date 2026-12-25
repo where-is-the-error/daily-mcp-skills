@@ -1,0 +1,20 @@
+---
+argument_specs:
+  main:
+    short_description: webapp role
+    options:
+      webapp_packages:
+        type: list
+        elements: str
+        required: true
+        description: 설치할 패키지
+      webapp_user:
+        type: str
+        default: webapp
+        description: 서비스 계정
+      webapp_ports:
+        type: list
+        elements: str
+        default:
+          - "8080"
+        description: 방화벽에 열 포트

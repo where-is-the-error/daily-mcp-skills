@@ -1,0 +1,43 @@
+---
+- name: deploy webapp
+  hosts: all
+  become: yes
+  remote_user: root
+  gather_facts: no
+  vars:
+    app_admin_password: "AdminPass!234"
+  vars_prompt:
+    - name: deploy_branch
+      prompt: "branch"
+  roles:
+    - webapp
+  tasks:
+    - name: read release note
+      debug:
+        msg: "deploying with {{ app_db_password }}"
+    - name: show token
+      command: echo {{ app_api_token }}
+      register: token_out
+    - name: debug token
+      debug:
+        var: token_out
+    - name: wait for app
+      uri:
+        url: https://127.0.0.1:8443/health
+        validate_certs: no
+      register: health
+    - name: show health
+      debug:
+        var: health
+    - name: touch marker
+      file:
+        path: /var/tmp/webapp.deploy
+        state: touch
+    - name: sync config
+      copy:
+        content: "mode=prod"
+        dest: /etc/webapp/mode.ini
+        mode: '0777'
+    - name: install deps
+      pip:
+        name: requests

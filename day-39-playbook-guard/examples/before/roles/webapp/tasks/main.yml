@@ -1,0 +1,43 @@
+---
+- name: install packages
+  apt:
+    name: "{{ webapp_packages }}"
+    state: latest
+    update_cache: yes
+
+- name: create app user
+  user:
+    name: webapp
+    password: "PlaintextPass123"
+
+- name: configure app
+  template:
+    src: app.conf.j2
+    dest: /etc/webapp/app.conf
+    mode: 0644
+  notify: reload webap
+
+- name: deploy sshd config
+  copy:
+    src: sshd_config
+    dest: /etc/ssh/sshd_config
+    mode: 644
+
+- name: open firewall
+  shell: ufw allow 8080/tcp
+
+- name: fetch installer
+  get_url:
+    url: http://downloads.example.com/webapp-1.2.3.sh
+    dest: /tmp/webapp-1.2.3.sh
+    validate_certs: false
+
+- name: run installer
+  command: /tmp/webapp-1.2.3.sh --yes && echo done
+  ignore_errors: true
+  failed_when: false
+
+- name: add sudoers line
+  lineinfile:
+    path: /etc/sudoers
+    line: "webapp ALL=(ALL) NOPASSWD:ALL"

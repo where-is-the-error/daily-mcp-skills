@@ -1,0 +1,70 @@
+---
+- name: 웹앱 패키지 설치
+  ansible.builtin.apt:
+    name: "{{ webapp_packages }}"
+    state: present
+    update_cache: true
+    cache_valid_time: 3600
+  become: true
+
+- name: 웹앱 계정 생성
+  ansible.builtin.user:
+    name: "{{ webapp_user }}"
+    shell: /usr/sbin/nologin
+    system: true
+  become: true
+  no_log: true
+
+- name: 웹앱 설정 배치
+  ansible.builtin.template:
+    src: app.conf.j2
+    dest: /etc/webapp/app.conf
+    mode: "0644"
+  become: true
+  notify: restart webapp
+
+- name: sshd 설정 배치
+  ansible.builtin.template:
+    src: sshd_config.j2
+    dest: /etc/ssh/sshd_config
+    mode: "0644"
+    validate: /usr/sbin/sshd -t -f %s
+  become: true
+  notify: restart sshd
+
+- name: 방화벽에 웹앱 포트 허용
+  community.general.ufw:
+    rule: allow
+    port: "{{ item }}"
+    proto: tcp
+  loop: "{{ webapp_ports }}"
+  become: true
+
+- name: 설치 파일 내려받기
+  ansible.builtin.get_url:
+    url: https://downloads.example.com/webapp-1.2.3.sh
+    dest: /tmp/webapp-1.2.3.sh
+    mode: "0755"
+    checksum: sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+
+- name: 설치 스크립트 실행
+  ansible.builtin.command:
+    cmd: /tmp/webapp-1.2.3.sh --yes
+    creates: /opt/webapp/VERSION
+  become: true
+
+- name: sudoers 에 웹앱 재시작 권한 추가
+  ansible.builtin.lineinfile:
+    path: /etc/sudoers
+    regexp: '^webapp\s+ALL='
+    line: "webapp ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart webapp"
+    validate: /usr/sbin/visudo -cf %s
+  become: true
+
+- name: 배포 표식 남기기
+  ansible.builtin.file:
+    path: /var/tmp/webapp.deploy
+    state: touch
+    mode: "0644"
+    modification_time: preserve
+    access_time: preserve
