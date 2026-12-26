@@ -1,0 +1,9 @@
+{
+  "resource": "http://mcp.example.test/mcp",
+  "authorization_servers": [
+    "http://id.example.test/"
+  ],
+  "bearer_methods_supported": [
+    "query"
+  ]
+}

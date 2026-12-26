@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oidc-guard-mcp"
+version = "0.1.0"
+description = "pipeworx-io/mcp-jwt 의 keyless decode(디코딩 ≠ 검증) × jwt-inspector 스킬의 감사 기준 — OIDC discovery·JWKS·JWT 를 믿기 전에 읽고 재는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "jwt", "oidc", "jwks", "oauth", "security", "verification"]
+dependencies = ["mcp>=2.3,<3", "cryptography>=42"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyjwt>=2.10"]
+
+[project.scripts]
+oidc-guard = "oidc_guard.cli:main"
+oidc-guard-mcp = "oidc_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["oidc_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

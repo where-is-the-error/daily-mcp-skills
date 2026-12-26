@@ -1,0 +1,21 @@
+{
+  "issuer": "https://id.example.test/",
+  "audience": [
+    "client-123",
+    "https://api.example.test"
+  ],
+  "client_id": "client-123",
+  "allowed_algs": [
+    "RS256",
+    "HS256"
+  ],
+  "leeway_s": 600,
+  "max_lifetime_s": 200000,
+  "now": 1797724800,
+  "nonce": "n-0S6_WzA2Mj",
+  "required_scopes": [
+    "profile"
+  ],
+  "resource": "https://mcp.example.test/mcp",
+  "discovery_url": "https://id.example.test/.well-known/openid-configuration"
+}
