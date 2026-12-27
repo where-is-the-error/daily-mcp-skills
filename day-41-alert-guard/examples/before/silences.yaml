@@ -1,0 +1,31 @@
+silences:
+  - id: s-expired
+    matchers: ['alertname="OldAlert"']
+    startsAt: 2026-12-20T00:00:00Z
+    endsAt: 2026-12-21T00:00:00Z
+    createdBy: alice
+    comment: old maintenance
+  - id: s-long
+    matchers: ['alertname="DiskFull"']
+    startsAt: 2026-12-25T00:00:00Z
+    endsAt: 2027-01-10T00:00:00Z
+    comment: disk maintenance
+  - id: s-future
+    matchers: ['severity="warning"']
+    startsAt: 2027-01-01T00:00:00Z
+    endsAt: 2027-01-02T00:00:00Z
+    createdBy: bob
+  - id: s-empty
+    matchers: []
+    startsAt: 2026-12-26T00:00:00Z
+    endsAt: 2026-12-27T00:00:00Z
+    createdBy: bob
+  - id: s-bad
+    matchers: ['severity=critical']
+    startsAt: 2026-12-26T00:00:00Z
+    endsAt: 2026-12-26T01:00:00Z
+  - id: s-backwards
+    matchers: ['alertname="X"']
+    startsAt: 2026-12-26T10:00:00Z
+    endsAt: 2026-12-26T09:00:00Z
+    createdBy: bob

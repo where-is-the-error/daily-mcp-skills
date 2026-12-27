@@ -1,0 +1,10 @@
+scrape_interval: 15s
+evaluation_interval: 1m
+now: 2026-12-26T00:00:00Z
+required_labels: [team]
+required_annotations: [runbook_url]
+forbidden_receivers: [blackhole]
+max_for: 2h
+severity_min_for:
+  critical: 2m
+  warning: 1m

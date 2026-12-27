@@ -1,0 +1,9 @@
+alerts:
+  - labels: {alertname: HighLatency, severity: critical, team: api, job: api}
+    state: firing
+  - labels: {alertname: HighErrorRate, severity: warning, team: api, job: api}
+    state: firing
+  - labels: {alertname: NodeDown, severity: critical, team: infra, job: node}
+    state: firing
+  - labels: {alertname: HostDiskFull, severity: warning, team: infra, job: node}
+    state: firing

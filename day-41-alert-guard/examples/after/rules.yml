@@ -1,0 +1,74 @@
+groups:
+  - name: api-recording
+    interval: 1m
+    rules:
+      - record: job:http_requests:rate5m
+        expr: sum by (job) (rate(http_requests_total[5m]))
+      - record: job:http_errors:rate5m
+        expr: sum by (job) (rate(http_requests_total{code=~"5.."}[5m]))
+      - record: job:http_errors:ratio5m
+        expr: job:http_errors:rate5m / job:http_requests:rate5m
+      - record: job:http_request_duration_seconds:p95_5m
+        expr: histogram_quantile(0.95, sum by (le, job) (rate(http_request_duration_seconds_bucket[5m])))
+
+  - name: api-alerts
+    interval: 1m
+    labels:
+      team: api
+    rules:
+      - alert: HighErrorRate
+        expr: job:http_errors:ratio5m > 0.05
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "{{ $labels.job }} 5xx 비율 {{ $value | humanizePercentage }}"
+          description: "5분 동안 {{ $labels.job }} 의 5xx 비율이 5% 를 넘었다 (현재 {{ $value | humanizePercentage }})"
+          runbook_url: "https://runbooks.example.test/high-error-rate"
+          dashboard: "https://grafana.example.test/d/api?var-job={{ $labels.job }}"
+      - alert: HighLatency
+        expr: job:http_request_duration_seconds:p95_5m > 0.5
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.job }} p95 {{ $value | humanizeDuration }}"
+          description: "5분 동안 {{ $labels.job }} p95 지연이 0.5초를 넘었다"
+          runbook_url: "https://runbooks.example.test/high-latency"
+          dashboard: "https://grafana.example.test/d/api?var-job={{ $labels.job }}"
+      - alert: ApiTargetAbsent
+        expr: absent(up{job="api"})
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "api 대상이 사라졌다"
+          description: "up{job=\"api\"} 시리즈가 2분째 없다"
+          runbook_url: "https://runbooks.example.test/target-absent"
+          dashboard: "https://grafana.example.test/d/api"
+
+  - name: node-alerts
+    interval: 1m
+    labels:
+      team: infra
+    rules:
+      - alert: HostDiskFull
+        expr: (node_filesystem_avail_bytes{fstype!="tmpfs"} / node_filesystem_size_bytes{fstype!="tmpfs"}) < 0.1
+        for: 10m
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.instance }} {{ $labels.mountpoint }} 여유 {{ $value | humanizePercentage }}"
+          description: "{{ $labels.instance }} 의 {{ $labels.mountpoint }} 여유 공간이 10% 아래다"
+          runbook_url: "https://runbooks.example.test/disk-full"
+          dashboard: "https://grafana.example.test/d/node?var-instance={{ $labels.instance }}"
+      - alert: NodeDown
+        expr: up{job="node"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.instance }} 수집 중단"
+          description: "{{ $labels.instance }} 의 up 이 2분째 0이다"
+          runbook_url: "https://runbooks.example.test/node-down"
+          dashboard: "https://grafana.example.test/d/node?var-instance={{ $labels.instance }}"

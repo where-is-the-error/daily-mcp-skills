@@ -1,0 +1,7 @@
+silences:
+  - id: s-maint-1
+    matchers: ['alertname="ScheduledMaintenance"', 'team="infra"']
+    startsAt: 2026-12-25T20:00:00Z
+    endsAt: 2026-12-26T02:00:00Z
+    createdBy: alice
+    comment: "정기 점검 — 2026-12-26 02:00 UTC 종료"

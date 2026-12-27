@@ -1,0 +1,79 @@
+global:
+  resolve_timeout: 5x
+
+route:
+  receiver: default
+  matchers: ['severity="critical"']
+  group_by: ['alertname', 'team']
+  group_wait: 10m
+  routes:
+    - match: {severity: critical}
+      receiver: pager
+      group_wait: 10m
+      group_interval: 5m
+      repeat_interval: 1m
+      continue: true
+      mute_time_intervals: ['night-maintenance']
+      routes:
+        - matchers: ['team="api"']
+          receiver: api-team
+        - receiver: slack
+    - matchers: ['severity=~"warning|info"']
+      receiver: slack
+      group_by: []
+    - matchers: ['severity=~".*"']
+      receiver: webhook-broken
+    - matchers: ['severity=~"(?=crit).*"']
+      receiver: slack
+    - matchers: ['severity']
+      receiver: slack
+    - matchers: ['team="legacy"']
+      receiver: blackhole
+  unknown_thing: 1
+
+receivers:
+  - name: default
+    webhook_configs:
+      - url: http://alerts.example.test/hook
+  - name: pager
+    slack_configs:
+      - api_url: https://hooks.example.test/services/T00000000/B00000000/EXAMPLEEXAMPLEEXAMPLEEXAMPLEEXAMPLE1
+        channel: '#alerts'
+  - name: api-team
+    email_configs:
+      - send_resolved: 'yes'
+  - name: slack
+  - name: webhook-broken
+    webhook_configs:
+      - {}
+  - name: default
+    webhook_configs:
+      - url: 'not a url'
+  - name: blackhole
+    webhook_configs:
+      - url: https://alerts.example.test/null
+  - name: typo-receiver
+    slack_config: []
+
+inhibit_rules:
+  - source_matchers: ['severity="critical"']
+    target_matchers: ['severity="warning"']
+    equal: ['job', 'bad-label!']
+  - source_match: {severity: critical}
+    target_matchers: ['severity="info"']
+    equal: ['job']
+  - source_matchers: ['severity="critical"']
+    equal: ['node']
+  - source_matchers: ['severity="critical"', 'team="api"']
+    target_matchers: ['severity="critical"', 'team="api"']
+    equal: ['job']
+
+time_intervals:
+  - name: night-maintenance
+    time_intervals:
+      - times: [{start_time: '25:00', end_time: '06:00'}]
+        weekdays: ['funday']
+  - name: night-maintenance
+    time_intervals: []
+
+templates: 'not-a-list'

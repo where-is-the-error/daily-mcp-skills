@@ -1,0 +1,401 @@
+defaults:
+  note: "이 파일은 일부러 틀린 규칙 모음입니다"
+
+groups:
+  - name: api-alerts
+    interval: 1m
+    limit: 0
+    query_offset: -5m
+    labels:
+      team: api
+      "bad label": x
+    concurrency: 4
+    partial_response_strategy: ignore
+    rules:
+      - alert: high_error_rate
+        expr: sum(rate(http_requests_total{code=~"5.."}[30s])) / sum(rate(http_requests_total[30s]))
+        for: 30s
+        labels:
+          severity: warning
+          value: "{{ $value }}"
+        annotations:
+          summary: "Error rate {{ $labels.job }}"
+          summary: "Error rate (duplicate key)"
+          description: "{{ $value }} errors a second"
+      - alert: HighLatency
+        expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 0.5
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "p95 latency {{ $value | humanizeDuration }}"
+          description: "{{ $labels.job }} latency above 0.5s"
+          runbook_url: "https://runbooks.example.test/latency"
+          dashboard: "https://grafana.example.test/d/api?job={{ $labels.job }}"
+      - alert: HostDiskFull
+        expr: (node_filesystem_avail_bytes / node_filesystem_size_bytes) < 0.1
+        for: 300
+        labels:
+          severity: critical
+          alertname: OverrideMe
+        annotations:
+          summary: "disk full on {{ $labels.mountpoint }}"
+          description: "free {{ $value | humanizePercentage }}"
+          runbook_url: "https://runbooks.example.test/disk"
+          dashboard: "https://grafana.example.test/d/node?instance={{ $labels.instance }}"
+      - alert: GaugeRate
+        expr: rate(node_memory_MemAvailable_bytes[2m]) < 0
+        for: 0s
+        labels:
+          severity: ""
+          env: "{{ if eq $value 0 }}down{{ end }}"
+        annotations:
+          summary: "{{ $value | humanize }}"
+          description: "{{ $label.job }} rate negative — {{ $extra }} {{ }} {{ query \"up\" | first | value }}"
+      - alert: AbsentTargets
+        expr: absent(up)
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "targets missing"
+          description: "{{ $value | humanize }}"
+      - alert: BrokenExpr
+        expr: sum(rate(http_requests_total[5m])
+        labels:
+          severity: warning
+        annotations:
+          summary: "broken"
+      - alert: BadFunc
+        expr: humanize_rate(http_requests_total[5m]) > 0
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: BadRegex
+        expr: up{job=~"(?=api).*"} == 0
+        labels:
+          severity: warning
+        annotations:
+          summary: "down {{ $labels.job }}"
+          description: "{{ $value }}"
+      - alert: EmptyMatcher
+        expr: '{job=~".*"} == 0'
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: ScalarCmp
+        expr: 1 > 0
+        labels:
+          severity: warning
+        annotations:
+          summary: "{{ $value }}"
+          description: "y"
+      - alert: TopK
+        expr: topk(3, node_load1) > 10
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "load high"
+          description: "{{ $value | humanize }}"
+      - alert: TemplateBroken
+        expr: up{job="api"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "api down {{ $labels.job "
+          description: "{{ humanizeSeconds $value }}"
+      - alert: NoSeverity
+        expr: up{job="worker"} == 0
+        for: 2m
+        annotations:
+          summary: "{{ $labels.job }} down"
+          description: "{{ $value | humanize }}"
+      - alert: DupAlert
+        expr: up{job="api"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "dup"
+          description: "dup"
+          runbook_url: "https://runbooks.example.test/dup"
+          dashboard: "https://grafana.example.test/d/dup"
+      - record: bad_record_name
+        expr: sum by (job) (rate(http_requests_total[30s]))
+        labels:
+          severity: warning
+      - record: job:late:sum
+        expr: job:http_errors:rate5m * 2
+      - record: job:http_errors:rate5m
+        expr: sum by (job) (rate(http_requests_total{code=~"5.."}[5m]))
+        for: 5m
+      - record: job:one:total
+        expr: 1
+      - record: cycle:a
+        expr: cycle:b + 1
+      - record: cycle:b
+        expr: cycle:a + 1
+      - alert: IntegerExpr
+        expr: 1
+        labels:
+          severity: warning
+        annotations:
+          summary: "{{ $value }}"
+          description: "y"
+      - alert: SumBool
+        expr: sum(http_errors_total > 0) > 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "{{ $value | humanize }}"
+          description: "{{ $labels.job }} errors"
+      - alert: DupMatcher
+        expr: up{job="api",job="api"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: ConflictMatcher
+        expr: up{job="api",job="web"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: IrateWide
+        expr: irate(http_requests_total[10m]) > 100
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "high"
+          description: "{{ $value | humanize }}"
+      - alert: AbsentShort
+        expr: absent_over_time(up{job="api"}[30s]) > 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "missing"
+          description: "{{ $value | humanize }}"
+      - alert: QBadRange
+        expr: histogram_quantile(95, sum by (le, job) (rate(http_request_duration_seconds_bucket[5m]))) > 0.5
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95"
+          description: "{{ $value | humanizeDuration }}"
+      - alert: QNotBucket
+        expr: histogram_quantile(0.9, sum by (le, job) (rate(http_request_duration_seconds[5m]))) > 0.5
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p90"
+          description: "{{ $value | humanizeDuration }}"
+      - alert: DupByLabel
+        expr: sum by (job, job) (rate(http_requests_total[5m])) > 100
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "high"
+          description: "{{ $value | humanize }}"
+      - alert: TimeMod
+        expr: up offset 1h == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: Relabel
+        expr: label_replace(up == 0, "svc", "$1", "job", "(.*)") > 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: SubqueryNoStep
+        expr: max_over_time(rate(http_requests_total[5m])[1h:]) > 100
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "high"
+          description: "{{ $value | humanize }}"
+      - alert: BadArgType
+        expr: rate(http_requests_total) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: BadArity
+        expr: rate(http_requests_total[5m], 1) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: ZeroRange
+        expr: rate(http_requests_total[0m]) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: BadRegexSyntax
+        expr: up{job=~"["} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: UnclosedString
+        expr: up{job="api} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: UnclosedBrace
+        expr: up{job="api" == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: UnclosedBracket
+        expr: rate(http_requests_total[5m) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: BareDuration
+        expr: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: SetScalar
+        expr: vector(1) and 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: BadAggLabel
+        expr: sum by (1bad) (http_requests_total) > 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: ShortWindow
+        expr: rate(http_requests_total[10s]) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: TwoXWindow
+        expr: rate(http_requests_total[20s]) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "x"
+          description: "y"
+      - alert: LongFor
+        expr: up{job="api"} == 0
+        for: 30m
+        labels:
+          severity: warning
+          team: api
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+          runbook_url: "https://runbooks.example.test/api"
+          dashboard: "https://grafana.example.test/d/api"
+      - alert: KeepShort
+        expr: up{job="api"} == 0
+        for: 2m
+        keep_firing_for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: KeepInvalid
+        expr: up{job="api"} == 0
+        for: 2m
+        keep_firing_for: soon
+        labels:
+          severity: warning
+        annotations:
+          summary: "down"
+          description: "{{ $value | humanize }}"
+      - alert: BadRunbooks
+        expr: up{job="api"} == 0
+        for: 2m
+        labels:
+          severity: info
+          team: api
+        annotations:
+          summary: ""
+          description: "y"
+      - alert: WeirdKeys
+        expr: up == 0
+        for: 2m
+        labels:
+          severity: warning
+          team: api
+        annotations:
+          summary: "x"
+          description: "y"
+          "Bad Key": z
+        obstacle: unknown-field
+      - alert: BothKinds
+        alert: BothKinds
+        record: job:both:sum
+        expr: up == 0
+      - expr: up == 0
+
+  - name: api-alerts
+    rules:
+      - alert: DupAlert
+        expr: up{job="web"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "dup two"
+          description: "x"
+
+  - name: empty-group
+    interval: 0s

@@ -1,0 +1,16 @@
+alerts:
+  - labels: {alertname: HighErrorRate, severity: critical, team: api, job: api}
+    state: firing
+  - labels: {alertname: HighErrorRate, severity: critical, team: api, job: api}
+    state: firing
+  - labels: {alertname: NodeDown, severity: critical, team: infra, job: node}
+    state: firing
+  - labels: {alertname: DiskFull, severity: warning, team: infra, job: node}
+    state: firing
+  - labels: {alertname: LegacyThing, severity: warning, team: legacy}
+    state: firing
+  - labels: {severity: critical, team: api}
+    state: firing
+  - labels: {alertname: PendingThing, severity: info, team: web}
+    state: pending
+  - "oops"
