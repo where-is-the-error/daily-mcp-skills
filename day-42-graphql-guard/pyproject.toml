@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphql-guard-mcp"
+version = "0.1.0"
+description = "apollographql/skills(graphql-schema·graphql-operations·demand-control) × amanhammadK/graphql-schema-mcp — GraphQL 스키마·쿼리 문서를 배포 전에 읽는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "graphql", "schema", "query-complexity", "breaking-change", "api"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "graphql-core>=3.3"]
+
+[project.scripts]
+graphql-guard = "graphql_guard.cli:main"
+graphql-guard-mcp = "graphql_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["graphql_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

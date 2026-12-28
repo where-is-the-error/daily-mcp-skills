@@ -1,0 +1,28 @@
+query BadQuery($id: Int!) {
+  user(id: $id, locale: "ko") {
+    id
+    fullName
+  }
+  post(id: $id) {
+    id
+    title {
+      text
+    }
+  }
+  ...MissingFrag
+  ...CycleA
+}
+
+fragment CycleA on Post {
+  id
+  ...CycleB
+}
+
+fragment CycleB on Post {
+  title
+  ...CycleA
+}
+
+fragment BadFrag on String {
+  length
+}

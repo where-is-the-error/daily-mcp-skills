@@ -1,0 +1,15 @@
+query postsByStatus($status: PostStatus = ARCHIVED) {
+  posts(first: 10, status: $status) {
+    edges {
+      node {
+        id
+        title
+        status
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}

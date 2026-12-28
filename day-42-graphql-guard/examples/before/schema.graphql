@@ -1,0 +1,253 @@
+"""팀 워크스페이스 API — 배포 후보 v2 (초안, 2026-12-28)."""
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+"""ISO-8601 UTC 시각 (예: 2026-12-28T00:00:00Z)."""
+scalar DateTime
+
+"""게시글 상태."""
+enum PostStatus {
+  """임시 저장."""
+  DRAFT
+  """게시 완료."""
+  PUBLISHED
+  in_review
+}
+
+"""워크스페이스 멤버 권한."""
+enum MemberRole {
+  """소유자."""
+  OWNER
+  """관리자."""
+  ADMIN
+  """일반 멤버."""
+  MEMBER
+  """게스트."""
+  GUEST
+}
+
+"""전역 ID 를 가진 노드."""
+interface Node {
+  """전역 ID."""
+  id: ID!
+}
+
+"""페이지 정보 (Relay Connection 규격)."""
+type PageInfo {
+  """다음 페이지가 있는지."""
+  hasNextPage: Boolean!
+  """이전 페이지가 있는지."""
+  hasPreviousPage: Boolean!
+  """첫 커서."""
+  startCursor: String
+  """마지막 커서."""
+  endCursor: String
+}
+
+"""워크스페이스 사용자."""
+type User implements Node {
+  """전역 ID."""
+  id: String!
+  """표시 이름."""
+  name: String!
+  """이메일."""
+  email: String!
+  bio: String @deprecated
+  """권한."""
+  role: MemberRole!
+  """가입 시각."""
+  createdAt: DateTime!
+  posts(first: Int!): PostConnection!
+  last_login_at: DateTime
+  followers: [User!]!
+}
+
+type Post {
+  """전역 ID."""
+  id: ID!
+  """제목."""
+  title: String!
+  body: String
+  """상태."""
+  status: PostStatus!
+  """작성자."""
+  author: User!
+  """태그 목록."""
+  tags: [String]
+  """작성 시각."""
+  createdAt: DateTime!
+  """댓글 목록."""
+  comments(
+    """한 번에 가져올 개수."""
+    first: Int = 10
+    """이 커서 뒤부터."""
+    after: String
+  ): CommentConnection!
+  summary: Summary!
+}
+
+type Comment implements Node {
+  """전역 ID."""
+  id: ID!
+  """본문."""
+  body: String!
+  """작성자."""
+  author: User!
+  """부모 글."""
+  post: Post!
+  """작성 시각."""
+  createdAt: DateTime!
+}
+
+"""검색 결과 (사용자·글)."""
+union SearchResult = User | Post
+
+"""사용자 연결."""
+type UserConnection {
+  """가장자리 목록."""
+  edges: [UserEdge!]!
+}
+
+"""사용자 가장자리."""
+type UserEdge {
+  """노드."""
+  node: User!
+  """커서."""
+  cursor: String!
+}
+
+"""게시글 연결."""
+type PostConnection {
+  """가장자리 목록."""
+  edges: [PostEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+  """전체 개수."""
+  totalCount: Int!
+}
+
+"""게시글 가장자리."""
+type PostEdge {
+  """노드."""
+  node: Post!
+  """커서."""
+  cursor: String!
+}
+
+"""댓글 연결."""
+type CommentConnection {
+  """가장자리 목록."""
+  edges: [CommentEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+}
+
+"""댓글 가장자리."""
+type CommentEdge {
+  """노드."""
+  node: Comment!
+  """커서."""
+  cursor: String!
+}
+
+"""검색 결과 연결."""
+type SearchResultConnection {
+  """가장자리 목록."""
+  edges: [SearchResultEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+}
+
+"""검색 결과 가장자리."""
+type SearchResultEdge {
+  """노드."""
+  node: SearchResult!
+  """커서."""
+  cursor: String!
+}
+
+type PostTagConnection {
+  pageInfo: PageInfo!
+}
+
+input CreatePostInput {
+  """제목."""
+  title: String! @deprecated(reason: "Use headline instead.")
+  """본문."""
+  body: String!
+  """상태."""
+  status: PostStatus = DRAFT
+  spaceId: ID!
+}
+
+"""글 수정 입력."""
+input UpdatePostInput {
+  """글 ID."""
+  id: ID!
+  """제목."""
+  title: String
+  """본문."""
+  body: String
+  """상태."""
+  status: PostStatus
+}
+
+type DraftNote {
+  id: ID!
+}
+
+type audit_log {
+  id: ID!
+  at: DateTime!
+}
+
+"""읽기 요청."""
+type Query {
+  """ID 로 노드 하나."""
+  node("""노드 ID.""" id: ID!): Node
+  user("""사용자 ID.""" id: ID!, locale: String!): User
+  """사용자 목록."""
+  users(
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): UserConnection!
+  """ID 로 글 하나."""
+  post("""글 ID.""" id: ID!): Post
+  posts(
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): PostConnection!
+  """검색."""
+  search(
+    """검색어."""
+    query: String!
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): SearchResultConnection!
+  """지금 로그인한 사용자."""
+  me: User!
+  """피드."""
+  feed(
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): PostConnection!
+  trending: [String]
+}
+
+"""쓰기 요청."""
+type Mutation {
+  createPost("""작성 입력.""" input: CreatePostInput!): Post!
+  """글 수정."""
+  updatePost("""수정 입력.""" input: UpdatePostInput!): Post!
+  ping: Boolean!
+}

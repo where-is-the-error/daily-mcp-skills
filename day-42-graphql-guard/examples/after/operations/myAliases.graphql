@@ -1,0 +1,9 @@
+query GetMeAndAuthor {
+  me {
+    id
+    name
+  }
+  primaryAuthor: me {
+    id
+  }
+}

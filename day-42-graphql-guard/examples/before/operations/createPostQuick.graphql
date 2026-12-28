@@ -1,0 +1,5 @@
+mutation createPostQuick {
+  createPost(input: { title: "주간 회고", body: "이번 주 정리", draft: true }) {
+    id
+  }
+}

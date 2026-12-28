@@ -1,0 +1,11 @@
+{
+  "max_depth": 7,
+  "max_complexity": 1000,
+  "max_aliases": 12,
+  "max_root_fields": 8,
+  "max_list_limit": 100,
+  "default_list_size": 10,
+  "allow_introspection": false,
+  "allow_anonymous_operations": false,
+  "require_slicing": true
+}

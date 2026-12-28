@@ -1,0 +1,21 @@
+query userProfile($id: ID!, $withEmail: Boolean = false, $unused: Int) {
+  user(id: $id) {
+    id
+    name
+    email @include(if: $withEmail)
+    bio
+    role
+    last_login_at
+    ...UserBadge
+  }
+}
+
+fragment UserBadge on User {
+  id
+  name
+}
+
+fragment UnusedFrag on Post {
+  id
+  title
+}

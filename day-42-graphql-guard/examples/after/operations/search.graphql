@@ -1,0 +1,24 @@
+query SearchContent($query: String!) {
+  search(query: $query, first: 10) {
+    edges {
+      node {
+        __typename
+        ... on User {
+          id
+          name
+        }
+        ... on Post {
+          id
+          title
+        }
+        ... on Comment {
+          id
+          body
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+    }
+  }
+}

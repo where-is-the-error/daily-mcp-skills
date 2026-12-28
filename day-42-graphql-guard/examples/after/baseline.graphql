@@ -1,0 +1,264 @@
+"""팀 워크스페이스 API — 기준선 v1 (2026-12-01)."""
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+"""ISO-8601 UTC 시각 (예: 2026-12-28T00:00:00Z)."""
+scalar DateTime
+
+"""게시글 상태."""
+enum PostStatus {
+  """임시 저장."""
+  DRAFT
+  """게시 완료."""
+  PUBLISHED
+  """보관됨."""
+  ARCHIVED
+}
+
+"""워크스페이스 멤버 권한."""
+enum MemberRole {
+  """소유자."""
+  OWNER
+  """관리자."""
+  ADMIN
+  """일반 멤버."""
+  MEMBER
+  """게스트."""
+  GUEST
+}
+
+"""전역 ID 를 가진 노드."""
+interface Node {
+  """전역 ID."""
+  id: ID!
+}
+
+"""페이지 정보 (Relay Connection 규격)."""
+type PageInfo {
+  """다음 페이지가 있는지."""
+  hasNextPage: Boolean!
+  """이전 페이지가 있는지."""
+  hasPreviousPage: Boolean!
+  """첫 커서."""
+  startCursor: String
+  """마지막 커서."""
+  endCursor: String
+}
+
+"""워크스페이스 사용자."""
+type User implements Node {
+  """전역 ID."""
+  id: ID!
+  """표시 이름."""
+  name: String!
+  """이메일."""
+  email: String!
+  """소개 (곧 사라짐)."""
+  bio: String @deprecated(reason: "Use profile bio instead.")
+  """권한."""
+  role: MemberRole!
+  """가입 시각."""
+  createdAt: DateTime!
+  """사용자의 글 목록."""
+  posts(
+    """한 번에 가져올 개수."""
+    first: Int = 10
+    """이 커서 뒤부터."""
+    after: String
+  ): PostConnection!
+}
+
+"""게시글."""
+type Post implements Node {
+  """전역 ID."""
+  id: ID!
+  """제목."""
+  title: String!
+  """본문."""
+  body: String!
+  """상태."""
+  status: PostStatus!
+  """작성자."""
+  author: User!
+  """태그 목록."""
+  tags(
+    """가져올 개수."""
+    limit: Int = 20
+  ): [String!]!
+  """작성 시각."""
+  createdAt: DateTime!
+  """댓글 목록."""
+  comments(
+    """한 번에 가져올 개수."""
+    first: Int = 10
+    """이 커서 뒤부터."""
+    after: String
+  ): CommentConnection!
+}
+
+"""댓글."""
+type Comment implements Node {
+  """전역 ID."""
+  id: ID!
+  """본문."""
+  body: String!
+  """작성자."""
+  author: User!
+  """부모 글."""
+  post: Post!
+  """작성 시각."""
+  createdAt: DateTime!
+}
+
+"""예전 태그 (곧 사라짐)."""
+type LegacyTag {
+  """전역 ID."""
+  id: ID!
+  """라벨."""
+  label: String!
+}
+
+"""검색 결과 (사용자·글·댓글)."""
+union SearchResult = User | Post | Comment
+
+"""사용자 연결."""
+type UserConnection {
+  """가장자리 목록."""
+  edges: [UserEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+}
+
+"""사용자 가장자리."""
+type UserEdge {
+  """노드."""
+  node: User!
+  """커서."""
+  cursor: String!
+}
+
+"""게시글 연결."""
+type PostConnection {
+  """가장자리 목록."""
+  edges: [PostEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+  """전체 개수."""
+  totalCount: Int!
+}
+
+"""게시글 가장자리."""
+type PostEdge {
+  """노드."""
+  node: Post!
+  """커서."""
+  cursor: String!
+}
+
+"""댓글 연결."""
+type CommentConnection {
+  """가장자리 목록."""
+  edges: [CommentEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+}
+
+"""댓글 가장자리."""
+type CommentEdge {
+  """노드."""
+  node: Comment!
+  """커서."""
+  cursor: String!
+}
+
+"""검색 결과 연결."""
+type SearchResultConnection {
+  """가장자리 목록."""
+  edges: [SearchResultEdge!]!
+  """페이지 정보."""
+  pageInfo: PageInfo!
+}
+
+"""검색 결과 가장자리."""
+type SearchResultEdge {
+  """노드."""
+  node: SearchResult!
+  """커서."""
+  cursor: String!
+}
+
+"""글 작성 입력."""
+input CreatePostInput {
+  """제목."""
+  title: String!
+  """본문."""
+  body: String!
+  """상태."""
+  status: PostStatus = DRAFT
+  """임시 저장 여부."""
+  draft: Boolean = false
+}
+
+"""글 수정 입력."""
+input UpdatePostInput {
+  """글 ID."""
+  id: ID!
+  """제목."""
+  title: String
+  """본문."""
+  body: String
+  """상태."""
+  status: PostStatus
+}
+
+"""읽기 요청."""
+type Query {
+  """ID 로 노드 하나."""
+  node("""노드 ID.""" id: ID!): Node
+  """ID 로 사용자 하나."""
+  user("""사용자 ID.""" id: ID!): User
+  """사용자 목록."""
+  users(
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): UserConnection!
+  """ID 로 글 하나."""
+  post("""글 ID.""" id: ID!): Post
+  """글 목록."""
+  posts(
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+    """상태로 거르기."""
+    status: PostStatus
+  ): PostConnection!
+  """예전 태그 하나."""
+  legacyTag("""태그 ID.""" id: ID!): LegacyTag
+  """검색."""
+  search(
+    """검색어."""
+    query: String!
+    """한 번에 가져올 개수."""
+    first: Int = 20
+    """이 커서 뒤부터."""
+    after: String
+  ): SearchResultConnection!
+  """지금 로그인한 사용자."""
+  me: User!
+}
+
+"""쓰기 요청."""
+type Mutation {
+  """글 작성."""
+  createPost("""작성 입력.""" input: CreatePostInput!): Post!
+  """글 수정."""
+  updatePost("""수정 입력.""" input: UpdatePostInput!): Post!
+}
+
+"""필드 접근에 필요한 권한."""
+directive @authz("""필요한 역할.""" role: MemberRole!) on FIELD_DEFINITION | OBJECT

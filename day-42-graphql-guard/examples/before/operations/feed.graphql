@@ -1,0 +1,38 @@
+query Feed {
+  feed(first: 999999) {
+    edges {
+      node {
+        id
+        title
+        author {
+          id
+          posts(first: 50) {
+            edges {
+              node {
+                id
+                comments(first: 50) {
+                  edges {
+                    node {
+                      id
+                      body
+                      author {
+                        posts(first: 50) {
+                          edges {
+                            node {
+                              id
+                              title
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

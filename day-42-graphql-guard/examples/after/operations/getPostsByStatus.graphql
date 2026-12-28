@@ -1,0 +1,15 @@
+query GetPostsByStatus($status: PostStatus = DRAFT, $first: Int = 20) {
+  posts(first: $first, status: $status) {
+    edges {
+      node {
+        id
+        title
+        status
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}

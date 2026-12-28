@@ -1,0 +1,26 @@
+query GetUserProfile($id: ID!, $withEmail: Boolean = false) {
+  user(id: $id) {
+    ...UserCard
+    email @include(if: $withEmail)
+    role
+    lastLoginAt
+    posts(first: 10) {
+      edges {
+        node {
+          id
+          title
+          status
+        }
+      }
+      pageInfo {
+        hasNextPage
+      }
+    }
+  }
+}
+
+fragment UserCard on User {
+  id
+  name
+  avatarUrl
+}

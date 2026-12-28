@@ -1,0 +1,21 @@
+query Search($q: String!) {
+  search(query: $q, first: 10) {
+    edges {
+      node {
+        __typename
+        ... on User {
+          id
+          name
+        }
+        ... on Post {
+          id
+          title
+        }
+        ... on Comment {
+          id
+          body
+        }
+      }
+    }
+  }
+}

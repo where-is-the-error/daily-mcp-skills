@@ -1,0 +1,18 @@
+query GetFeed($first: Int = 20) {
+  feed(first: $first) {
+    edges {
+      node {
+        id
+        title
+        author {
+          id
+          name
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}

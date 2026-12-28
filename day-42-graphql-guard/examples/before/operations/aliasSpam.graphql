@@ -1,0 +1,16 @@
+query AliasSpam {
+  a1: me { id }
+  a2: me { id }
+  a3: me { id }
+  a4: me { id }
+  a5: me { id }
+  a6: me { id }
+  a7: me { id }
+  a8: me { id }
+  a9: me { id }
+  a10: me { id }
+  a11: me { id }
+  a12: me { id }
+  a13: me { id }
+  a14: me { id }
+}
