@@ -26,7 +26,7 @@ $ graphql-guard check examples/before --limit 8
   [cost-root-fields-exceeded] 루트 필드 14개 > max_root_fields 8 (aliasSpam.graphql · op AliasSpam · 줄 1)
   [diff-arg-made-required] User.posts(first) 가 필수가 되었습니다: nullable → NonNull (Int → Int!) (기본값 없음) (schema.graphql · 줄 62)
   [diff-arg-removed] User.posts(after) 인자 삭제 (schema.graphql · 줄 62)
-  … 나머지 117건은 findings 로 봅니다
+  … 나머지 100건은 findings 로 봅니다
 기준선 대비: breaking 17 · dangerous 1 · compatible 9
 
 $ graphql-guard check examples/after
