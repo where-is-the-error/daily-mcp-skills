@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proto-guard-mcp"
+version = "0.1.0"
+description = "github/awesome-copilot protobuf-grpc-api-review × RustLangLatam/aip-proto — Protobuf/gRPC 스키마를 배포 전에 읽는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "protobuf", "grpc", "proto", "breaking-change", "aip", "schema"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "grpcio-tools>=1.86"]
+
+[project.scripts]
+proto-guard = "proto_guard.cli:main"
+proto-guard-mcp = "proto_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["proto_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

@@ -1,0 +1,89 @@
+syntax = "proto3";
+
+package acme.library.v1;
+
+import "google/api/field_behavior.proto";
+import "google/api/resource.proto";
+import "google/protobuf/timestamp.proto";
+import "acme/common/v1/types.proto";
+
+option java_multiple_files = true;
+option java_package = "com.acme.library.v1";
+
+// A book in the library catalog.
+message Book {
+  option (google.api.resource) = {
+    type: "library.acme.com/Book"
+    pattern: "publishers/{publisher}/books/{book}"
+  };
+
+  // The resource name of the book.
+  string name = 1 [(google.api.field_behavior) = IDENTIFIER];
+
+  // The title of the book.
+  string title = 2 [(google.api.field_behavior) = REQUIRED];
+
+  // The author of the book.
+  string author = 3 [(google.api.field_behavior) = REQUIRED];
+
+  // The ISBN-13 of the book.
+  string isbn = 4;
+
+  // The number of pages.
+  int32 page_count = 5;
+
+  // The size of the book file in bytes.
+  int64 size_bytes = 6;
+
+  // The cover image.
+  bytes cover_image = 7;
+
+  // The tags attached to the book.
+  repeated string tags = 8;
+
+  // The publication state.
+  State state = 9 [(google.api.field_behavior) = OUTPUT_ONLY];
+
+  // The time the book was created.
+  google.protobuf.Timestamp create_time = 10 [(google.api.field_behavior) = OUTPUT_ONLY];
+
+  // The time the book was last updated.
+  google.protobuf.Timestamp update_time = 11 [(google.api.field_behavior) = OUTPUT_ONLY];
+
+  // The reading level of the book.
+  oneof level {
+    // The school grade.
+    string grade = 12;
+    // The Lexile measure.
+    int32 lexile = 13;
+  }
+
+  // The legacy shelf code.
+  string legacy_shelf = 14 [deprecated = true];
+
+  // The labels attached to the book.
+  map<string, string> labels = 15;
+
+  // The BCP-47 language code of the book.
+  string language_code = 16;
+
+  // The price of the book.
+  acme.common.v1.Money price = 17;
+
+  // Field numbers 50-60 were used by a retired import tool.
+  reserved 50 to 60;
+}
+
+// The publication state of a book.
+enum State {
+  // Unspecified state.
+  STATE_UNSPECIFIED = 0;
+  // Draft state.
+  STATE_DRAFT = 1;
+  // Published state.
+  STATE_PUBLISHED = 2;
+  // Archived state.
+  STATE_ARCHIVED = 3;
+  // Retired numbering kept out of use.
+  reserved 9;
+}

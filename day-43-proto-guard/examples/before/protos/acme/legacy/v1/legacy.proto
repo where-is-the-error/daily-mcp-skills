@@ -1,0 +1,11 @@
+syntax = "proto2";
+
+package acme.legacy.v1;
+
+// A legacy shelf record kept for the migration tool.
+message ShelfRecord {
+  // The shelf identifier.
+  optional string shelf_id = 1;
+  // The shelf capacity (made required).
+  required int32 capacity = 2;
+}

@@ -1,0 +1,183 @@
+syntax = "proto3";
+
+package acme.library.v1;
+
+import "acme/library/v1/library.proto";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/field_mask.proto";
+import "google/protobuf/duration.proto";
+import "acme/missing/v1/missing.proto";
+
+// The service for managing books.
+service LibraryService {
+  // Gets a book.
+  rpc GetBook(GetBookRequest) returns (Book) {
+    option (google.api.http) = {
+      get: "/v1/{name=publishers/*/books/*}"
+    };
+  }
+
+  // Lists books.
+  rpc ListBooks(ListBooksRequest) returns (stream ListBooksResponse) {
+    option (google.api.http) = {
+      get: "/v1/{parent=publishers/*}/books"
+      body: "*"
+    };
+  }
+
+  // Creates a book.
+  rpc CreateBook(CreateBookRequest) returns (Book) {
+    option (google.api.http) = {
+      post: "/v1/{parent=publishers/*}/books"
+      body: "book"
+    };
+  }
+
+  // Updates a book.
+  rpc UpdateBook(UpdateBookRequest) returns (Book) {
+    option (google.api.http) = {
+      patch: "/v1/{book.name=publishers/*/books/*}"
+      body: "book"
+    };
+  }
+
+  // Deletes a book.
+  rpc DeleteBook(DeleteBookRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/{name=publishers/*/books/*}"
+    };
+  }
+
+  // Archives a book.
+  rpc ArchiveBook(ArchiveRequest) returns (ArchiveBookResponse) {
+    option (google.api.http) = {
+      post: "/v1/{name=publishers/*/books/*}:archive"
+      body: "*"
+    };
+  }
+
+  // Gets an author.
+  rpc GetAuthor(GetAuthorRequest) returns (Author) {
+    option (google.api.http) = {
+      get: "/v1/{name=publishers/*/authors/*}"
+    };
+  }
+
+  // Gets a shelf.
+  rpc GetShelf(GetShelfRequest) returns (Shelf) {
+    option (google.api.http) = {
+      get: "/v1/{name=shelves/*}"
+    };
+  }
+
+  // Pings the service.
+  rpc Ping(PingRequest) returns (PingRequest);
+
+  // Gets a ghost (unknown request type).
+  rpc Ghost(GhostRequest) returns (Book);
+
+  // Bad request type (enum).
+  rpc Bad(State) returns (Book);
+
+  // Duplicate RPC name.
+  rpc GetBook(GetBookRequest) returns (Book);
+}
+
+// Request for GetBook.
+message GetBookRequest {
+  // The resource name of the book.
+  string book_name = 1;
+}
+
+// Request for ListBooks.
+message ListBooksRequest {
+  // The publisher to list books from.
+  string parent = 1 [(google.api.field_behavior) = REQUIRED];
+  // The maximum number of books to return.
+  int64 page_size = 2;
+  // The page token.
+  int32 page_token = 3;
+  // The filter expression.
+  int32 filter = 4;
+  // The login password.
+  string password = 5;
+  // The secret token.
+  string secret_token = 6 [(google.api.field_behavior) = INPUT_ONLY];
+}
+
+// Response for ListBooks.
+message ListBooksResponse {
+  // The book names.
+  repeated string books = 1;
+}
+
+// Request for CreateBook.
+message CreateBookRequest {
+  // The publisher to create the book under.
+  string parent = 1 [(google.api.field_behavior) = REQUIRED];
+  // The book to create.
+  Book book = 2 [(google.api.field_behavior) = REQUIRED];
+  // The ID of the book.
+  string book_id = 3;
+}
+
+// Request for UpdateBook.
+message UpdateBookRequest {
+  // The book to update.
+  Book book = 1 [(google.api.field_behavior) = REQUIRED];
+  // The fields to update.
+  string update_mask = 2;
+  // The request ID.
+  int32 request_id = 3;
+  // The validate-only flag.
+  string validate_only = 4;
+}
+
+// Request for DeleteBook.
+message DeleteBookRequest {
+  // The resource name of the book.
+  string name = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+// Request for ArchiveBook (uses the wrong name).
+message ArchiveRequest {
+  // The resource name of the book.
+  string book_name = 1;
+  // The validate-only flag.
+  string validate_only = 2;
+  // The etag.
+  int32 etag = 3;
+  // How long to retain the archive.
+  int32 retain_duration = 4;
+  // Whether to include deleted books.
+  bool show_deleted = 5;
+  // The ordering expression.
+  int32 order_by = 6;
+  // The request ID.
+  int32 request_id = 7;
+}
+
+// Response for ArchiveBook.
+message ArchiveBookResponse {
+  // The archived book.
+  Book book = 1;
+}
+
+// Request for GetAuthor.
+message GetAuthorRequest {
+  // The resource name of the author.
+  string name = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+// Request for GetShelf.
+message GetShelfRequest {
+  // The resource name of the shelf.
+  string name = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+// Request for Ping.
+message PingRequest {
+  // The ping message.
+  string message = 1;
+}

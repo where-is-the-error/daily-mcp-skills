@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package acme.common.v1;
+
+// An amount of money in a currency.
+message Money {
+  // The ISO-4217 currency code.
+  string currency_code = 1;
+
+  // The whole units of the amount.
+  int64 units = 2;
+
+  // The number of nano units (1/1,000,000,000).
+  int32 nanos = 3;
+}

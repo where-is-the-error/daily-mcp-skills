@@ -1,0 +1,158 @@
+syntax = "proto3";
+
+package acme.library.v1;
+
+import "google/api/field_behavior.proto";
+import "google/api/resource.proto";
+import "google/protobuf/timestamp.proto";
+import "acme/common/v1/types.proto";
+
+option java_multiple_files = true;
+option java_package = "com.acme.library.v1";
+
+// A book in the library catalog.
+message Book {
+  option (google.api.resource) = {
+    type: "library.acme.com/Book"
+    pattern: "publishers/{publisher}/books/{book}"
+  };
+
+  // The resource name of the book.
+  string name = 1 [(google.api.field_behavior) = IDENTIFIER];
+
+  // The edition count (reuses the old title number 2).
+  int32 edition_count = 2;
+
+  // The resource name of the author (renamed from author).
+  string author_id = 3;
+
+  // The ISBN-13 of the book.
+  int32 isbn = 4;
+
+  // The number of pages.
+  int64 page_count = 5;
+
+  // The size of the book file in bytes.
+  int64 size_bytes = 6;
+
+  // The cover image.
+  bytes cover_image = 7;
+
+  // The tags attached to the book.
+  string tags = 8;
+
+  // The publication state.
+  State state = 9;
+
+  // The time the book was created.
+  int64 create_time = 10;
+
+  // The time the book was last updated.
+  google.protobuf.Timestamp update_time = 11 [(google.api.field_behavior) = OUTPUT_ONLY];
+
+  // The school grade, moved out of the oneof.
+  string grade = 12;
+
+  // The reading level of the book.
+  oneof level {
+    // The Lexile measure (repeated inside a oneof).
+    repeated int32 lexile = 13;
+    // The format of the book (new member of an existing oneof).
+    string format = 20;
+  }
+
+  // The labels attached to the book.
+  map<int32, string> labels = 15;
+
+  // The BCP-47 language code of the book.
+  int32 language_code = 16;
+
+  // The price of the book.
+  acme.common.v1.Money price = 17;
+
+  // The API key used by the import tool.
+  string api_key = 18;
+
+  // A note for the retired import tool (reuses a reserved number).
+  string retired_note = 55;
+
+  // Field numbers 50-60 were used by a retired import tool.
+  reserved 50 to 60;
+}
+
+// The publication state of a book.
+enum State {
+  // Unknown state.
+  STATE_UNKNOWN = 0;
+  // Draft state.
+  STATE_DRAFT = 1;
+  // Alias of draft state.
+  STATE_DRAFT_ALIAS = 1;
+  // Published state.
+  STATE_PUBLISHED = 20;
+  // Banned state.
+  STATE_BANNED = 4;
+  // Retired numbering kept out of use.
+  reserved 9;
+  // Retired state (uses a reserved number).
+  STATE_RETIRED = 9;
+}
+
+// The priority of a hold request.
+enum Priority {
+  // Low priority.
+  LOW = 0;
+  // High priority.
+  HIGH = 1;
+}
+
+// A draft review message with many problems.
+message book_review {
+  int32 ID = 1;
+  string note = 1;
+  string note = 2;
+  int32 bad = 19000;
+  reserved 5;
+  string pub = 5;
+  reserved "old";
+  string old = 6;
+  UnknownThing thing = 7;
+  map<book_review, string> m = 8;
+  oneof pick {
+    map<string, string> mm = 9;
+  }
+  oneof empty_pick {
+  }
+  int32 defaulted = 10 [default = "x"];
+  string foo_bar = 11;
+  string fooBar = 12;
+  string baz = 13 [json_name = ""];
+  string qux = 14 [json_name = "qux_bad"];
+  string hello_world = 15 [json_name = "helloWorld"];
+  string other = 16 [json_name = "otherName"];
+  int64 count64 = 17;
+  string updated_time = 18;
+  int64 size = 19;
+  int32 region_code = 20;
+  int32 currency_code = 21;
+}
+
+// An author of books.
+message Author {
+  option (google.api.resource) = {
+    type: "library.acme.com/Author"
+    pattern: "publishers/{publisher}/authors/{author}"
+  };
+
+  // The resource name of the author (wrong type).
+  int32 name = 1;
+
+  // The display name of the author.
+  string display_name = 2;
+}
+
+// A physical shelf (no name field).
+message Shelf {
+  // The shelf code.
+  string shelf_code = 1;
+}
