@@ -1,0 +1,289 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T00:00:00Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "Mochi Works",
+        "name": "mochi-sbom",
+        "version": "2.4.0"
+      }
+    ],
+    "supplier": {
+      "name": "Mochi Works",
+      "url": [
+        "https://mochi.example"
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "mochi-notes@2.4.0",
+      "name": "mochi-notes",
+      "version": "2.4.0",
+      "purl": "pkg:generic/mochi-notes@2.4.0",
+      "supplier": {
+        "name": "Mochi Works"
+      },
+      "authors": [
+        {
+          "name": "Mochi Works Engineering"
+        }
+      ]
+    }
+  },
+  "services": [
+    {
+      "bom-ref": "api-gateway",
+      "name": "api-gateway",
+      "version": "2.4.0",
+      "endpoints": [
+        "https://api.mochi.example/notes"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express@4.17.1",
+      "name": "express",
+      "version": "4.17.1",
+      "scope": "required",
+      "purl": "pkg:npm/express@4.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ],
+      "supplier": {
+        "name": "OpenJS Foundation"
+      },
+      "authors": [
+        {
+          "name": "TJ Holowaychuk"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://expressjs.com"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.21",
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ],
+      "supplier": {
+        "name": "OpenJS Foundation"
+      },
+      "authors": [
+        {
+          "name": "John-David Dalton"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/left-pad@1.3.0",
+      "name": "left-pad",
+      "version": "1.3.0",
+      "purl": "pkg:npm/left-pad@1.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ],
+      "supplier": {
+        "name": "npm Registry"
+      },
+      "authors": [
+        {
+          "name": "azer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.7",
+      "name": "nanoid",
+      "version": "3.3.7",
+      "purl": "pkg:npm/nanoid@3.3.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ],
+      "supplier": {
+        "name": "Andrey Sitnik"
+      },
+      "authors": [
+        {
+          "name": "Andrey Sitnik"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "blob-notes",
+      "name": "blob-notes",
+      "version": "1",
+      "purl": "pkg:generic/blob-notes@1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ],
+      "supplier": {
+        "name": "Mochi Works"
+      },
+      "authors": [
+        {
+          "name": "Mochi Works Engineering"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "mochi-notes@2.4.0",
+      "dependsOn": [
+        "pkg:npm/express@4.17.1",
+        "pkg:npm/lodash@4.17.21",
+        "api-gateway",
+        "blob-notes"
+      ]
+    },
+    {
+      "ref": "api-gateway",
+      "dependsOn": [
+        "pkg:npm/express@4.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/express@4.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/lodash@4.17.21",
+      "dependsOn": [
+        "pkg:npm/left-pad@1.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/left-pad@1.3.0",
+      "dependsOn": [
+        "pkg:npm/nanoid@3.3.7"
+      ]
+    },
+    {
+      "ref": "pkg:npm/nanoid@3.3.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "blob-notes",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "complete",
+      "assemblies": [
+        "pkg:npm/express@4.17.1",
+        "pkg:npm/lodash@4.17.21"
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2024-0001",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0001"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0001"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "response": [
+          "will_not_fix"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/lodash@4.17.21",
+          "versions": [
+            {
+              "version": "4.17.21",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

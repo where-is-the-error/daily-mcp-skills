@@ -1,0 +1,397 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b7",
+  "version": 0,
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "componets": [],
+  "citations": [],
+  "metadata": {
+    "timestamp": "2026-12-30 09:00:00+09:00",
+    "lifecycles": [
+      {
+        "phase": "deploy"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "Mochi Works",
+        "name": "mochi-sbom"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "mochi-notes",
+      "version": "2.4.0"
+    }
+  },
+  "services": [
+    {
+      "bom-ref": "api-gateway",
+      "name": "api-gateway",
+      "version": "2.4.0"
+    }
+  ],
+  "components": [
+    {
+      "type": "library",
+      "name": "express",
+      "version": "4.17.1",
+      "scope": "runtime",
+      "purl": "pkg:NPM/express@4.17.1",
+      "cpe": "cpe:/a:expressjs:express:4.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "mit"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "e6b1000b94e835ffd37f4c6dcbdad43f4b48a02a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://expressjs.com"
+        },
+        {
+          "type": "website",
+          "url": "https://expressjs.com"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.20",
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.20?b=2&a=1",
+      "licenses": [
+        {
+          "expression": "GPL-2.0+ OR MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "sha256",
+          "content": "9F86D081884C7D659A2FEAA0C55AD015A3BF4F1B2B0B822CD15D6C15B0F00A08"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/left-pad@1.3.0",
+      "name": "left-pad",
+      "version": "1.3.0",
+      "purl": "pkg:npm/left-pad@1.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "name": "MIT License"
+          }
+        }
+      ],
+      "swid": {},
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/legacy-utils@0.9.0",
+      "name": "legacy-utils",
+      "version": "0.9.0",
+      "purl": "pkg:npm/legacy-utils@0.9.0#../../etc",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abc123"
+        }
+      ]
+    },
+    {
+      "type": "libary",
+      "bom-ref": "ghost",
+      "name": "ghost-pkg",
+      "version": "1.0.0",
+      "purl": "pkg:npm/ghost pkg@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary Custom License"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "zz"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "weird",
+          "url": "https://example.com/x"
+        },
+        {
+          "type": "website",
+          "url": "https://svc:hunter2@example.com/doc"
+        },
+        {
+          "type": "documentation",
+          "url": "/relative/path"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mystery",
+      "name": "mystery-pkg",
+      "purl": "pkg:npm/mystery-pkg",
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0 AND GPL-3.0-only"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "metrics-agent",
+      "name": "metrics-agent",
+      "version": "2.1.0",
+      "purl": "pkg:npm/metrics-agent@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+        }
+      ],
+      "properties": [
+        {
+          "name": "tier",
+          "value": "a"
+        },
+        {
+          "name": "tier",
+          "value": "b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": " dup ",
+      "name": "left-pad",
+      "version": "1.3.0",
+      "purl": "pkg:npm/left-pad@1.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "streebog",
+      "name": "streebog-pkg",
+      "version": "1.0.0",
+      "purl": "pkg:npm/streebog-pkg@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "Streebog-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nanoid",
+      "name": "nanoid",
+      "version": "3.3.7",
+      "purl": "pkg:npm/nanoid2@3.3.7",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "blob-notes",
+      "name": "blob-notes",
+      "version": "1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "mochi-notes@2.4.0",
+      "dependsOn": [
+        "pkg:NPM/express@4.17.1",
+        "lodash@4.17.21",
+        "pkg:npm/lodash@4.17.20"
+      ]
+    },
+    {
+      "ref": "pkg:npm/lodash@4.17.20",
+      "dependsOn": [
+        "pkg:npm/lodash@4.17.20",
+        "pkg:npm/left-pad@1.3.0",
+        "pkg:npm/left-pad@1.3.0",
+        "pkg:npm/not-there@1.0.0"
+      ]
+    },
+    {
+      "ref": "ghost",
+      "dependsOn": [
+        "pkg:npm/legacy-utils@0.9.0"
+      ],
+      "provides": [
+        "pkg:npm/not-there@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/legacy-utils@0.9.0",
+      "dependsOn": [
+        "ghost"
+      ]
+    },
+    {
+      "ref": "pkg:npm/left-pad@1.3.0",
+      "dependsOn": [
+        "pkg:npm/legacy-utils@0.9.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/left-pad@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "nanoid",
+      "dependsOn": []
+    },
+    {
+      "ref": "blob-notes",
+      "dependsOn": []
+    },
+    {
+      "ref": "streebog",
+      "dependsOn": []
+    },
+    {
+      "ref": "metrics-agent",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplte",
+      "assemblies": [
+        "pkg:npm/left-pad@1.3.0"
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2024-0001",
+      "ratings": [
+        {
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "method": "BOGUS",
+          "score": 3.1
+        }
+      ],
+      "analysis": {
+        "state": "not_affected"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/lodash@4.17.20"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-0001",
+      "analysis": {
+        "state": "wat",
+        "justification": "because"
+      },
+      "affects": [
+        {
+          "ref": "no-such-component"
+        }
+      ]
+    },
+    {
+      "analysis": {
+        "state": "in_triage"
+      },
+      "affects": []
+    }
+  ],
+  "bomFormat": "CycloneDX"
+}

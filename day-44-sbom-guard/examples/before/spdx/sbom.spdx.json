@@ -1,0 +1,88 @@
+{
+  "spdxVersion": "SPDX-2.1",
+  "dataLicense": "CC-BY-4.0",
+  "SPDXID": "Document",
+  "name": "Mochi Notes SBOM",
+  "documentNamespace": "http://example.com/mochi notes#v1",
+  "creationInfo": {
+    "created": "2026-12-30T09:00:00+09:00",
+    "creators": [
+      "Mochi Works"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-express",
+      "name": "express",
+      "versionInfo": "4.17.1",
+      "licenseConcluded": "GPL-2.0+",
+      "licenseDeclared": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e6b1000b94e835ffd37f4c6dcbdad43f4b48a02a"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:NPM/express 4.17.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-a",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA999",
+          "checksumValue": "zz"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-express",
+      "name": "express-dup",
+      "versionInfo": "4.17.1",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "MIT/Apache-2.0",
+      "licenseDeclared": "GPL-3.0"
+    },
+    {
+      "name": "no-id-pkg",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "checksumValue": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "Document",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-express"
+    },
+    {
+      "spdxElementId": "Document",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-a"
+    },
+    {
+      "spdxElementId": "Document",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-express"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-express",
+      "relationshipType": "CONTAINS_X",
+      "relatedSpdxElement": "SPDXRef-Ghost"
+    }
+  ]
+}
