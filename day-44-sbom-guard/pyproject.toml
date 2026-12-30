@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbom-guard-mcp"
+version = "0.1.0"
+description = "CycloneDX/skills × voni1004-png/sbom-gate-mcp — SBOM(CycloneDX·SPDX)을 내보내기 전에 읽는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "sbom", "cyclonedx", "spdx", "supply-chain", "purl", "vex"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema>=4.20", "packageurl-python>=0.15", "license-expression>=30", "cyclonedx-python-lib>=8", "spdx-tools>=0.8"]
+
+[project.scripts]
+sbom-guard = "sbom_guard.cli:main"
+sbom-guard-mcp = "sbom_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["sbom_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
