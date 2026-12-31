@@ -299,7 +299,7 @@ def scene_measure(u: float) -> Image.Image:
         ("루트 존", f"{ROOT_RECORDS:,} 레코드 · 막음 {ROOT_BLOCK} · 주의 {ROOT_WARN} (SHA-1 DS) · 참고 {ROOT_NOTE:,}", AMBER),
         ("테스트 존", "knot 통과 9 · 보류 39 · nsd 보류 114 — 일부러 깨뜨린 존들", CYAN),
         ("상위 적중", f"IPv6 비정본 {IPV6_NONCANON:,} · 추가 글루 {GLUE_UNUSED:,} · RRSIG 만료 {RRSIG_EXPIRED:,} · TTL 0/짧음 572", AMBER),
-        ("속도", "4.2ms/파일 (knot) · 14.1ms/파일 (nsd) · 2.76s/파일 (루트 존)", BLUE),
+        ("속도", "3.9ms/파일 (knot) · 13.6ms/파일 (nsd) · 2.48s/파일 (루트 존)", BLUE),
     ]
     for index, (label, value, color) in enumerate(rows):
         top = 532 + index * 44

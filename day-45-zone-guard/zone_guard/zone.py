@@ -290,24 +290,16 @@ def parse_zone(text: str, name: str = "inline.zone", origin: str | None = None) 
         zone.records.append(rec)
         last_owner = owner
 
-    # 존의 origin·apex — origin 인자 > 첫 $ORIGIN > SOA owner(추정)
+    # 존의 origin·apex — origin 인자 > SOA owner(RFC 1034: SOA 는 apex 에 선다) > 첫 $ORIGIN > "."
     soa_records = [r for r in zone.records if r.rtype == "SOA"]
     if explicit is not None:
-        zone.origin = explicit
-    elif first_origin_dir is not None:
-        zone.origin = first_origin_dir
+        zone.origin = zone.apex = explicit
     elif soa_records:
-        zone.origin = soa_records[0].owner
-    else:
-        zone.origin = "."
-    if explicit is not None:
-        zone.apex = explicit
+        zone.origin = zone.apex = soa_records[0].owner
     elif first_origin_dir is not None:
-        zone.apex = first_origin_dir
-    elif soa_records:
-        zone.apex = soa_records[0].owner
+        zone.origin = zone.apex = first_origin_dir
     else:
-        zone.apex = zone.origin
+        zone.origin = zone.apex = "."
     zone.default_ttl = default_ttl
     if missing_ttl:
         zone.issues.append(Finding(rule="ttl-missing-no-default", file=name,

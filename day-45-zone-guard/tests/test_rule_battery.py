@@ -246,10 +246,10 @@ FULL: dict[str, str] = {
     "soa-not-first": soa_zone(extra="first IN A 203.0.113.99\n").replace(
         "@       IN SOA", "first IN A 203.0.113.98\n@       IN SOA", 1),
     "soa-not-apex": (
-        "$ORIGIN example.com.\n$TTL 3600\n"
-        "sub IN SOA ns1.example.com. hostmaster.example.com. 2026123001 7200 900 1209600 600\n"
-        "@ IN NS ns1.example.com.\n@ IN NS ns2.example.com.\n"
-        "ns1 IN A 203.0.113.10\nns2 IN A 203.0.113.11\n"),
+        "$ORIGIN sub.example.com.\n$TTL 3600\n"
+        "sub.example.com. IN SOA ns1.example.com. hostmaster.example.com. 2026123001 7200 900 1209600 600\n"
+        "example.com. IN NS ns1.example.com.\nexample.com. IN NS ns2.example.com.\n"
+        "ns1.example.com. IN A 203.0.113.10\nns2.example.com. IN A 203.0.113.11\n"),
     "syntax-owner-missing": '  IN TXT "x"\n',
     "soa-mname-root": soa_zone(mname="."),
     "soa-mname-address-missing": soa_zone(mname="ns9.example.com."),
@@ -295,11 +295,17 @@ def test_rule_triggers(rule_id, extra):
     assert rule_id in found, f"{rule_id} 미발생 — 걸린 규칙: {sorted(found)}"
 
 
+# origin 인자를 줘야만 "SOA 가 apex 가 아니다" 를 알 수 있는 규칙 (SOA owner 가 곧 apex 이므로)
+FULL_ORIGIN = {"soa-not-apex": "example.com."}
+
+
 @pytest.mark.parametrize("rule_id,text", sorted(FULL.items()))
 def test_rule_triggers_full(rule_id, text):
-    zone = load_text(text)
+    zone = load_text(text, origin=FULL_ORIGIN.get(rule_id))
     found = rules_of(lint_zone(zone, now=NOW))
     assert rule_id in found, f"{rule_id} 미발생 — 걸린 규칙: {sorted(found)}"
+    if rule_id in FULL_ORIGIN:
+        assert zone.apex == FULL_ORIGIN[rule_id]
 
 
 def test_rule_count_is_176():

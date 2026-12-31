@@ -79,10 +79,15 @@ def test_origin_directive_change_noted():
     assert z.apex == "example.com."
 
 
-def test_soa_not_apex_when_origin_directive_differs():
-    z = load_text("$ORIGIN example.com.\n$TTL 60\nsub IN SOA ns1.example.com. hostmaster.example.com. "
-                  "1 7200 900 1209600 600\n")
-    assert z.apex == "example.com." and z.records[0].owner == "sub.example.com."
+def test_soa_owner_is_apex_unless_origin_given():
+    text = ("$ORIGIN example.com.\n$TTL 60\nsub IN SOA ns1.example.com. hostmaster.example.com. "
+            "1 7200 900 1209600 600\n")
+    z = load_text(text)
+    assert z.apex == "sub.example.com."          # SOA owner 가 apex (RFC 1034)
+    z2 = parse_zone(text, origin="example.com.")   # origin 인자를 주면 그 origin 이 apex — SOA 가 apex 밖
+    assert z2.apex == "example.com." and z2.records[0].owner == "sub.example.com."
+    assert any(f.rule == "soa-not-apex" for f in __import__("zone_guard.lint", fromlist=["lint_zone"])
+               .lint_zone(z2))
 
 
 def test_directive_errors():
