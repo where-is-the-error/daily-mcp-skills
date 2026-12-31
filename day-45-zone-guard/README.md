@@ -117,7 +117,8 @@ CAA tag 소문자 · 값 따옴표 / 정본 RDATA 로 같은 (owner·타입·RDA
 | **타입표** | 우리 87개(위 9개 + dnspython 78개) vs dnspython 87개 — 우리만 있는 것: IANA 번호표에 있지만 dnspython 이 안 넣은 10개(ATMA·CLA·DOA·EID·IPN·NIMLOC·NSAP-PTR·RKEY·SINK·TALINK) · dnspython 만 있는 것: 메타 타입 10개(TYPE0·NONE·TKEY·TSIG·IXFR·AXFR·MAILB·MAILA·ANY) — 존 데이터 타입이 아니다 |
 
 **dnspython 이 못 읽은 26개**(우리는 읽음): `unknown rdatatype` 7(knot 의 새 타입 `DELEG`·`DELEGPARAM`·`ALIAS`)
-· `SyntaxError` 15(우리가 블록으로 잡는 따옴표·라벨 63자 초과·hex 오류 등) · `non-origin SOA` 2 · `CNAMEAndOtherData` 2.
+· `SyntaxError` 16(따옴표·라벨 63자 초과·hex 오류·SVCB 시험 벡터 등) · `non-origin SOA` 1 · `CNAMEAndOtherData` 2.
+이 중 **18개는 우리가 막음(block)** 으로 잡고, 8개는 우리 규칙이 warn 까지만 판정한다(SVCB 시험 벡터·WKS·obsolete 타입·IPSECKEY 문법).
 
 **파일 통째 일치가 아닌 23개**의 이유(전부 기록):
 - **중복 레코드** — dnspython 은 같은 레코드를 합치고 우리는 그대로 둔다(`hygiene-dup-record` 로 지적). 예: `unmodified IN A 8.8.8.6` 두 줄, `futurama.com. NS ns1.futurama.org.` 두 줄, `duplicates.zone`(12줄).

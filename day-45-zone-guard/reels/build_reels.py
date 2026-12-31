@@ -319,7 +319,7 @@ def scene_measure(u: float) -> Image.Image:
            "semibold", GREEN, alpha=a2)
     fitted(img, f"차이 {FILE_DIFF} = 중복 레코드 · CNAME/DNAME 여럿 · 존 밖 레코드 · RFC 3597 \\# — 그대로 적었다", 96, 924, 756, 19,
            "semibold", FG, alpha=a2)
-    fitted(img, "dnspython 이 못 읽은 26개(새 타입 DELEG·ALIAS, 문법 오류)는 우리가 읽고 막는다", 96, 958, 756, 19,
+    fitted(img, "dnspython 이 못 읽은 26개(새 타입 DELEG·ALIAS, 문법 오류)는 우리가 읽는다", 96, 958, 756, 19,
            "semibold", AMBER, alpha=a2)
     fitted(img, f"루트 존은 막음 0 — 주의 {ROOT_WARN}건은 전부 SHA-1 DS · 참고 대부분 IPv6 비정본 표기", 96, 994, 756, 19,
            "bold", FG, alpha=a2)
