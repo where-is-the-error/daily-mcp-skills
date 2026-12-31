@@ -1,0 +1,27 @@
+; Day 45 zone-guard — after 예제. before 를 고쳐 100/100 통과가 되는 example.com. 존
+$ORIGIN example.com.
+$TTL 3600
+
+@           IN SOA   ns1.example.com. hostmaster.example.com. (
+                        2026123001  ; serial
+                        7200        ; refresh
+                        900         ; retry
+                        1209600     ; expire
+                        600 )       ; minimum
+
+@           IN NS    ns1.example.com.
+@           IN NS    ns2.example.com.
+@           IN MX    10 mail.example.com.
+@           IN TXT   "v=spf1 mx -all"
+@           IN CAA   0 issue "letsencrypt.org"
+
+ns1         IN A     203.0.113.10
+ns2         IN A     203.0.113.11
+mail        IN A     203.0.113.12
+api         IN A     203.0.113.20
+api         IN AAAA  2001:db8::20
+
+www         IN CNAME example.com.
+_sip._tcp   IN SRV   10 5 5060 api.example.com.
+
+_dmarc      IN TXT   "v=DMARC1; p=reject; rua=mailto:dmarc@example.com"

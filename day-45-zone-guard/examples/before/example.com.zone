@@ -1,0 +1,76 @@
+; Day 45 zone-guard — before 예제. 일부러 깨뜨린 example.com. 존 (원문 주석·형식 그대로)
+$ORIGIN example.com.
+$TTL 3600
+
+@       IN SOA ns1.example.com. admin@example.com. (
+            2026133001  ; serial — 날짜 모양이지만 13월
+            3600        ; refresh
+            7200        ; retry (refresh 보다 길다)
+            604800      ; expire
+            0 )         ; minimum 0
+
+@       IN NS   ns1.example.com.
+@       IN NS   ns2
+@       IN NS   ns1.example.com.
+@       IN NS   203.0.113.1
+@       IN MX   10 mail
+@       IN MX   10 mail
+@       IN MX   20 target-cname
+@       IN MX   30 203.0.113.9
+@       IN A    10.0.0.5
+@       IN AAAA 2001:0DB8:0000:0000:0000:0000:0000:0001
+@       IN AAAA fe80::1
+
+ns1     IN A 192.168.1.10
+ns1     IN A 192.168.1.10
+ns2     IN CNAME ns1
+mail    IN A 203.0.113.12
+mail    30 IN A 203.0.113.13
+
+www     IN CNAME example.com.
+www     IN A 203.0.113.5
+www2    1h IN CNAME www.example.com
+loop1   IN CNAME loop2
+loop2   IN CNAME loop1
+dangling IN CNAME not-here
+dangling2 IN CNAME .
+target-cname IN CNAME mail
+
+api     IN A 203.0.113.20
+api     IN A 010.1.1.1
+api     IN A 256.1.1.1
+api     IN AAAA ::1
+api     IN AAAA fd00::1
+
+café    IN A 203.0.113.30
+bad--   IN A 203.0.113.31
+under_score IN A 203.0.113.32
+
+@       IN TXT "v=spf1 include:_spf.example.net +all"
+@       IN TXT "v=spf1 ~all"
+@       IN TXT "v=spf1 foo:bar ~all"
+_dmarc  IN TXT "v=DMARC1; p=bogus; pct=150; rua=dmarc@example.com"
+_dmarc  IN TXT "v=DMARC1; p=none"
+
+@       IN CAA 3 issue letsencrypt.org
+@       IN CAA 0 isue "letsencrypt.org"
+@       IN CAA 128 unknown "x"
+@       IN CAA 0 iodef "security@example.com"
+_https._tcp IN SRV 10 5 443 www.example.com.
+_wrong  IN SRV 10 5 443 api
+
+host    IN PTR host.example.com.
+3.113.0.203 IN PTR host.example.com.
+
+sub     IN NS ns.sub
+sub     IN DS 12345 3 1 1234ABCD
+sub     IN TXT "occluded data under a zone cut"
+ns.sub  IN A 203.0.113.50
+
+old     IN RRSIG A 8 1 3600 20200101000000 20190101000000 1234 example.com. AAAA
+@       IN DNSKEY 0 3 8 AwEAAc0de
+*.wild.extra IN A 203.0.113.60
+*.w2    IN A 203.0.113.61
+a*b     IN A 203.0.113.62
+zero    0 IN A 203.0.113.63
+tiny    5 IN TXT "short ttl"
