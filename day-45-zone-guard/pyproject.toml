@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zone-guard-mcp"
+version = "0.1.0"
+description = "sickn33/agentic-awesome-skills dns-management × GitHub30/dns-mcp-server — DNS 마스터 존 파일을 내보내기 전에 읽는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "dns", "zone-file", "bind", "dnspython", "spf", "dmarc", "dnssec"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "dnspython>=2.6"]
+
+[project.scripts]
+zone-guard = "zone_guard.cli:main"
+zone-guard-mcp = "zone_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["zone_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"
