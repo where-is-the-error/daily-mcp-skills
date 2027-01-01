@@ -1,0 +1,56 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Anyone",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "sts:AssumeRole"
+    },
+    {
+      "Sid": "BadService",
+      "Effect": "Allow",
+      "Principal": {"Service": "lambda.amazonaws.com"},
+      "Action": "sts:AssumeRole",
+      "Resource": "*"
+    },
+    {
+      "Sid": "OidcNoCondition",
+      "Effect": "Allow",
+      "Principal": {"Federated": "arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com"},
+      "Action": "sts:AssumeRoleWithWebIdentity"
+    },
+    {
+      "Sid": "OidcNoAud",
+      "Effect": "Allow",
+      "Principal": {"Federated": "arn:aws:iam::123456789012:oidc-provider/accounts.google.com"},
+      "Action": "sts:AssumeRoleWithWebIdentity",
+      "Condition": {"StringEquals": {"accounts.google.com:sub": "123"}}
+    },
+    {
+      "Sid": "AccountRoot",
+      "Effect": "Allow",
+      "Principal": {"AWS": "arn:aws:iam::123456789012:root"},
+      "Action": "sts:AssumeRole"
+    },
+    {
+      "Sid": "WrongAction",
+      "Effect": "Allow",
+      "Principal": {"AWS": "arn:aws:iam::123456789012:role/app"},
+      "Action": "s3:GetObject"
+    },
+    {
+      "Sid": "NotADomain",
+      "Effect": "Allow",
+      "Principal": {"Federated": "not-a-domain"},
+      "Action": "sts:AssumeRoleWithSAML",
+      "Condition": {"StringEquals": {"SAML:aud": "https://signin.aws.amazon.com/saml"}}
+    },
+    {
+      "Sid": "BadAccount",
+      "Effect": "Allow",
+      "Principal": {"AWS": "12345"},
+      "Action": "sts:AssumeRole"
+    }
+  ]
+}

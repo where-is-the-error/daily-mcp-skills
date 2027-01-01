@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iam-guard-mcp"
+version = "0.1.0"
+description = "awslabs/iam-policy-autopilot × aws-iam-best-practices — AWS IAM 정책 JSON 을 붙이기 전에 읽는 MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "where-is-the-error" }]
+keywords = ["mcp", "model-context-protocol", "aws", "iam", "policy", "least-privilege", "security"]
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "policyuniverse>=1.5", "parliament>=0.1"]
+
+[project.scripts]
+iam-guard = "iam_guard.cli:main"
+iam-guard-mcp = "iam_guard.server:main"
+
+[tool.setuptools.packages.find]
+include = ["iam_guard*"]
+
+[tool.setuptools.package-data]
+iam_guard = ["data/*.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]
+addopts = "-q"

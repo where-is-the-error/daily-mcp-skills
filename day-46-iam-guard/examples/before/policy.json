@@ -1,0 +1,73 @@
+{
+  "Version": "2008-10-17",
+  "Id": "app-policy v1!",
+  "Statement": [
+    {
+      "Sid": "AllAccess",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "AllAccess",
+      "Effect": "allow",
+      "Action": [" s3:GetObjct ", "s3:GetObject", "s3:getobject", " s3:GetObject", "s4:ListBuckets", "s3:GetObject*"],
+      "Resource": ["arn:aws:s3:::example-app-bucket", " arn:aws:s3:::example-app-bucket/* ", "arn:aws:s3:::example-app-bucket/*"]
+    },
+    {
+      "Sid": "IamAdmin",
+      "Effect": "Allow",
+      "Action": "iam:*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "PassRoleAndLambda",
+      "Effect": "Allow",
+      "Action": ["iam:PassRole", "lambda:CreateFunction", "lambda:InvokeFunction"],
+      "Resource": "*"
+    },
+    {
+      "Ssid": "BadKey",
+      "Effect": "Permit",
+      "Action": "ec2:RunInstances"
+    },
+    {
+      "Sid": "NotAction",
+      "Effect": "Allow",
+      "NotAction": ["iam:DeleteAccount"],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ReadSecrets",
+      "Effect": "Allow",
+      "Action": "secretsmanager:GetSecretValue",
+      "Resource": "arn:aws:secretsmanager::12345:secret:app",
+      "Condition": {"stringequals": {"aws:MultiFactorAuthPresent": "false", "aws:SecureTransprot": "true"}}
+    },
+    {
+      "Sid": "BadCondition",
+      "Effect": "Allow",
+      "Action": "sts:AssumeRole",
+      "Resource": "*",
+      "Condition": {
+        "IpAddress": {"aws:SourceIp": "0.0.0.0/0"},
+        "Bool": {"aws:MultiFactorAuthPresent": "yes"},
+        "StringLike": {"aws:SourceArn": "*"},
+        "Nope": {"a:b": "c"}
+      }
+    },
+    {
+      "Sid": "PrincipalInIdentity",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::example-app-bucket/*"
+    },
+    {
+      "Sid": "MyResourceVariable",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::example-app-bucket/${aws:username}/${aws:user nam}/*"
+    }
+  ]
+}
