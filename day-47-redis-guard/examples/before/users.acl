@@ -1,0 +1,28 @@
+# Day 47 before — users.acl (Redis 는 이 주석 줄에서 읽기를 멈춘다)
+user default on nopass ~* &* +@all
+user admin on >admin1234 ~* &* +@all
+user admin on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 ~app:* -@all +get
+user app on >app-password-1234 ~* &* +@all
+user worker on >password ~jobs:* +@read +@write +config +flushall +@dangerous
+user reader on #5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8 ~read:* resetchannels -@all +@read
+user dead on nopass ~app:* -@all +get
+user nocred on ~app:* -@all +get
+user old off #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 ~app:* resetchannels -@all +get
+user mute on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels
+user nokey on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels -@all +get
+user pub on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~events:* -@all +publish
+user broad on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~a* -@all +get
+user bch on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~x:* &n* -@all +subscribe
+user ro on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels %R~r:* -@all +@read +@write
+user sel on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels (+@all ~*)
+user sel2 on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels (~x:*)
+user oops on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~* ~app:* -@all +get
+user oops2 on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels &* &x ~a:* -@all +subscribe
+user typo on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~app:* -@all +gett
+user typo2 on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~app:* -@all +@nosuch
+user bogus on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels ~app:* -@all +get bogus
+user sel3 on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 resetchannels (+get ~a:*
+user broken on #abcd ~app:* -@all +get
+admin on nopass ~* +@all
+user q on >"abc
+user "" on #aa54560be03f27468415a7cbbdedd0df94ed5ac195ff44e7d80b72a76ad78de2 ~x:* -@all +get

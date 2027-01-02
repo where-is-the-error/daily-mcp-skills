@@ -1,0 +1,4 @@
+user default off resetkeys resetchannels -@all
+user app on #a5c1072f68f9574a18edfed8a7347d3bda5cb5f21efec0f1012a43b128a398b9 resetchannels -@all +@read +@write -@dangerous -@admin ~app:* &app:events:*
+user reader on #cac51886c3726100c93ce970a09da07b86fe60dbf560399c4e7e55cd604a3c1e resetchannels -@all +@read -@dangerous -@admin ~read:*
+user worker on #f34c668adcde769de1556812879621f54bf9e5a6276b5e45b937258865a9224e resetchannels -@all +@read +@write -@dangerous -@admin ~jobs:* &jobs:queue:*
