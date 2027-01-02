@@ -1,0 +1,50 @@
+{
+  "generated_by": "tools/crosscheck.py",
+  "generated_at": "2027-01-02T12:19:59+09:00",
+  "redis": "Redis server v=8.0.2 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=b843bbd074c0e1da",
+  "acl": {
+    "started": true,
+    "users": 15,
+    "getuser_checked": 16,
+    "getuser_mismatch": 0,
+    "dryrun_cases": 520,
+    "dryrun_match": 520,
+    "dryrun_mismatch": 0,
+    "mismatches": [],
+    "getuser_mismatches": [],
+    "disabled_users_skipped": 80,
+    "disabled_note": "Redis ACL DRYRUN 은 off 사용자도 권한 비트만 계산해 OK 를 돌려준다 — 로그인이 안 되는 사용자라 DRYRUN 비교에서 뺐다"
+  },
+  "config": {
+    "configs": 14,
+    "compared_values": 700,
+    "match": 700,
+    "mismatch": 0,
+    "mismatches": [],
+    "start_failures": []
+  },
+  "corpus_conf": {
+    "files": 130,
+    "started": 84,
+    "failed": 46,
+    "agree": 87,
+    "disagree": 0,
+    "mismatches": [],
+    "fail_reasons": {
+      "env-missing-file": 43,
+      "unresolved": 1,
+      "fatal-config": 2
+    },
+    "parsed_ok": 0,
+    "env_dir_missing": 43,
+    "compared": 87
+  },
+  "corpus_acl": {
+    "files": 83,
+    "accepted": 40,
+    "rejected": 43,
+    "agree": 83,
+    "disagree": 0,
+    "mismatches": []
+  }
+}

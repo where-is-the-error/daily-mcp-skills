@@ -1,0 +1,4637 @@
+{
+  "generated_by": "tools/corpus_probe.py",
+  "conf": {
+    "files": 130,
+    "errors": 0,
+    "directives": 4736,
+    "verdicts": {
+      "warn": 70,
+      "hold": 60
+    },
+    "severities": {
+      "block": 79,
+      "warn": 481,
+      "note": 561,
+      "hold": 5
+    },
+    "median_ms": 1.74,
+    "total_ms": 459.0,
+    "top_rules": [
+      [
+        "persist-sanitize-dump-payload-no",
+        130
+      ],
+      [
+        "hyg-latency-monitor-off",
+        130
+      ],
+      [
+        "hyg-timeout-zero",
+        122
+      ],
+      [
+        "danger-maxmemory-zero",
+        104
+      ],
+      [
+        "hyg-logfile-empty",
+        100
+      ],
+      [
+        "acl-default-nopass",
+        95
+      ],
+      [
+        "net-bind-missing",
+        51
+      ],
+      [
+        "auth-open-remote",
+        50
+      ],
+      [
+        "net-bind-wildcard",
+        42
+      ],
+      [
+        "file-deprecated-directive",
+        40
+      ],
+      [
+        "net-protected-mode-no",
+        39
+      ],
+      [
+        "auth-requirepass-weak",
+        31
+      ],
+      [
+        "danger-default-allcommands-remote",
+        29
+      ],
+      [
+        "file-unknown-directive",
+        22
+      ],
+      [
+        "auth-open-protected-only",
+        17
+      ],
+      [
+        "auth-requirepass-common",
+        11
+      ],
+      [
+        "hyg-tcp-keepalive-zero",
+        11
+      ],
+      [
+        "persist-no-persistence",
+        8
+      ],
+      [
+        "persist-stop-writes-no",
+        7
+      ],
+      [
+        "hyg-loglevel-debug",
+        6
+      ]
+    ],
+    "top_scores": [
+      {
+        "repo": "tianzeteam/pump-quaner",
+        "path": "redis.conf",
+        "score": 92,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 1,
+          "note": 5,
+          "hold": 0
+        },
+        "directives": 21,
+        "includes": 0,
+        "ms": 1.0,
+        "rules": {
+          "acl-default-nopass": 1,
+          "net-unixsocket-group": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-logfile-empty": 1
+        }
+      },
+      {
+        "repo": "PerryTS/redis",
+        "path": "bench/redis.conf",
+        "score": 92,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 1,
+          "note": 5,
+          "hold": 0
+        },
+        "directives": 14,
+        "includes": 0,
+        "ms": 0.92,
+        "rules": {
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "persist-no-persistence": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-logfile-empty": 1
+        }
+      },
+      {
+        "repo": "FlawLessx/Manga-API",
+        "path": "redis.conf",
+        "score": 92,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 1,
+          "note": 4,
+          "hold": 0
+        },
+        "directives": 11,
+        "includes": 0,
+        "ms": 1.05,
+        "rules": {
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-logfile-empty": 1,
+          "hyg-timeout-zero": 1
+        }
+      },
+      {
+        "repo": "OpenMPDK/SMDK",
+        "path": "src/app/redis/redis.conf",
+        "score": 92,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 1,
+          "note": 5,
+          "hold": 0
+        },
+        "directives": 75,
+        "includes": 0,
+        "ms": 7.83,
+        "rules": {
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "persist-no-persistence": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-logfile-empty": 1,
+          "hyg-latency-monitor-off": 1
+        }
+      },
+      {
+        "repo": "PacktPublishing/Full-Stack-React-TypeScript-and-Node",
+        "path": "Chap13/redis/redis.conf",
+        "score": 92,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 1,
+          "note": 4,
+          "hold": 0
+        },
+        "directives": 70,
+        "includes": 0,
+        "ms": 7.44,
+        "rules": {
+          "danger-maxmemory-zero": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-logfile-empty": 1,
+          "hyg-latency-monitor-off": 1
+        }
+      }
+    ],
+    "worst_scores": [
+      {
+        "repo": "activecm/espy",
+        "path": "redis/redis.conf",
+        "score": 0,
+        "verdict": "warn",
+        "counts": {
+          "block": 0,
+          "warn": 14,
+          "note": 5,
+          "hold": 0
+        },
+        "directives": 32,
+        "includes": 0,
+        "ms": 3.1,
+        "rules": {
+          "net-bind-missing": 1,
+          "net-port-zero": 1,
+          "danger-maxmemory-zero": 1,
+          "tls-auth-clients-no": 1,
+          "acl-plaintext-password": 3,
+          "acl-admin-allowed": 1,
+          "acl-admin-equivalent": 1,
+          "acl-allcommands": 1,
+          "acl-allkeys": 1,
+          "acl-dangerous-allowed": 2,
+          "acl-pubsub-without-channels": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-loglevel-debug": 1,
+          "hyg-logfile-empty": 1
+        }
+      },
+      {
+        "repo": "fdhhhdjd/Class_Redis",
+        "path": "redis/redis.conf",
+        "score": 0,
+        "verdict": "hold",
+        "counts": {
+          "block": 6,
+          "warn": 9,
+          "note": 4,
+          "hold": 0
+        },
+        "directives": 11,
+        "includes": 0,
+        "ms": 1.03,
+        "rules": {
+          "file-save-invalid": 3,
+          "file-wrong-arity": 2,
+          "auth-open-remote": 1,
+          "file-inline-comment": 5,
+          "net-bind-wildcard": 1,
+          "net-protected-mode-no": 1,
+          "danger-loadmodule-present": 1,
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-logfile-empty": 1
+        }
+      },
+      {
+        "repo": "qiye/redis-storage",
+        "path": "redis.conf",
+        "score": 0,
+        "verdict": "hold",
+        "counts": {
+          "block": 12,
+          "warn": 5,
+          "note": 5,
+          "hold": 0
+        },
+        "directives": 50,
+        "includes": 0,
+        "ms": 3.14,
+        "rules": {
+          "file-unknown-directive": 12,
+          "net-bind-missing": 1,
+          "auth-open-protected-only": 1,
+          "danger-maxmemory-zero": 1,
+          "hyg-tcp-keepalive-zero": 1,
+          "acl-default-nopass": 1,
+          "file-deprecated-directive": 2,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-timeout-zero": 1
+        }
+      },
+      {
+        "repo": "zwjlpeng/Redis_Deep_Read",
+        "path": "redis.conf",
+        "score": 0,
+        "verdict": "hold",
+        "counts": {
+          "block": 3,
+          "warn": 4,
+          "note": 3,
+          "hold": 0
+        },
+        "directives": 15,
+        "includes": 0,
+        "ms": 1.31,
+        "rules": {
+          "file-unknown-directive": 3,
+          "net-bind-missing": 1,
+          "auth-open-protected-only": 1,
+          "danger-maxmemory-zero": 1,
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-latency-monitor-off": 1,
+          "hyg-loglevel-debug": 1
+        }
+      },
+      {
+        "repo": "shiguanghuxian/docker-compose",
+        "path": "keydb/redis.conf",
+        "score": 18,
+        "verdict": "hold",
+        "counts": {
+          "block": 2,
+          "warn": 4,
+          "note": 4,
+          "hold": 0
+        },
+        "directives": 60,
+        "includes": 0,
+        "ms": 6.23,
+        "rules": {
+          "file-unknown-directive": 1,
+          "auth-open-remote": 1,
+          "net-bind-missing": 1,
+          "net-protected-mode-no": 1,
+          "danger-maxmemory-zero": 1,
+          "acl-default-nopass": 1,
+          "persist-sanitize-dump-payload-no": 1,
+          "hyg-logfile-empty": 1,
+          "hyg-timeout-zero": 1,
+          "hyg-latency-monitor-off": 1
+        }
+      }
+    ]
+  },
+  "acl": {
+    "files": 83,
+    "redis_like": 57,
+    "clean": 40,
+    "blocked": 17,
+    "comment_files": 15,
+    "top_rules": [
+      [
+        "acl-file-comment-line",
+        508
+      ],
+      [
+        "acl-file-not-user-line",
+        29
+      ],
+      [
+        "acl-hash-invalid",
+        15
+      ],
+      [
+        "acl-user-token-unknown",
+        4
+      ],
+      [
+        "acl-command-unknown",
+        2
+      ],
+      [
+        "acl-file-duplicate-user",
+        1
+      ]
+    ]
+  },
+  "conf_rows": [
+    {
+      "repo": "zkteco-home/redis-windows",
+      "path": "redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 9,
+      "includes": 0,
+      "ms": 1.37,
+      "rules": {
+        "auth-requirepass-empty": 1,
+        "persist-rdbchecksum-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "vaamonde/ubuntu-2204",
+      "path": "conf/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 67,
+      "includes": 0,
+      "ms": 1.74,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "tianzeteam/pump-quaner",
+      "path": "redis.conf",
+      "score": 92,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 1,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 21,
+      "includes": 0,
+      "ms": 1.0,
+      "rules": {
+        "acl-default-nopass": 1,
+        "net-unixsocket-group": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "chef/omnitruck",
+      "path": "dev/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 17,
+      "includes": 0,
+      "ms": 0.93,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "unep-grid/mapx",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 57,
+      "includes": 0,
+      "ms": 1.3,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "sobotklp/kubernetes-redis-cluster",
+      "path": "etc/redis.conf",
+      "score": 35,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 5,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 7,
+      "includes": 0,
+      "ms": 0.84,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "cluster-node-timeout-low": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "cluster-require-full-coverage-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "marsupialtail/quokka",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 8.33,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "jitsi/jitsi-autoscaler",
+      "path": "demo/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 1.03,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "pontoon-data/Pontoon",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 5,
+      "includes": 0,
+      "ms": 0.87,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-appendfsync-always": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "skalenetwork/skale-node",
+      "path": "redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 25,
+      "includes": 0,
+      "ms": 1.01,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "OhBonsai/RedisTree",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 1
+      },
+      "directives": 19,
+      "includes": 0,
+      "ms": 1.0,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1,
+        "file-aclfile-unresolved": 1
+      }
+    },
+    {
+      "repo": "tisnik/presentations",
+      "path": "redis/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 58,
+      "includes": 0,
+      "ms": 1.37,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-aof-load-truncated-yes": 1,
+        "persist-aof-rdb-preamble-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Beancount-Trans/Beancount-Trans",
+      "path": "conf/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 4,
+      "includes": 0,
+      "ms": 0.88,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "pkumza/LibRadar",
+      "path": "tool/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 52,
+      "includes": 0,
+      "ms": 4.51,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "NanSsye/xbot",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 6,
+      "includes": 0,
+      "ms": 0.96,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "8-diagrams/usdtbillmon",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 64,
+      "includes": 0,
+      "ms": 1.39,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "amnezia-vpn/amneziawg-exporter",
+      "path": "redis.conf",
+      "score": 35,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 18,
+      "includes": 0,
+      "ms": 0.94,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-stop-writes-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "guanguans/dnmp-plus",
+      "path": "conf/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 62,
+      "includes": 0,
+      "ms": 5.4,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "HuiDBK/HuiHome",
+      "path": "conf/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.86,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "delving/hub3",
+      "path": "redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "auth-open-remote": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "net-bind-public": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "shiguanghuxian/docker-compose",
+      "path": "keydb/redis.conf",
+      "score": 18,
+      "verdict": "hold",
+      "counts": {
+        "block": 2,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 60,
+      "includes": 0,
+      "ms": 6.23,
+      "rules": {
+        "file-unknown-directive": 1,
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "addb-swstarlab/addb",
+      "path": "redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 59,
+      "includes": 0,
+      "ms": 5.35,
+      "rules": {
+        "file-unknown-directive": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "t2bot/matrix-media-repo",
+      "path": "dev/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 65,
+      "includes": 0,
+      "ms": 7.07,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-loglevel-debug": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "extractumio/ag3ntum",
+      "path": "config/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 20,
+      "includes": 0,
+      "ms": 1.2,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "persist-rdbcompression-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "qmk/qmk_api_redis",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 10,
+      "includes": 0,
+      "ms": 0.89,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "jeremyckahn/farmhand",
+      "path": "redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.26,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Simple-Tracker/SimpleTracker",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 1.58,
+      "rules": {
+        "net-unixsocket-world": 1,
+        "persist-stop-writes-no": 1,
+        "persist-rdbchecksum-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "rcore-os/rcore-user",
+      "path": "redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "addb-swstarlab/ParallelAOF",
+      "path": "redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 60,
+      "includes": 0,
+      "ms": 5.35,
+      "rules": {
+        "file-unknown-directive": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-aof-load-truncated-yes": 1,
+        "persist-aof-rdb-preamble-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "activecm/espy",
+      "path": "redis/redis.conf",
+      "score": 0,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 14,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 32,
+      "includes": 0,
+      "ms": 3.1,
+      "rules": {
+        "net-bind-missing": 1,
+        "net-port-zero": 1,
+        "danger-maxmemory-zero": 1,
+        "tls-auth-clients-no": 1,
+        "acl-plaintext-password": 3,
+        "acl-admin-allowed": 1,
+        "acl-admin-equivalent": 1,
+        "acl-allcommands": 1,
+        "acl-allkeys": 1,
+        "acl-dangerous-allowed": 2,
+        "acl-pubsub-without-channels": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-loglevel-debug": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "fdhhhdjd/Class_Redis",
+      "path": "redis/redis.conf",
+      "score": 0,
+      "verdict": "hold",
+      "counts": {
+        "block": 6,
+        "warn": 9,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 11,
+      "includes": 0,
+      "ms": 1.03,
+      "rules": {
+        "file-save-invalid": 3,
+        "file-wrong-arity": 2,
+        "auth-open-remote": 1,
+        "file-inline-comment": 5,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-loadmodule-present": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "webdevtodayjason/A2AMCP",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 26,
+      "includes": 0,
+      "ms": 1.04,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "CIRCL/potiron",
+      "path": "lib/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 61,
+      "includes": 0,
+      "ms": 5.72,
+      "rules": {
+        "net-port-zero": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-daemonize-no-pidfile": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "emreler/finch",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 51,
+      "includes": 0,
+      "ms": 4.78,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "sasha00123/ai-dungeon-bot",
+      "path": "redis.config",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.87,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "DeekeScript/ad-dke",
+      "path": "redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 68,
+      "includes": 0,
+      "ms": 6.91,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "xboxeer/NScrapy",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 57,
+      "includes": 0,
+      "ms": 5.3,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "benjajaja/qdice",
+      "path": "redis/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 2,
+      "includes": 0,
+      "ms": 0.89,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "ezand/chirpstack-addon-repository",
+      "path": ".dev/redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "auth-open-remote": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "net-bind-public": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "the-chain/airmedfoundation-terminal",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 57,
+      "includes": 0,
+      "ms": 5.09,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-aof-load-truncated-yes": 1,
+        "persist-aof-rdb-preamble-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Xi-Yuer/Typing",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 14,
+      "includes": 0,
+      "ms": 1.01,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "PerryTS/redis",
+      "path": "bench/redis.conf",
+      "score": 92,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 1,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 14,
+      "includes": 0,
+      "ms": 0.92,
+      "rules": {
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "MoatLab/Pond",
+      "path": "redis/redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 59,
+      "includes": 0,
+      "ms": 5.48,
+      "rules": {
+        "auth-open-remote": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "net-bind-public": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Liupeter01/Distributed-Instant-Messaging-System-Development",
+      "path": "conf/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 1.82,
+      "rules": {
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "twpro8/lumiere",
+      "path": "redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 9,
+      "includes": 0,
+      "ms": 0.9,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "tienld-0801/caprover",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 7,
+      "includes": 0,
+      "ms": 0.85,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "AmreshSinha/sshot",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 2,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "golang-queue/redisdb",
+      "path": "conf/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.78,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "mdevilliers/vagrant-redis",
+      "path": "redis.conf",
+      "score": 35,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 5,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 37,
+      "includes": 0,
+      "ms": 2.66,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "amoyx/wmi-manual",
+      "path": "Redis/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 34,
+      "includes": 0,
+      "ms": 1.14,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-stop-writes-no": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "cluster-require-full-coverage-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "NIAEFEUP/pixel-wars",
+      "path": "redis/redis.conf",
+      "score": 35,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 7,
+      "includes": 0,
+      "ms": 0.82,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-appendfsync-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "ZhangS97/redis-6.0-ZN-annotation",
+      "path": "redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.08,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "D4-project/analyzer-d4-passivedns",
+      "path": "etc/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 62,
+      "includes": 0,
+      "ms": 5.63,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "ass-a-service/ajobot",
+      "path": "util/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 19,
+      "includes": 0,
+      "ms": 1.11,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "grkn/FsmStateManagement",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.78,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "vlymar1/aiogram-bot-template",
+      "path": "redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 9,
+      "includes": 0,
+      "ms": 0.86,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "please-build/mettle",
+      "path": "redis/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 73,
+      "includes": 0,
+      "ms": 7.99,
+      "rules": {
+        "auth-requirepass-weak": 1,
+        "persist-stop-writes-no": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "FlawLessx/Manga-API",
+      "path": "redis.conf",
+      "score": 92,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 1,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 11,
+      "includes": 0,
+      "ms": 1.05,
+      "rules": {
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "ydtg1993/server",
+      "path": "redis/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 9.68,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "ctripcorp/xredis-crdt",
+      "path": "redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 58,
+      "includes": 0,
+      "ms": 5.6,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "huangzworks/redis-3.0-annotated",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 45,
+      "includes": 0,
+      "ms": 3.55,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "huangzworks/annotated_redis_source",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 37,
+      "includes": 0,
+      "ms": 2.75,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "seclab-ucr/INTANG",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 45,
+      "includes": 0,
+      "ms": 3.61,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "delano/redis-dump",
+      "path": "try/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 2,
+        "hold": 0
+      },
+      "directives": 14,
+      "includes": 0,
+      "ms": 0.98,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "danger-dir-unsafe": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "ysrc/GourdScanV2",
+      "path": "conf/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 49,
+      "includes": 0,
+      "ms": 4.28,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "qiye/redis-storage",
+      "path": "redis.conf",
+      "score": 0,
+      "verdict": "hold",
+      "counts": {
+        "block": 12,
+        "warn": 5,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 50,
+      "includes": 0,
+      "ms": 3.14,
+      "rules": {
+        "file-unknown-directive": 12,
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "voocel/docker-lnmp",
+      "path": "redis/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 27,
+      "includes": 0,
+      "ms": 1.42,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-maxclients-high": 1
+      }
+    },
+    {
+      "repo": "heynemann/r3",
+      "path": "redis.conf",
+      "score": 18,
+      "verdict": "hold",
+      "counts": {
+        "block": 2,
+        "warn": 4,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 21,
+      "includes": 0,
+      "ms": 2.28,
+      "rules": {
+        "file-unknown-directive": 2,
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-loglevel-debug": 1
+      }
+    },
+    {
+      "repo": "plamere/SmarterPlaylists",
+      "path": "redis/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 51,
+      "includes": 0,
+      "ms": 4.03,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "cetanu/sovereign",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.87,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "SakanaAI/CycleQD",
+      "path": "utils/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "danlucraft/retwis-rb",
+      "path": "redis.conf",
+      "score": 18,
+      "verdict": "hold",
+      "counts": {
+        "block": 2,
+        "warn": 4,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 14,
+      "includes": 0,
+      "ms": 1.1,
+      "rules": {
+        "file-unknown-directive": 2,
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-save-too-frequent": 2,
+        "hyg-latency-monitor-off": 1,
+        "hyg-loglevel-debug": 1
+      }
+    },
+    {
+      "repo": "njofce/zk-chat",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.77,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "CIRCL/bgp-ranking",
+      "path": "etc/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 45,
+      "includes": 0,
+      "ms": 3.26,
+      "rules": {
+        "net-bind-missing": 1,
+        "net-unixsocket-tmp": 1,
+        "net-unixsocket-world": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "dualface/quickserver",
+      "path": "conf/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 43,
+      "includes": 0,
+      "ms": 2.94,
+      "rules": {
+        "net-bind-missing": 1,
+        "net-port-zero": 1,
+        "net-unixsocket-world": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "GeographicaGS/UrboCore-api",
+      "path": "redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.84,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "salimane/redis-tools",
+      "path": "redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 38,
+      "includes": 0,
+      "ms": 2.65,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Extrwave/Adachi-GBOT",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 12,
+      "includes": 0,
+      "ms": 0.95,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-stop-writes-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-rdbcompression-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "xiaojiaqi/fakewechat",
+      "path": "bin/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 41,
+      "includes": 0,
+      "ms": 3.13,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "ansyun/dpdk-redis",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 7,
+        "hold": 0
+      },
+      "directives": 50,
+      "includes": 0,
+      "ms": 4.1,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-maxclients-high": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "GeographicaGS/UrboCore-processing",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.84,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "aglover/ubuntu-equip",
+      "path": "etc/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 39,
+      "includes": 0,
+      "ms": 2.7,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "zhaoyunxing92/docker-case",
+      "path": "redis/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 3,
+      "includes": 0,
+      "ms": 0.84,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "prostmich/simplecaptcha-bot",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 4,
+      "includes": 0,
+      "ms": 0.8,
+      "rules": {
+        "file-wrong-arity": 1,
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "daoluan/decode-redis-2.8",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 43,
+      "includes": 0,
+      "ms": 3.12,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "helifu/redis-migration",
+      "path": "redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 6,
+        "hold": 0
+      },
+      "directives": 49,
+      "includes": 0,
+      "ms": 3.65,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "zwjlpeng/Redis_Deep_Read",
+      "path": "redis.conf",
+      "score": 0,
+      "verdict": "hold",
+      "counts": {
+        "block": 3,
+        "warn": 4,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 15,
+      "includes": 0,
+      "ms": 1.31,
+      "rules": {
+        "file-unknown-directive": 3,
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-loglevel-debug": 1
+      }
+    },
+    {
+      "repo": "cyberdemic/Saleor-Production-Documents",
+      "path": "redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.8,
+      "rules": {
+        "net-bind-missing": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "jodosha/mruby-rack-json-api",
+      "path": "conf/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 49,
+      "includes": 0,
+      "ms": 3.97,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "IvanZaycev0717/microservices-fastapi-vue-mongodb",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 4,
+      "includes": 0,
+      "ms": 0.88,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "bm4578/dev",
+      "path": "redis/redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 28,
+      "includes": 0,
+      "ms": 1.07,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "openbridge/ob_cloak",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 16,
+      "includes": 0,
+      "ms": 0.99,
+      "rules": {
+        "file-bad-number": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "net-bind-public": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "soyuka/node-rpi-monit",
+      "path": "redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 42,
+      "includes": 0,
+      "ms": 3.16,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 2,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "TheWorldAvatar/viz",
+      "path": "auth/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.82,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "keboola/go-utils",
+      "path": "redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.8,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "a1050154895/ROX3.0-Quant",
+      "path": "redis.conf",
+      "score": 59,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 14,
+      "includes": 0,
+      "ms": 0.93,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "Carbs-Despite-Quarantine/server",
+      "path": "dev/redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 0.76,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "vlymar1/Hamster-code-generator",
+      "path": "redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 4,
+      "includes": 0,
+      "ms": 0.83,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "ArvindAkula/ai_math_tutor",
+      "path": "redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 18,
+      "includes": 0,
+      "ms": 0.94,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "auth-requirepass-empty": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1
+      }
+    },
+    {
+      "repo": "BallAerospace/COSMOS",
+      "path": "cosmos-redis/redis.conf",
+      "score": 68,
+      "verdict": "hold",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 1
+      },
+      "directives": 2,
+      "includes": 0,
+      "ms": 0.79,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1,
+        "file-aclfile-unresolved": 1
+      }
+    },
+    {
+      "repo": "phusion/passenger-docker",
+      "path": "image/config/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 71,
+      "includes": 0,
+      "ms": 8.96,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "nextcloud-snap/nextcloud-snap",
+      "path": "src/redis/config/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 80,
+      "includes": 0,
+      "ms": 9.35,
+      "rules": {
+        "net-port-zero": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "net-unixsocket-perm-missing": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "dromara/orion-visor",
+      "path": "docker/redis/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.13,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-aof-load-truncated-yes": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "marsupialtail/quokka",
+      "path": "pyquokka/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.83,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "hyg-daemonize-no-logfile": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "V1D1AN/S1EM",
+      "path": "redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.2,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "hyg-tcp-keepalive-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "huge-dream/django-vue3-admin",
+      "path": "redis-8.2.1/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 9.12,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "flow-hydraulics/flow-wallet-api",
+      "path": "redis-config/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 5,
+        "hold": 1
+      },
+      "directives": 20,
+      "includes": 0,
+      "ms": 1.37,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-stop-writes-no": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-loglevel-debug": 1,
+        "hyg-logfile-empty": 1,
+        "file-aclfile-unresolved": 1
+      }
+    },
+    {
+      "repo": "plaintextpackets/netprobe_lite",
+      "path": "config/redis/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 72,
+      "includes": 0,
+      "ms": 8.73,
+      "rules": {
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Codesire-Deng/co_context",
+      "path": "example/redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 71,
+      "includes": 0,
+      "ms": 8.05,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "file-deprecated-directive": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "tsxcw/mtab",
+      "path": "docker/redis.conf",
+      "score": 52,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 6,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 7.7,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "net-unixsocket-group": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "OpenMPDK/SMDK",
+      "path": "src/app/redis/redis.conf",
+      "score": 92,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 1,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 75,
+      "includes": 0,
+      "ms": 7.83,
+      "rules": {
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "PacktPublishing/Full-Stack-React-TypeScript-and-Node",
+      "path": "Chap13/redis/redis.conf",
+      "score": 92,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 1,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 7.44,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "leftmove/wallstreetlocal",
+      "path": "backend/cache/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 9.03,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "FORTH-ICS-INSPIRE/artemis",
+      "path": "backend-services/configs/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.34,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "baizunxian/zerorunner",
+      "path": "backend/db_script/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 3,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.22,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "llnl/merlin",
+      "path": "merlin/server/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 71,
+      "includes": 0,
+      "ms": 7.92,
+      "rules": {
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "persist-stop-writes-no": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-aof-load-truncated-yes": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "xmcy0011/CoffeeChat",
+      "path": "server/setup/redis/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 8.34,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "BaseAdresseNationale/addok-docker",
+      "path": "addok-redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 5,
+        "hold": 0
+      },
+      "directives": 71,
+      "includes": 0,
+      "ms": 9.23,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "persist-no-persistence": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "xmcy0011/CoffeeChat",
+      "path": "v2/deploy/setup/redis/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 7.96,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "xmcy0011/CoffeeChat",
+      "path": "v2/deploy/docker/redis/redis.conf",
+      "score": 68,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 7.95,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "jarvis2f/vortex",
+      "path": "docker/redis.conf",
+      "score": 20,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 10,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 77,
+      "includes": 0,
+      "ms": 10.86,
+      "rules": {
+        "net-bind-wildcard": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "acl-admin-allowed": 1,
+        "acl-allchannels": 1,
+        "acl-allkeys": 1,
+        "acl-dangerous-allowed": 1,
+        "acl-password-short": 1,
+        "acl-plaintext-password": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "Roskus/lpanel",
+      "path": "infrastructure/etc/redis/redis.conf",
+      "score": 60,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 5,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 1.19,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-requirepass-common": 1,
+        "auth-requirepass-weak": 1,
+        "danger-maxmemory-zero": 1,
+        "danger-default-allcommands-remote": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "luochang212/dive-into-langgraph",
+      "path": "examples/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 74,
+      "includes": 0,
+      "ms": 8.91,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "sgc109/mockstagram",
+      "path": "init/redis/redis.conf",
+      "score": 68,
+      "verdict": "hold",
+      "counts": {
+        "block": 0,
+        "warn": 4,
+        "note": 4,
+        "hold": 1
+      },
+      "directives": 1,
+      "includes": 0,
+      "ms": 1.01,
+      "rules": {
+        "net-bind-missing": 1,
+        "auth-open-protected-only": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1,
+        "file-aclfile-unresolved": 1
+      }
+    },
+    {
+      "repo": "zaitera/ML-Service-Production",
+      "path": "redis/redis.conf",
+      "score": 51,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 3,
+        "note": 4,
+        "hold": 1
+      },
+      "directives": 2,
+      "includes": 0,
+      "ms": 0.84,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1,
+        "file-aclfile-unresolved": 1
+      }
+    },
+    {
+      "repo": "opencomputeproject/HWMgmt-DeviceMgr-DeviceManager",
+      "path": "build/redis/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 70,
+      "includes": 0,
+      "ms": 8.92,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "lelanddutcher/juicemount",
+      "path": "server/redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 9,
+      "includes": 0,
+      "ms": 1.12,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-wildcard": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-latency-monitor-off": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-timeout-zero": 1
+      }
+    },
+    {
+      "repo": "camba1/gotemp",
+      "path": "redis/config/redis.conf",
+      "score": 76,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 3,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 67,
+      "includes": 0,
+      "ms": 7.11,
+      "rules": {
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "kevinhehc/redis-6.0",
+      "path": "redis.conf",
+      "score": 84,
+      "verdict": "warn",
+      "counts": {
+        "block": 0,
+        "warn": 2,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 69,
+      "includes": 0,
+      "ms": 7.85,
+      "rules": {
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    },
+    {
+      "repo": "HelTi/daily-hot-api",
+      "path": "redis.conf",
+      "score": 43,
+      "verdict": "hold",
+      "counts": {
+        "block": 1,
+        "warn": 4,
+        "note": 4,
+        "hold": 0
+      },
+      "directives": 73,
+      "includes": 0,
+      "ms": 9.35,
+      "rules": {
+        "auth-open-remote": 1,
+        "net-bind-missing": 1,
+        "net-protected-mode-no": 1,
+        "danger-maxmemory-zero": 1,
+        "acl-default-nopass": 1,
+        "persist-sanitize-dump-payload-no": 1,
+        "hyg-timeout-zero": 1,
+        "hyg-logfile-empty": 1,
+        "hyg-latency-monitor-off": 1
+      }
+    }
+  ],
+  "acl_rows": [
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/single-tcp/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/single-tls/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/cluster-tcp/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/cluster-tls/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/sentinel-tcp/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/sentinel-tls/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/single-tcp-default-nopass/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/sentinel-auth-matrix/master-users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "emqx/emqx",
+      "path": ".ci/docker-compose-file/redis/sentinel-auth-matrix/sentinel-users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "featbit/featbit",
+      "path": "infra/redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "BallAerospace/COSMOS",
+      "path": "cosmos-redis/users.acl",
+      "redis_like": true,
+      "users": 5,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "LazyAGI/LazyMind",
+      "path": "redis-users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "ehlesp/smallab-k8s-pve-guide",
+      "path": "k8sprjs/ghost/components/cache-valkey/secrets/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "OpenC3/cosmos",
+      "path": "openc3-redis/users.acl",
+      "redis_like": true,
+      "users": 5,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 2,
+      "rules": [
+        "acl-command-unknown"
+      ]
+    },
+    {
+      "repo": "ehlesp/smallab-k8s-pve-guide",
+      "path": "k8sprjs/forgejo/components/cache-valkey/secrets/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "cunla/fakeredis-py",
+      "path": "redis-conf/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "running-coder/nanolooker",
+      "path": "users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 2,
+      "comment_lines": 1,
+      "blocks": 2,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-duplicate-user"
+      ]
+    },
+    {
+      "repo": "FalkorDB/falkordb-browser",
+      "path": "e2e/fixtures/acl-users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "galaxy-s10/billd-desk-server",
+      "path": "docker/redis/conf/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "TencentBlueKing/bk-lite",
+      "path": "deploy/rum/redis/users.acl",
+      "redis_like": true,
+      "users": 7,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "PayU/redis-operator",
+      "path": "config/configfiles/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "vijeeshr/quickretro",
+      "path": "redis/users.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "platformatic/intelligent-command-center",
+      "path": "scripts/redis.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "wepublish/wepublish",
+      "path": "docker/dragonfly/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 1,
+      "rules": [
+        "acl-user-token-unknown"
+      ]
+    },
+    {
+      "repo": "tangrc99/MemTable",
+      "path": "conf/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "bhaskarblur/NeoBaseAI-Copilot-for-database",
+      "path": "docker-compose/redis.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "Infisical/cli",
+      "path": "dev/pam/resources/redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "vault-courier/vault-courier",
+      "path": "Scripts/valkey/users.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "thisisdevelopment/redis-mt",
+      "path": "config/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "central-university-dev/backend-academy-2025-spring",
+      "path": "Go/seminar07/code/app05/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "sgc109/mockstagram",
+      "path": "init/redis/users.acl",
+      "redis_like": true,
+      "users": 8,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "ReNothingg/ReMind",
+      "path": "ops/redis/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "zaitera/ML-Service-Production",
+      "path": "redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "exploitintel/eip-pocs-and-cves-2026",
+      "path": "CVE-2026-136156/config/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "lelanddutcher/juicemount",
+      "path": "server/redis.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 22,
+      "comment_lines": 22,
+      "blocks": 24,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-hash-invalid"
+      ]
+    },
+    {
+      "repo": "HWYD/ai-mind",
+      "path": "deploy/redis/users.dev.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "central-university-dev/backend-academy-2025-spring",
+      "path": "Go/seminar14/code/app02/deploy/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "supermhel/fengarde",
+      "path": "infra/redis-sentinel-users.acl",
+      "redis_like": true,
+      "users": 14,
+      "issues": 2,
+      "comment_lines": 2,
+      "blocks": 15,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-hash-invalid"
+      ]
+    },
+    {
+      "repo": "Jackpieking/ASPNET_CORE_VSA_Template",
+      "path": "AppInfrastructure/Customs/Redis/users.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "KhaledHosseini/play-microservices",
+      "path": "auth/auth-cache-service/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "authelia/authelia",
+      "path": "internal/suites/example/compose/redis/users.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 3,
+      "comment_lines": 3,
+      "blocks": 3,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "esl/MongooseIM",
+      "path": "tools/redis.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "univention/univention-corporate-server",
+      "path": "services/univention-radius/usr/share/univention-radius/66univention-radius.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 11,
+      "comment_lines": 2,
+      "blocks": 11,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "univention/univention-corporate-server",
+      "path": "services/univention-radius/usr/share/univention-radius/59univention-radius.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 11,
+      "comment_lines": 2,
+      "blocks": 11,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "nodeSolidServer/node-solid-server",
+      "path": "default-templates/new-account/.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 24,
+      "comment_lines": 9,
+      "blocks": 24,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "cea-hpc/auks",
+      "path": "fixtures/auks.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 49,
+      "comment_lines": 34,
+      "blocks": 49,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "dankamongmen/sprezzos-world",
+      "path": "packaging/qpid-cpp/debian/qpidd.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 33,
+      "comment_lines": 30,
+      "blocks": 33,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "OT-CONTAINER-KIT/redis-operator",
+      "path": "example/v1beta2/acl_config/user.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "kividbio/kividb",
+      "path": "docker/verify/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 12,
+      "comment_lines": 12,
+      "blocks": 13,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-user-token-unknown"
+      ]
+    },
+    {
+      "repo": "mkschreder/juci",
+      "path": "plugins/juci-mod-system/access.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 35,
+      "comment_lines": 0,
+      "blocks": 35,
+      "rules": [
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "rddill-IBM/ZeroToBlockchain",
+      "path": "Chapter04/network/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 31,
+      "comment_lines": 0,
+      "blocks": 31,
+      "rules": [
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "rddill-IBM/ZeroToBlockchain",
+      "path": "Chapter06/network/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 83,
+      "comment_lines": 0,
+      "blocks": 83,
+      "rules": [
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "rddill-IBM/ZeroToBlockchain",
+      "path": "Chapter05/network/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 31,
+      "comment_lines": 0,
+      "blocks": 31,
+      "rules": [
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "rddill-IBM/ZeroToBlockchain",
+      "path": "Chapter03/network/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 28,
+      "comment_lines": 0,
+      "blocks": 28,
+      "rules": [
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "itsmevjnk/MelbourneTrainTracker",
+      "path": "Backend/mqtt_config/mosquitto.acl",
+      "redis_like": false,
+      "users": 1,
+      "issues": 4,
+      "comment_lines": 2,
+      "blocks": 4,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "IDE-DEEL/DigitalTwinCity",
+      "path": "server/mosquitto/acl/clients.acl",
+      "redis_like": false,
+      "users": 27,
+      "issues": 54,
+      "comment_lines": 27,
+      "blocks": 54,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "dagrigorev/VoidCache",
+      "path": "vcache.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 28,
+      "comment_lines": 24,
+      "blocks": 28,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "gibeauge/PWC",
+      "path": "Scripts_ACL/build_acm_library.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 233,
+      "comment_lines": 111,
+      "blocks": 233,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "rddill-IBM/ZeroToBlockchain",
+      "path": "Chapter07/network/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 203,
+      "comment_lines": 0,
+      "blocks": 203,
+      "rules": [
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "nadeemb53/DecentralizedEnergy",
+      "path": "permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 68,
+      "comment_lines": 0,
+      "blocks": 68,
+      "rules": [
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "nadeemb53/crypto-urja",
+      "path": "permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 68,
+      "comment_lines": 0,
+      "blocks": 68,
+      "rules": [
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "Tob1as/docker-kubernetes-collection",
+      "path": "examples_docker-compose/config_vernemq/vmq.acl",
+      "redis_like": false,
+      "users": 4,
+      "issues": 9,
+      "comment_lines": 5,
+      "blocks": 9,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "univention/sps-packages",
+      "path": "sps-ldap-acls/ldap/66sps.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 45,
+      "comment_lines": 1,
+      "blocks": 45,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "Tarang74/fluid-sim",
+      "path": "app/redis/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "giakhnhvu/ocean-rust",
+      "path": "infra/redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 149,
+      "comment_lines": 149,
+      "blocks": 149,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "kielerdotdev/deplow",
+      "path": "infra/redis/users.acl",
+      "redis_like": true,
+      "users": 1,
+      "issues": 1,
+      "comment_lines": 1,
+      "blocks": 1,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "giakhnhvu/ocean-js",
+      "path": "infra/redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 148,
+      "comment_lines": 148,
+      "blocks": 148,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "JadenRazo/Project-Website",
+      "path": "deploy/redis/users.acl",
+      "redis_like": true,
+      "users": 5,
+      "issues": 8,
+      "comment_lines": 8,
+      "blocks": 8,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "arielguerron14/Proyecto-Acompa-amiento-",
+      "path": "mqtt/acl.acl",
+      "redis_like": false,
+      "users": 7,
+      "issues": 37,
+      "comment_lines": 17,
+      "blocks": 37,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "PacktPublishing/Handson-Blockchain-Development-with-Hyperledger",
+      "path": "composer/permissions.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 59,
+      "comment_lines": 0,
+      "blocks": 59,
+      "rules": [
+        "acl-file-not-user-line",
+        "acl-file-syntax"
+      ]
+    },
+    {
+      "repo": "siyamsarker/RedisForge",
+      "path": "config/redis/users.acl",
+      "redis_like": true,
+      "users": 5,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "HugoF-Silva/redis-offensive-security",
+      "path": "secure/redis/users.acl",
+      "redis_like": true,
+      "users": 4,
+      "issues": 5,
+      "comment_lines": 5,
+      "blocks": 5,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "apache/qpid-broker-j",
+      "path": "qpid-docker/broker.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 18,
+      "comment_lines": 17,
+      "blocks": 18,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "magnus919/agent-skills",
+      "path": "mosquitto/assets/topic.acl",
+      "redis_like": false,
+      "users": 3,
+      "issues": 6,
+      "comment_lines": 1,
+      "blocks": 6,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "Veladicodes/Real-Time-GPU-Based-Intrusive-Detection-System",
+      "path": "backend/redis/users.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 18,
+      "comment_lines": 14,
+      "blocks": 19,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line",
+        "acl-user-token-unknown"
+      ]
+    },
+    {
+      "repo": "beck-ganjatechs/HungryHippaahneties",
+      "path": "configs/redis/users.acl",
+      "redis_like": true,
+      "users": 6,
+      "issues": 9,
+      "comment_lines": 9,
+      "blocks": 9,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    },
+    {
+      "repo": "dagrigorev/VoidCache",
+      "path": "docker/config/vcache.acl",
+      "redis_like": false,
+      "users": 0,
+      "issues": 28,
+      "comment_lines": 24,
+      "blocks": 28,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "n1jke/linktracker",
+      "path": "deploy/users.example.acl",
+      "redis_like": true,
+      "users": 2,
+      "issues": 0,
+      "comment_lines": 0,
+      "blocks": 0,
+      "rules": []
+    },
+    {
+      "repo": "Pouria-D/IoT-Security-Fall-2023",
+      "path": "HW/HW3/acl.acl",
+      "redis_like": false,
+      "users": 3,
+      "issues": 7,
+      "comment_lines": 4,
+      "blocks": 7,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "Tob1as/docker-kubernetes-collection",
+      "path": "examples_docker-compose/config_mosquitto/mosquitto.acl",
+      "redis_like": false,
+      "users": 5,
+      "issues": 12,
+      "comment_lines": 7,
+      "blocks": 12,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "munisp/remitflow",
+      "path": "redis/users.acl",
+      "redis_like": true,
+      "users": 6,
+      "issues": 27,
+      "comment_lines": 27,
+      "blocks": 28,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-user-token-unknown"
+      ]
+    },
+    {
+      "repo": "amitcjmu/Stock-Analysis",
+      "path": "redis/users.acl",
+      "redis_like": true,
+      "users": 8,
+      "issues": 123,
+      "comment_lines": 98,
+      "blocks": 123,
+      "rules": [
+        "acl-file-comment-line",
+        "acl-file-not-user-line"
+      ]
+    },
+    {
+      "repo": "tanmayjoddar/wavicle",
+      "path": "deployments/acl/users.acl",
+      "redis_like": true,
+      "users": 3,
+      "issues": 9,
+      "comment_lines": 9,
+      "blocks": 9,
+      "rules": [
+        "acl-file-comment-line"
+      ]
+    }
+  ]
+}
